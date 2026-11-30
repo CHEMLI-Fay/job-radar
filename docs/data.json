@@ -1,29 +1,7 @@
 {
- "updated": "2026-11-29T13:58:27.034977+00:00",
- "count": 101,
+ "updated": "2026-11-30T16:34:59.505248+00:00",
+ "count": 71,
  "offers": [
-  {
-   "id": "ft-9214731",
-   "title": "AI Data Scientist (H/F)",
-   "company": "Non précisé",
-   "location": "92 - Boulogne-Billancourt",
-   "contract": "CDI",
-   "date": "2026-11-26T14:25:35.329Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9214731",
-   "description": "Dans le cadre de notre croissance, nous recherchons un(e) AI Data Scientist pour contribuer au développement de solutions d'Intelligence Artificielle à forte valeur ajoutée.\nVos missions\nConcevoir, développer et déployer des modèles de Machine Learning et d'Intelligence Artificielle.\nExploiter et valoriser des données structurées et non structurées.\nParticiper à la création de solutions d'IA générative basées sur des LLM.\nDévelopper des pipelines de traitement et d'analyse de données.\nRéaliser des expérimentations afin d'améliorer les performances des modèles.\nCollaborer avec les équipes Data Engineering, Cloud et métiers.\nAssurer le suivi, l'évaluation et l'optimisation des modèles en production.\nEnvironnement technique\nPython\nMachine Learning : Scikit-learn, XGBoost, LightGBM\nDeep Learning : TensorFlow, PyTorch\nIA Générative : OpenAI, Gemini, Llama, LangChain\nTraitement de données : Pandas, NumPy, Spark\nCloud : GCP, AWS ou Azure\nData Visualisation : Power BI, Tableau\nVersioning : Git",
-   "source": "France Travail",
-   "score": 75,
-   "matched": [
-    "llm",
-    "ia générative",
-    "gemini",
-    "gcp",
-    "data visualisation",
-    "power bi",
-    "tableau",
-    "machine learning"
-   ]
-  },
   {
    "id": "ft-216YSPZ",
    "title": "Leader Technique IA Générative & RAG (H/F)",
@@ -47,7 +25,7 @@
    ]
   },
   {
-   "id": "js-dHJKMVZvOUpoTEhoQUVzUkFBQUFBQT09OkVzd0JD",
+   "id": "js-dHJKMVZvOUpoTEhoQUVzUkFBQUFBQT09OkVza0JD",
    "title": "Machine Learning Engineer / Déploiement IA & MLOps F/H",
    "company": "APEC - Offres Gratuites",
    "location": "Lyon, FR",
@@ -69,47 +47,6 @@
    ]
   },
   {
-   "id": "ft-9195475",
-   "title": "Consultant-e Machine Learning & AI Engineer - Jeune diplômé-e (H/F)",
-   "company": "WAVESTONE",
-   "location": "92 - Nanterre",
-   "contract": "CDI",
-   "date": "2026-11-26T04:31:08.362Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9195475",
-   "description": "Description du posteVotre future équipeVous rejoignez la Business Unit AI de Wavestone, une communauté de près de 200 consultants Data & IA qui accompagne les plus grandes entreprises françaises et internationales dans la conception, le développement et le déploiement de solutions Data & Intelligence Artificielle.Nos équipes interviennent sur l'ensemble de la chaîne de valeur :Intelligence Artificielle Générative (LLM, RAG, Agents)Machine Learning & Deep LearningData Science et analyse avancéeData Platforms & CloudGouvernance Data & IA ResponsableVous évoluerez dans un environnement où expertise technique, innovation et conseil se renforcent mutuellement.Votre rôleEn tant que Consultant-e Machine Learning & AI Engineer, vous contribuerez au développement de solutions Data & IA à fort impact métier.Vous interviendrez sur toutes les phases des projets :compréhension des enjeux métier ;exploration et valorisation des données ;conception et développement de modèles IA ;industrialisation et passage à l'échelle ;accompagnement du changement et adoption des solutions.Vous serez encadré-e par des experts reconnus tout en développant rapidement votre autonomie technique. Vos missionsVous participerez progressivement à :Développer des modèles de Machine Learning et Deep Learning répondant à des problématiques métier complexesConcevoir et déployer des applications basées sur les LLMs (GPT, Claude, Mistral, etc.)Développer des solutions de Retrieval-Augmented Generation (RAG) et des agen",
-   "source": "France Travail",
-   "score": 47,
-   "matched": [
-    "llm",
-    "rag",
-    "machine learning",
-    "deep learning",
-    "agent",
-    "ai engineer"
-   ]
-  },
-  {
-   "id": "ft-9219179",
-   "title": "Ingénieur IA Generative & Système Agentic - Digital Factory H/F",
-   "company": "Non précisé",
-   "location": "67 - Nordheim",
-   "contract": "CDI",
-   "date": "2026-11-26T14:31:13.535Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9219179",
-   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Sopra Steria recherche actuellement des profils :\nDescription du poste\nVotre rôle et vos missions :  \nEn tant que AI Engineer, vous jouerez un rôle clé dans la conception et le déploiement de systèmes agentiques. \nVos missions principales : \nConcevoir et déployer des systèmes agentiques intégrant des LLMs (GPT, Gemini, Mistral.) pour des cas d'usage complexes : copilotes métier, assistants décisionnels, automation d'opérations. \nPrototyper et industrialiser des architectures multi-agents (LangGraph,Google ADK, , etc.) sur Cloud (Azure, GCP ou AWS). \nDévelopper des pipelines RAG, de la gestion des embeddings jusqu'à la supervision des agents. \nConcevoir des patterns réutilisables pour accélérer les développements d'agents au sein de la Factory et du Groupe. \nIntégrer des capacités IA (vision, actions, tool-use, reasoning) dans des produits Web, Mobile, ou 3D.",
-   "source": "France Travail",
-   "score": 45,
-   "matched": [
-    "llm",
-    "rag",
-    "gemini",
-    "gcp",
-    "agent",
-    "embeddings",
-    "ai engineer"
-   ]
-  },
-  {
    "id": "ft-9236715",
    "title": "Ingénieur en Intelligence Artificielle et Machine Learning (H/F)",
    "company": "Groupe Talents Handicap",
@@ -128,48 +65,6 @@
     "python",
     "docker",
     "mlops"
-   ]
-  },
-  {
-   "id": "ft-9195290",
-   "title": "Architecte Sécurité de l'Intelligence Artificielle - Cybersécurité - Ile-de-France (H/F)",
-   "company": "SOPRA STERIA GROUP",
-   "location": "92 - Nanterre",
-   "contract": "CDI",
-   "date": "2026-11-26T04:31:03.626Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9195290",
-   "description": "Description du posteVotre futur environnement de travail :Au sein de la Division Cybersécurité, vous intégrez le Value Center Protect Bydesign, et plus précisément notre practice IA & Cybersécurité en tant qu'Architecte IA & Sécurité de l'IA pour piloter la conception, l'industrialisation et la sécurisation de systèmes d'intelligence artificielle (Machine Learning, IA Générative, IA Agentique) déployés à grande échelle chez nos clients grands comptes. Vos rôles et missions :Vous interviendrez à l'intersection de trois disciplines : l'architecture IA, la cybersécurité des systèmes d'IA et l'analyse de risques, en définissant comment les organisations conçoivent, protègent et passent à l'échelle leurs plateformes d'IA - depuis le POC jusqu'à la mise en production industrialisée (MLOps/LLMOps). Dans ce cadre, vous intervenez sur les sujets suivants : Architecture & industrialisation sécurisée de l'IA :Vous concevez des architectures cibles pour des systèmes de Machine Learning, IA Générative (LLM, RAG, copilotes) et IA Agentique (multi-agents, workflows autonomes), sécurisées et alignées sur les besoins métier et les contraintes réglementaires. Vous définissez et déployez les pipelines d'industrialisation (MLOps/LLMOps) : intégration continue, monitoring des modèles, gestion du cycle de vie (versioning, retraining, décommissionnement), et outillage avec des outils de sécurisation des modèles d'IA Vous participez aux choix de solutions (cloud IA, plateformes LLM, frameworks d'orc",
-   "source": "France Travail",
-   "score": 38,
-   "matched": [
-    "llm",
-    "rag",
-    "ia générative",
-    "machine learning",
-    "mlops",
-    "agent"
-   ]
-  },
-  {
-   "id": "ft-216WYHQ",
-   "title": "Développeur IA (H/F)",
-   "company": "PARDES TECHNOLOGY",
-   "location": "75 - PARIS",
-   "contract": "CDI",
-   "date": "2026-11-26T08:30:46.144Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216WYHQ",
-   "description": "Nous recherchons un Développeur IA \nvous rejoignez une équipe en charge de mettre en œuvre des solutions d'intelligence artificielle répondant à des cas d'usage métier concrets.\nVous intervenez de la sélection des modèles jusqu'à leur intégration dans des applications et services.\n\nEnvironnement technique :\nPython, bibliothèques de machine learning et de deep learning (scikit-learn, PyTorch ou TensorFlow), modèles de langage et IA générative, API REST, Git, CI/CD, conteneurisation (Docker), environnements cloud, méthodes agiles.\n\n\nProfil recherché\n- Vous justifiez de 4 à 7 ans d'expérience en développement logiciel, dont une partie significative sur des projets d'intelligence artificielle\n- Vous avez déjà utilisé des modèles d'IA pour traiter des cas d'usage concrets\n- Vous savez développer et intégrer ces modèles dans des applications ou des services\n- Vous êtes capable de traduire un besoin métier en solution technique\n- Vous aimez travailler en équipe et échanger avec des interlocuteurs non techniques",
-   "source": "France Travail",
-   "score": 37,
-   "matched": [
-    "ia générative",
-    "machine learning",
-    "deep learning",
-    "pytorch",
-    "tensorflow",
-    "scikit",
-    "python",
-    "docker"
    ]
   },
   {
@@ -214,25 +109,6 @@
    ]
   },
   {
-   "id": "js-QWJYNC1fU0djRkowYTl5U0FBQUFBQT09OkVzc0JD",
-   "title": "AI Security Officer (H/F)",
-   "company": "PARDES TECHNOLOGY",
-   "location": "Paris, FR",
-   "contract": "À plein temps",
-   "date": "2026-11-26T00:00:00.000Z",
-   "url": "https://www.meteojob.com/jobs/58342360",
-   "description": "Description du poste\nDans le cadre du développement de ses usages de l'intelligence artificielle, notamment de l'IA générative, des grands modèles de langage (LLM), des architectures Retrieval-Augmented Generation (RAG) et des agents IA, une grande société de gestion d'actifs souhaite renforcer la maîtrise des risques de cybersécurité associés à ces technologies.\n\nLa mission consiste à intervenir en qualité d'AI Security Officer afin d'accompagner l'adoption sécurisée de l'intelligence artificielle.\n\nProfil recherché\nExpérience significative en cybersécurité et AI Security\nExpérience concrète sur les LLM, les architectures RAG et les agents IA\nExpérience en Cloud Security, Secure SDLC/DevSecOps, sécurité des données et gestion des risques\nExpertise technique en sécurité des modèles, prompts, datasets et composants open source\nMaîtrise de la sécurité des API, connecteurs, identités, accès et secrets\nMaîtrise du threat modelling, des tests de sécurité, du logging et du monitoring\nCapacité à analyser et challenger les architectures et contrôles de sécurité applicables aux solutions IA\nConnaissance pratique des principaux standards et référentiels applicables à l'AI Security, incluant notamment : OWASP, OWASP Top 10 for LLM/GenAI, MITRE ATLAS, NIST AI Risk Management Framework (AI RMF)\n\nRéférentiels de la mission:\nConnaissance pratique des principaux standards et référentiels applicables à l'AI Security est attendue, incluant notamment :\nOWASP ;\nOWASP Top 10 for LLM/GenAI ;\nMITRE",
-   "source": "Meteojob",
-   "score": 34,
-   "matched": [
-    "llm",
-    "rag",
-    "genai",
-    "ia générative",
-    "agent"
-   ]
-  },
-  {
    "id": "ft-9302289",
    "title": "Chef de Projet Data & IA (H/F) - CDI",
    "company": "Collective.work",
@@ -252,22 +128,43 @@
    ]
   },
   {
-   "id": "ft-9217675",
-   "title": "Stage - Développement d'un assistant IA générative pour le Knowledge Management - Colomiers H/F",
+   "id": "ft-9275170",
+   "title": "Directeur(trice) / Directeur de solutions IA et engineering H/F",
    "company": "Non précisé",
-   "location": "31 - Colomiers",
+   "location": "92 - Nanterre",
    "contract": "CDI",
-   "date": "2026-11-26T14:29:23.599Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9217675",
-   "description": "Vous serez intégré(e) à notre équipe data dédiée principalement à l'Engineering.\nC'est une équipe pluridisciplinaire qui se concentre sur l'analyse et la gestion des données pour soutenir divers projets d'ingénierie.\nVous côtoierez divers spécialistes de la data: data analyst, data scientist, data architect, data engineers.\nCes multi-compétences nous permettent de couvrir l'ensemble du cycle de vie de la donnée.\nActivités\nVous participerez à la conception et au développement de la nouvelle version de MEMO : Assistant IA de Knowledge Management.\nMission principale MEMO (-80 %)\nPrendre en main l'existant et contribuer à l'architecture de la nouvelle version.\nDévelopper et intégrer des fonctionnalités autour de l'IA générative et des LLM.\nConstruire les parcours utilisateurs : connaissances, projets, accès et interrogation par assistant IA.\nMettre en œuvre la question/réponse, la recherche d'information et la génération de documents à partir des connaissances projet.\nParticiper aux tests, à la validation, à la documentation et à la préparation du déploiement.\nContribuer à une solution portable, sécurisée et déployable en interne.\nInnovation (-20 %)\nContribuer également à d'autres projets Data / IA / GenAI de l'équipe.\nParticiper à des expérimentations, benchmarks ou Proofs of Concept selon les besoins.",
+   "date": "2026-11-27T13:21:55.855Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9275170",
+   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils :\nVous rejoignez le Centre d'Excellence (CoE) AI Engineering de Capgemini Engineering, en tant que Directrice / Directeur de solutions IA et engineering.\nVous êtes la personne qui, face à un client industriel, transforme un enjeu stratégique en solution : vous la concevez, vous la chiffrez, vous la défendez. Et vous êtes responsable de faire gagner le sujet, en fédérant les équipes autour d'une solution gagnante.\nC'est un poste technique, exposé au client, avec une dimension stratégique.\nConcrètement, vos missions sont les suivantes :\nPiloter le solutioning des appels d'offres stratégiques et des demandes clients à composante IA : architecture cible, choix des composants (graphes de connaissance, LLM, RAG, agents), hypothèses de charge, plan de mise en œuvre, engagements techniques.\nCadrer avec le client : comprendre ses enjeux stratégiques, animer des ateliers avec ses directions techniques et métiers, proposer ce qui marche, pas ce qui est à la mode. Nos clients sont les grands industriels de l'aéronautique, de l'énergie, du ferroviaire, de l'automobile et des télécoms.\nAccompagner les décideurs dans la définition et la mise en œuvre de programmes de transformation Data &",
    "source": "France Travail",
-   "score": 32,
+   "score": 33,
    "matched": [
     "llm",
-    "genai",
-    "ia générative",
-    "data scientist",
-    "data analyst"
+    "rag",
+    "gemini",
+    "agent",
+    "ai engineer"
+   ]
+  },
+  {
+   "id": "js-ZHg1dDJ3S2duN2ttOE52OUFBQUFBQT09OkVzd0JD",
+   "title": "Expert IA, Data & Transformation Digitale F/H",
+   "company": "APEC - Offres Gratuites",
+   "location": "Toulouse, FR",
+   "contract": "À plein temps",
+   "date": "2026-11-27T00:00:00.000Z",
+   "url": "https://www.meteojob.com/jobs/57823467",
+   "description": "Description du poste\nVos challenges :\n\n• Concevoir, développer et déployer des agents IA et solutions numériques réutilisables pour les équipes d'audit, dans le respect de la gouvernance IA et du RGPD.\n\n• Accompagner la maturation des cas d'usage (audit continu, automatisation des papiers de travail) de l'idéation au déploiement, incluant le suivi de la valeur.\n\n• Développer des modèles de données, tableaux de bord et analyses statistiques pour automatiser les routines d'audit.\n\n• Coordonner la mise en œuvre technique avec les parties prenantes IT, digital, cybersécurité et métier.\n\n• Établir les cadres de maintenance, de support et de gouvernance des solutions IA et d'analyse de données déployées.\n\nVotre carte d'embarquement :\n\n• Expérience professionnelle significative (5 ans et plus) en Science des Données, IA, Informatique ou domaine industriel connexe.\n\n• Maîtrise des outils techniques : Python, SQL, Palantir Foundry, Power BI, Google Workspace, Gemini et frameworks d'IA / LLM.\n\n• Expérience confirmée en transformation digitale et/ou dans le domaine de l'audit interne et de l'analyse de données d'audit.\n\n• Capacité avérée à intégrer rapidement les cadres réglementaires et de conformité (contrôle des exportations, droit commercial).\n\n• Excellentes compétences de communication en environnement transnational et maîtrise impérative du français et de l'anglais courant.\n\nAirbus Commercial Aircraft recherche un Expert IA, Data & Transformation Digitale (f/h) pour rejoindre notr",
+   "source": "Meteojob",
+   "score": 33,
+   "matched": [
+    "llm",
+    "gemini",
+    "power bi",
+    "tableau",
+    "python",
+    "sql",
+    "agent"
    ]
   },
   {
@@ -309,42 +206,6 @@
    ]
   },
   {
-   "id": "ft-9209994",
-   "title": "Expert IA Générative / RAG Engineer Réseau & Télécom - CDI (H/F)",
-   "company": "Collective.work",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-11-26T09:04:17.768Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9209994",
-   "description": "Salaire: 75k€\n\nCONTEXTE\n\nVous intervenez en tant qu'expert IA générative et RAG Engineer dans le domaine Réseau & Télécom. Le poste s'inscrit dans un contexte technique complexe impliquant la gestion et l'exploitation de corpus documentaires liés aux architectures réseau et infrastructures critiques.\n\nMISSIONS\n\n * Concevoir et industrialiser des solutions RAG sur des corpus documentaires techniques complexes.\n * Exploiter et structurer des documents d'architecture réseau :\n   * DAT\n   * DAC\n   * HLD\n   * LLD\n   * matrices de flux\n   * plans d'adressage\n   * schémas d'infrastructure\n   * configurations\n   \n * Concevoir des stratégies d'indexation adaptées aux documentations réseau et infrastructures critiques.\n * Mettre en œuvre des mécanismes de recherche sémantique, hybride et de reranking.\n * Garantir la traçabilité et le sourçage systématique des réponses.\n * Identifier les incohérences, contradictions ou informations manquantes au sein de corpus techniques.\n * Collaborer étroitement avec les architectes réseau, équipes cybersécurité et experts IA.\n * Contribuer à l'industrialisation des solutions sur des environnements Cloud et Kubernetes.\n\n 1.  Expertise IA\n 2.  RAG avancé\n 3.  LangChain ou LlamaIndex\n 4.  LLM Engineering\n 5.  Bases vectorielles\n 6.  Evaluation de réponses LLM\n 7.  Recherche hybride et reranking\n 8.  Python\n 9.  Expertise Réseau\n 10. Bonne compréhension des architectures réseau et télécom\n 11. Lecture et exploitation de DAT, DAC, HLD et LLD\n 12. Compréhe",
-   "source": "France Travail",
-   "score": 27,
-   "matched": [
-    "llm",
-    "rag",
-    "ia générative",
-    "python"
-   ]
-  },
-  {
-   "id": "ft-9210035",
-   "title": "AI Software Engineer - Python / FastAPI / LLM / RAG / Agents IA - CDI (H/F)",
-   "company": "Collective.work",
-   "location": "13 - Marseille",
-   "contract": "CDI",
-   "date": "2026-11-26T09:04:18.392Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9210035",
-   "description": "Salaire: 36 - 44 K€\n\nLE CONTEXTE\n\nPour accompagner le développement du pôle Intelligence Artificielle, nous recherchons un AI Software Engineer.\n\nAu sein de la Direction des Systèmes d'Information, vous rejoindrez une équipe technique déjà constituée, directement impliquée dans la transformation des processus métiers de l'entreprise.\n\nL'objectif : concevoir, développer et mettre en production des solutions d'intelligence artificielle concrètes, fiables et maintenables, permettant d'améliorer les opérations et la productivité des collaborateurs.\n\nVous interviendrez sur des problématiques variées : gestion documentaire, commerce, comptabilité, fonctions support : tous les services de l'entreprise.\n\nVOS MISSIONS\n\n1. Concevoir des architectures et des systèmes IA\n\n * \n\n   Analyser les besoins métiers et identifier les opportunités d'intégration de l'intelligence artificielle.\n\n * \n\n   Concevoir des architectures logicielles adaptées aux contraintes fonctionnelles, techniques et de sécurité.\n\n * \n\n   Étudier les solutions les plus pertinentes : automatisation classique, modèles IA, LLM, RAG ou agents autonomes.\n\n * \n\n   Évaluer les choix technologiques en fonction de la performance, de la fiabilité, de la maintenabilité et du retour sur investissement.\n\n2. Développer des solutions IA avec Python\n\n * \n\n   Concevoir et développer des composants logiciels en Python.\n\n * \n\n   Créer des API et services backend, notamment avec FastAPI.\n\n * \n\n   Intégrer des modèles IA dans des applicati",
-   "source": "France Travail",
-   "score": 24,
-   "matched": [
-    "llm",
-    "rag",
-    "python",
-    "agent"
-   ]
-  },
-  {
    "id": "ft-9284023",
    "title": "Architecte intelligence artificielle (H/F)",
    "company": "Teamis",
@@ -359,79 +220,6 @@
     "rag",
     "genai",
     "ia générative"
-   ]
-  },
-  {
-   "id": "ft-9224924",
-   "title": "Product Owner & Data Analyst BI H/F",
-   "company": "Air Liquide",
-   "location": "75 - Paris 7e Arrondissement",
-   "contract": "CDI",
-   "date": "2026-11-26T23:31:24.865Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9224924",
-   "description": "1. Product Ownership, Partenariat Métier & Suivi de Roadmap\n\n- Cadrage & Challenge des besoins : Conduire des ateliers de recueil et de cadrage avec les directions métiers (Corporate) ; Challenger la valeur d'usage et traduire les exigences en Epics et User Stories actionnables\n\n- Contribution & Suivi de Roadmap : Participer à la co-construction de la roadmap produit aux côtés du Global Product Manager et des parties prenantes métiers ; être le garant du suivi opérationnel de son exécution\n\n- Pilotage Agile du Backlog : Prioriser les releases, animer les rituels Scrum/Agile et coordonner les interactions au sein de la squad\n\n- Conduite du changement & Adoption : Mesurer l'utilisation effective des outils, structurer la formation des utilisateurs clés et piloter les plans d'adoption pour maximiser l'impact business des dashboards\n\n \n\n2. Data Analysis avec Power BI\n\n- Modélisation & Développement : Concevoir des modèles de données sémantiques robustes et développer des rapports décisionnels complexes, ergonomiques et interactifs (DAX avancé, Power Query / Dataflows)\n\n- Performance & Restitution : Optimiser les requêtes, les temps de chargement et l'architecture des datasets pour garantir une expérience utilisateur fluide et fiable\n\n- Standards de restitution : Assurer le respect des bonnes pratiques UI/UX et de data visualisation du Groupe\n\n \n\n3. Grands Projets Stratégiques & Spécialisation Finance\n\n- Migration ALIX : Piloter le volet décisionnel de la migration vers ALIX en ét",
-   "source": "France Travail",
-   "score": 22,
-   "matched": [
-    "rag",
-    "data visualisation",
-    "power bi",
-    "data analyst"
-   ]
-  },
-  {
-   "id": "ft-9218096",
-   "title": "Stage de fin d'étude - Ingénieur(e) IA/ML - Exploration et prototypage de solutions de Machine Learning H/F",
-   "company": "Non précisé",
-   "location": "92 - Plessis-Robinson",
-   "contract": "CDI",
-   "date": "2026-11-26T14:30:19.669Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9218096",
-   "description": "Au sein d'une équipe de 12 personnes et encadré(e) par votre référent technique, vous intégrez une équipe qui développe pour les systèmes de contrôle aérien. Ce projet consiste à explorer l'apport du machine Learning aux systèmes de contrôle aérien, et plus précisément dans l'exploitation des données de vol et de contrôle. \nDans ce cadre, l'objectif de ce stage est d'explorer l'apport du Machine Learning à différentes problématiques métier, à travers la conception et le prototypage de modèles d'intelligence artificielle. Le stagiaire participera à l'évaluation de ces solutions, à l'analyse de leurs performances et de leur fiabilité, ainsi qu'à la comparaison avec des approches alternatives lorsque cela est pertinent. \nLes missions : \nRéaliser un état de l'art des approches de Machine Learning adaptées à la problématique étudiée et identifier les méthodes les plus pertinentes \nConcevoir et prototyper des modèles de Machine Learning en explorant différentes approches et en évaluant leur pertinence au regard des objectifs du projet \nÉvaluer les performances des modèles à l'aide de métriques adaptées, analyser les erreurs et étudier leur comportement dans différents scénarios \nRédaction d'un rapport sur les limites et les pistes d'industrialisation \nL'environnement technique : Python, PyTorch, scikit-learn, Numpy / polars, spaCy, Git, Docker, Linux, windows, GPU",
-   "source": "France Travail",
-   "score": 21,
-   "matched": [
-    "machine learning",
-    "pytorch",
-    "scikit",
-    "python",
-    "docker"
-   ]
-  },
-  {
-   "id": "ft-9218097",
-   "title": "Stage de fin d'étude - Ingénieur(e) IA/ML - Prototypage d'un modèle de suivi de clairance aéronautiques H/F",
-   "company": "Non précisé",
-   "location": "92 - Plessis-Robinson",
-   "contract": "CDI",
-   "date": "2026-11-26T14:30:19.684Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9218097",
-   "description": "Au sein d'une équipe de 12 personnes et encadré(e) par votre référent technique, vous intégrez une équipe qui développe pour les systèmes de contrôle aérien. Ce projet consiste à explorer l'apport du machine Learning aux systèmes de contrôle aérien, et plus précisément dans l'exploitation des données de vol et de contrôle. \nDans ce cadre, l'objectif de ce stage est de concevoir et prototyper un modèle de suivi de clairance, d'explorer (avec accompagnement) comment rendre ce type de solution de confiance pour l'utilisateur ainsi que de comparer son apport par rapport à un système déterministe. Le stagiaire aura donc aussi l'opportunité de travailler sur le système n'utilisant pas les technologies ML/DL. \nLes missions : \nRéaliser un état de l'art des approches de Machine Learning adaptées au suivi de clairance et à l'exploitation de données de vol et de contrôle \nConcevoir et prototyper un modèle de suivi de clairance en explorant différentes approches et en identifiant les plus adaptées \nÉvaluer les performances du modèle à l'aide de métriques pertinentes, analyser les erreurs et étudier son comportement dans différents scénarios \nRédaction d'un rapport sur les limites et les pistes d'industrialisation \nL'environnement technique : Python, PyTorch, scikit-learn, Numpy / polars, spaCy, Git, Docker, Linux, windows, GPU",
-   "source": "France Travail",
-   "score": 21,
-   "matched": [
-    "machine learning",
-    "pytorch",
-    "scikit",
-    "python",
-    "docker"
-   ]
-  },
-  {
-   "id": "ft-9218104",
-   "title": "Stage - Ingénieur/e IA générative & industrialisation Cloud - Aeroline - Toulouse H/F",
-   "company": "Non précisé",
-   "location": "31 - Colomiers",
-   "contract": "CDI",
-   "date": "2026-11-26T14:30:23.645Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9218104",
-   "description": "Vous intégrez Aeroline en tant qu'Ingénieur/e IA générative & industrialisation Cloud (GCP).\nLe vertical Aeroline de Sopra Steria rassemble près de personnes en France, au sein d'équipes réparties sur l'ensemble du territoire. Il accompagne les grands acteurs de l'aéronautique, du spatial et du trafic aérien sur des projets stratégiques : modernisation des systèmes critiques, data et IA, cloud, cybersécurité, systèmes embarqués et aviation durable. Les équipes interviennent sur des programmes complexes et innovants, au cœur des enjeux de performance, de sécurité et de souveraineté.\nAu sein de l'agence Aeroline de Sopra Steria, vous accompagnez nos clients industriels dans l'adoption et l'industrialisation de solutions fondées sur l'intelligence artificielle.\nVous rejoignez une équipe agile réunissant expert(e)s métier, architectes Cloud, data engineers et développeur(euse)s IA. Ensemble, vous transformez des opportunités identifiées en cas d'usage concrets à forte valeur ajoutée.\nDans un contexte d'accélération de l'IA générative, vous participez à la conception, au développement et à l'industrialisation de solutions innovantes sur Google Cloud Platform (GCP). Vous intervenez sur l'ensemble de la chaîne de valeur, de l'idéation à la mise en production.\nVotre rôle et vos missions :\nAccompagné(e) par nos expert(e)s IA et Cloud, vous êtes amené(e) à :\nComprendre les besoins métiers des équipes Manufacturing Engineering, identifier des cas d'usage IA à fort potentiel et en évalue",
-   "source": "France Travail",
-   "score": 21,
-   "matched": [
-    "ia générative",
-    "gcp",
-    "google cloud"
    ]
   },
   {
@@ -468,58 +256,6 @@
    "matched": [
     "llm",
     "rag",
-    "agent"
-   ]
-  },
-  {
-   "id": "ft-9214649",
-   "title": "Stage Innovation : Ingénieur Robotique / Intelligence Artificielle H/F",
-   "company": "Non précisé",
-   "location": "35 - Rennes",
-   "contract": "CDI",
-   "date": "2026-11-26T14:25:22.016Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9214649",
-   "description": "A la Direction de l'Innovation, nous menons des projets de recherche sur des champs d'expérimentation très larges et multi-sectoriels.\nCes projets innovants, développés en équipes, sont encadrés par nos experts au sein des ALTEN Labs (IDF, Toulouse, Grenoble, Rennes et Sophia Antipolis), et tentent de répondre aux enjeux de nos clients en leur fournissant des solutions technologiques originales et disruptives.\nAu sein de notre Lab de Rennes, vous serez accompagné(e) par un Pilote Innovation (Chef de projet) pour vous permettre de développer vos compétences sur les activités du projet suivant.\nProjet : Modèle de raisonnement pour ilot industriel\nLes récentes avancées en IA agentique ont démontré d'excellentes capacités des modèles à raisonner et planifier des tâches dès lors qu'un objectif leur est assigné. Toutefois, aujourd'hui, ces tâches se limitent au domaine du virtuel.\nDans ce projet, nous souhaitons explorer et évaluer les capacités des modèles de raisonnement de l'état de l'art (LLM, VLM et VLA) appliquées à des cas d'usage industriels réels. L'objectif est de développer des agents capables d'interagir avec un environnement physique composé de robots, d'automates industriels, de capteurs et de systèmes de vision afin d'assister ou d'automatiser des centaines d'opérations de production.\nMissions confiées :\nRéaliser un état de l'art\nDévelopper une solution d'IA agentique\nMettre en œuvre des modèles de raisonnement, de vision et d'action (LLM, VLM, VLA)\nTravailler sur un",
-   "source": "France Travail",
-   "score": 20,
-   "matched": [
-    "llm",
-    "rag",
-    "agent"
-   ]
-  },
-  {
-   "id": "js-ckpyNTFxemxueEtGWm9BQ0FBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist / Data Engineer H/F (CDI)",
-   "company": "SQLI",
-   "location": "FR",
-   "contract": "À plein temps",
-   "date": "2026-11-26T00:00:00.000Z",
-   "url": "https://fr.jooble.org/rjdp/4666352324644237051",
-   "description": "SQLI, leader européen de l’expérience client et de la transformation digitale, aide les grandes marques internationales à créer de la valeur grâce à la technologie et à l’innovation digitale. De la stratégie au déploiement des actifs technologiques de nos clients, nous imaginons et construisons des architectures robustes et performantes ainsi que des expériences engageantes en combinant technologies de pointe, méthodologies éprouvées et expertise technologique approfondie. Afin de renforcer nos équipes (2200 personnes, réparties dans 12 pays), nous recrutons des collaborateurs passionnés et qui partagent nos valeurs : Creative spirit, Commitment, Forward thinking.Description du posteUn poste de Data Scientist IA Generative (F/H)) -CDI est ouvert à PARIS, pour faire partie des leaders de l’équipe Data/IA chez SQLI et vous investir dans un environnement technique innovant.Identifier et choisir les solutions d'IA générative appropriées en fonction des exigences et des objectifs spécifiques des cas d'usageOptimiser la manipulation des données en élaborant des pipelines de données efficaces pour l'ingestion, le prétraitement, et l’input des modèlesProposer des méthodologies de fine-tuning en arbitrant entre précision et efficienceConcevoir des cadres d'évaluation pour mesurer l'efficacité et la performance des modèles de Data Science et d'IA générativeCollaborer étroitement avec des équipes multidisciplinaires pour identifier de nouvelles opportunités dans le domaine de la modélis",
-   "source": "Jooble",
-   "score": 20,
-   "matched": [
-    "ia générative",
-    "sql",
-    "agent",
-    "data scientist"
-   ]
-  },
-  {
-   "id": "ft-9214653",
-   "title": "Stage Innovation : Ingénieur Intelligence Artificielle Générative H/F",
-   "company": "Non précisé",
-   "location": "38 - Grenoble",
-   "contract": "CDI",
-   "date": "2026-11-26T14:25:22.415Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9214653",
-   "description": "A la Direction de l'Innovation, nous menons des projets de recherche sur des champs d'expérimentation très larges et multi-sectoriels.\nCes projets innovants, développés en équipes, sont encadrés par nos experts au sein des ALTEN Labs (IDF, Toulouse, Grenoble, Rennes et Sophia Antipolis), et tentent de répondre aux enjeux de nos clients en leur fournissant des solutions technologiques originales et disruptives.\nAu sein de notre Lab de Grenoble, vous serez accompagné(e) par un Pilote Innovation (Chef de projet) pour vous permettre de développer vos compétences sur les activités du projet suivant.\nProjet : Recherche intelligente d'information\nLe stage s'inscrit dans le développement continue de notre plateforme dédiée à l'IA générative (multimodale) et aux systèmes multi-agents.\nLes objectifs couverts par cette plateforme portent sur :\ndes systèmes avancés d'ingestion documentaire, \ndes pipelines RAG multimodales avancés,\ndes pipelines multi-agents, ainsi que leur évaluation de bas niveau,\nla trustworthy (traçabilité & explicabilité) des systèmes RAG & multi-agents.\nCette plateforme de recherche à également pour objectif de servir de base pour nos projets d'accélérateurs internes, dédiés à l'intégration de l'IA générative dans nos pipelines métiers.\nMissions confiées :\nEffectuer une revue de la littérature;\nPrendre en main la plateforme en elle-même;\nSe familiariser avec les travaux de recherche (articles scientifiques) déjà menés et leur intégration dans la plateforme ainsi qu'",
-   "source": "France Travail",
-   "score": 19,
-   "matched": [
-    "rag",
-    "ia générative",
     "agent"
    ]
   },
@@ -591,71 +327,18 @@
    ]
   },
   {
-   "id": "ft-9219109",
-   "title": "Ingénieur(e) Cloud IA Générative (GCP, AWS ou Azure) - Digital Factory - Lille H/F",
-   "company": "Non précisé",
-   "location": "67 - Nordheim",
-   "contract": "CDI",
-   "date": "2026-11-26T14:31:10.928Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9219109",
-   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Sopra Steria recherche actuellement des profils :\nDescription du poste\nVotre rôle et vos missions :\nAu sein de la Digital Factory, vous participez à la conception et au développement des plateformes techniques qui alimentent les produits numériques de demain.\nVous concevez des architectures Cloud modernes et développez les services Back-End permettant d'intégrer l'IA générative et les systèmes agentiques au cœur des applications.\nVous contribuez également à l'évolution de nos pratiques d'ingénierie logicielle augmentées par l'IA afin d'accélérer la livraison de produits robustes, sécurisés et industrialisés.\nVous serez amené à :\nConcevoir et développer des APIs, microservices et des solutions Cloud Native sur Azure, AWS ou GCP.\nIndustrialiser les déploiements via CI/CD et Infrastructure as Code.\nGarantir la performance, la résilience et la sécurité des plateformes.\nMettre en œuvre les nouvelles techniques de fabrication : génération de code, génération de tests, revues de code assistées par IA et documentation automatique.\nParticiper à l'évolution de nos pratiques d'AI-Augmented Software Engineering.",
-   "source": "France Travail",
-   "score": 18,
-   "matched": [
-    "ia générative",
-    "gcp",
-    "agent"
-   ]
-  },
-  {
-   "id": "ft-216WXVX",
-   "title": "Ingénieur-e de recherche en IA et data (H/F)",
-   "company": "COMPAGNIE DE SAINT-GOBAIN",
-   "location": "93 - Aubervilliers",
-   "contract": "CDI",
-   "date": "2026-11-26T07:34:16.226Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216WXVX",
-   "description": "Why do we need you ?\nAu sein de la R&D de Saint-Gobain, l'équipe de Data Science développe et déploie des approches d'intelligence artificielle au service des activités scientifiques et industrielles du Groupe. L'équipe combine des compétences en analyse de données, statistiques, machine learning, IA générative, systèmes agentiques et graphes de connaissances pour accélérer la compréhension des phénomènes, la capitalisation des connaissances, la conception des matériaux et des procédés, ainsi que la transformation des pratiques de R&D.\n\nDans ce cadre, vos missions seront les suivantes :\n\nIdentifier, cadrer et mener des projets de recherche appliquée en IA et data science.\nConcevoir, développer et évaluer des agents IA experts et des architectures agentiques capables de mobiliser des connaissances scientifiques, de raisonner sur des problématiques métier et d'utiliser des outils, des modèles et des sources de données pour assister les workflows de recherche : recherche bibliographique, génération d'hypothèses, expérimentation, simulation, aide à la décision et production de livrables.\nDévelopper des méthodes d'analyse de données et de machine learning adaptées aux données scientifiques et industrielles : statistiques, apprentissage supervisé et non supervisé, modèles probabilistes, optimisation, séries temporelles, traitement d'images ou de signaux.\nDévelopper des prototypes robustes et sécurisés avec les équipes scientifiques et IT, en intégrant les usages afin de favoriser l",
-   "source": "France Travail",
-   "score": 16,
-   "matched": [
-    "ia générative",
-    "machine learning",
-    "agent"
-   ]
-  },
-  {
-   "id": "ft-9224657",
-   "title": "Ingénieur(e) IA & Industrialisation H/F",
-   "company": "Non précisé",
-   "location": "34 - Montpellier",
-   "contract": "CDI",
-   "date": "2026-11-26T22:17:23.162Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9224657",
-   "description": "Avec plus de 6 millions de patients pris en charge depuis 2008, MEDIN + est un acteur incontournable de la santé digitale et le leader de la téléradiologie en France.\n\nNous offrons à la fois une plateforme technique, un service médico-organisationnel et l'accès à un réseau de plusieurs centaines de médecins, 24h/24h et 7j/7j.\nLe Groupe a pour ambition de combiner les meilleures pratiques du monde du soin avec celles de l'entreprise innovante. C'est ainsi que l'exigence, l'éthique médicale et le prendre soin occupent une place centrale dans nos actions.\n \n Votre Mission\nRattaché\n\n-e à la Direction Technique, vous faites le pont entre la recherche algorithmique et le déploiement opérationnel.\nVotre défi : Transformer des prototypes de Deep Learning en dispositifs technologiques scalables, sécurisés et intégrés, capables de supporter les exigences de performance et de fiabilité du secteur médical.\n\n\n\n\n\n Responsabilités Clés\n  Industrialisation & MLOps\n * Définir et déployer la stack IA et les outils de versioning.\n * Mettre en place les pipelines MLOps (automatisation de l'entraînement, test, déploiement, monitoring).\n * Garantir la scalabilité (GPU/Cloud/Edge) et le passage du notebook au conteneur.\n   \n\n Conception & Développement IA\n * Concevoir des architectures (CNN, Transformers) pour l'analyse d'images médicales (segmentation, détection d'anomalies).\n * Préparer et structurer les jeux de données massifs en collaboration avec les experts métiers.\n * Assurer une veille tech",
-   "source": "France Travail",
-   "score": 16,
-   "matched": [
-    "deep learning",
-    "transformers",
-    "mlops"
-   ]
-  },
-  {
-   "id": "js-N3dSWERJMTVfNFpZMktCakFBQUFBQT09OkVzc0JD",
-   "title": "Data Scientist",
-   "company": "Altametris",
-   "location": "Saint-Denis, FR",
+   "id": "js-TUVYVklMY1Q1MlBnaW9jdUFBQUFBQT09OkVzd0JD",
+   "title": "Account Executive Junior - Solution d'IA générative - CDI - H/F",
+   "company": "Rocket4Sales",
+   "location": "FR",
    "contract": "À plein temps",
-   "date": "2026-11-26T00:00:00.000Z",
-   "url": "https://www.welcometothejungle.com/fr/companies/altametris/jobs/data-scientist_saint-denis_ALTAM_L9oA8j9",
-   "description": "Dans le cadre du développement de ses activités autour de la donnée et de l’intelligence artificielle, Altametris (filiale de SNCF Réseau) renforce son équipe Data Science.\nLe poste s’inscrit au cœur des enjeux de transformation numérique liés à l’analyse de données complexes issues de capteurs embarqués (images, LiDAR, nuages de points 3D). L’objectif est de concevoir et déployer des solutions innovantes permettant d’automatiser l’analyse, d’améliorer la détection d’anomalies et de valoriser les données métiers.\nLe Data Scientist interviendra sur l’ensemble de la chaîne de traitement, de la compréhension du besoin métier jusqu’à l’industrialisation des solutions, en lien étroit avec les équipes métiers (topographie, micro-service, etc.)\nMissions et principales activités\nLe Data Scientist intervient sur l’ensemble du cycle de vie des projets de data science, de la compréhension du besoin métier à l’industrialisation des solutions.\nDéveloppement de solutions d’intelligence artificielle\n• Développer des modèles de Machine Learning et Deep Learning pour le traitement d’images et de nuages de points\n\n• Automatiser l’extraction d’objets et la détection de défauts\n\n• Valoriser les données et les traitements réalisés\n\nConception et industrialisation\n• Mettre en place des pipelines de traitement de données (ingestion, préparation, modélisation)\n\n• Développer des outils et applications dans un objectif d’industrialisation\n\n• Garantir la performance et la fiabilité des solutions déploy",
-   "source": "Welcome To The Jungle",
-   "score": 16,
+   "date": "2026-11-30T08:00:00.000Z",
+   "url": "https://fr.linkedin.com/jobs/view/account-executive-junior-solution-d-ia-g%C3%A9n%C3%A9rative-cdi-h-f-at-rocket4sales-4483659582",
+   "description": "Rocket4Sales accompagne une entreprise SaaS spécialisée dans l’intelligence artificielle appliquée au droit.\n\nSa plateforme permet aux professionnels du droit d’accélérer leurs recherches juridiques.\nIls cherchent leur prochain Business Developer / Account Executive junior.\n\nVos missions 🎯\n\n• Générer des leads grâce à une prospection soutenue par calls, séquences email, LinkedIn, et social selling.\n• Prendre en charge et qualifier les demandes entrantes, moins nombreuses que les opportunités outbound, mais à fort potentiel.\n• Atteindre vos objectifs d’activité et d’opportunités qualifiées.\n• Assurer un suivi rigoureux de vos actions et de vos échanges dans HubSpot.\n\nVotre profil 👤\n\n• Vous disposez idéalement de 6 à 12 mois d’expérience en prospection outbound B2B SaaS, ou de résultats probants dans un rôle de SDR.\n• Vous maîtrisez les outils de prospection tels que Sales Navigator, Lemlist ou leurs équivalents.\n• Vous maîtrisez parfaitement le français et disposez d’un niveau d’anglais B2 minimum pour échanger avec les équipes transverses.\n• Vous êtes orienté résultats, réceptif aux retours et intéressé par les usages de l’intelligence artificielle.\n\nRémunération et avantages 💸\n\n• Package annuel de 38 000 € à 45 000€ de fixe + 12 000 € à 15 000€ de variable, avec un variable déplafonné.\n• BSPCE\n• Séjour d'intégration à l'étranger, entièrement pris en charge.\n• Mutuelle financée à 60 % par l’employeur.\n• Titres-restaurant.\n• Prise en charge de 50 % des transports en commun.\n• ",
+   "source": "LinkedIn",
+   "score": 17,
    "matched": [
-    "machine learning",
-    "deep learning",
-    "data scientist"
+    "ia générative"
    ]
   },
   {
@@ -826,55 +509,6 @@
    ]
   },
   {
-   "id": "ft-9219229",
-   "title": "Business Analyst Data - Services Financiers - Ile- (F/H)",
-   "company": "Non précisé",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-11-26T14:31:16.464Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9219229",
-   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Sopra Steria recherche actuellement des profils :\nJob Description\nEnvironnement de travail \nRejoignez le Vertical Services Financiers de Sopra Steria et contribuez à des projets Data au service des métiers de la banque et des paiements. À l'interface entre les équipes métiers et les équipes techniques Data, vous transformez les besoins fonctionnels en solutions concrètes, compréhensibles et exploitables.\nLa mission\nVous contribuez sur différentes activités, notamment :\nAnimer les ateliers de recueil des besoins, challenger les attentes et formaliser les enjeux métiers ainsi que les cas d'usage Data.\nTraduire ces besoins en spécifications fonctionnelles, règles de gestion, user stories et critères d'acceptation précis.\nCollaborer au quotidien avec les Data Engineers, Data Architects, Data Managers et experts Data Visualisation pour clarifier les besoins, comprendre les contraintes techniques et contribuer aux arbitrages.\nParticiper à l'analyse des données, à la définition des indicateurs et au contrôle de leur qualité et de leur cohérence.\nPréparer et coordonner la recette fonctionnelle, suivre les anomalies et vérifier l'adéquation des livrables avec les attentes métiers.\nRestituer les résultats avec pédagogie, docume",
-   "source": "France Travail",
-   "score": 14,
-   "matched": [
-    "rag",
-    "data visualisation"
-   ]
-  },
-  {
-   "id": "ft-9214667",
-   "title": "Stage Innovation : Ingénieur Data Analyst / Data Visualisation H/F",
-   "company": "Non précisé",
-   "location": "92 - Boulogne-Billancourt",
-   "contract": "CDI",
-   "date": "2026-11-26T14:25:23.573Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9214667",
-   "description": "A la Direction de l'Innovation, nous menons des projets de recherche sur des champs d'expérimentation très larges et multi-sectoriels.\nCes projets innovants, développés en équipes, sont encadrés par nos experts au sein des ALTEN Labs (IDF, Toulouse, Grenoble, Rennes et Sophia Antipolis), et tentent de répondre aux enjeux de nos clients en leur fournissant des solutions technologiques originales et disruptives.\nAu sein de la Direction des Outils et Process internes de la Direction de l'Innovation, vous serez accompagné par un Référent pour vous permettre de développer vos compétences sur les activités du projet suivant.\nProjet : Maintenance et Evolutions de la Data Viz\nMissions confiées :\nIdentifier les sources de données pertinentes\nVous assurer de la bonne qualité des données\nRéaliser la maintenance des rapports Power BI existants (gestion des incidents, modifications et évolutions)\nCréer de nouveaux rapports Power BI / Fabric pour répondre aux besoins des utilisateurs internes et de la Direction\nParticiper à la démarche d'amélioration continue des outils internes et de la Data Viz",
-   "source": "France Travail",
-   "score": 14,
-   "matched": [
-    "data visualisation",
-    "power bi",
-    "data analyst"
-   ]
-  },
-  {
-   "id": "ft-9195296",
-   "title": "Business Analyst Data - Services Financiers - Ile- (F/H)",
-   "company": "SOPRA STERIA GROUP",
-   "location": "75 - Paris 1er Arrondissement",
-   "contract": "CDI",
-   "date": "2026-11-26T04:31:03.633Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9195296",
-   "description": "Job DescriptionEnvironnement de travail Rejoignez le Vertical Services Financiers de Sopra Steria et contribuez à des projets Data au service des métiers de la banque et des paiements. À l'interface entre les équipes métiers et les équipes techniques Data, vous transformez les besoins fonctionnels en solutions concrètes, compréhensibles et exploitables.La missionVous contribuez sur différentes activités, notamment :Animer les ateliers de recueil des besoins, challenger les attentes et formaliser les enjeux métiers ainsi que les cas d'usage Data.Traduire ces besoins en spécifications fonctionnelles, règles de gestion, user stories et critères d'acceptation précis.Collaborer au quotidien avec les Data Engineers, Data Architects, Data Managers et experts Data Visualisation pour clarifier les besoins, comprendre les contraintes techniques et contribuer aux arbitrages.Participer à l'analyse des données, à la définition des indicateurs et au contrôle de leur qualité et de leur cohérence.Préparer et coordonner la recette fonctionnelle, suivre les anomalies et vérifier l'adéquation des livrables avec les attentes métiers.Restituer les résultats avec pédagogie, documenter les solutions et accompagner les utilisateurs dans leur appropriation des outils et reportings.\n            ",
-   "source": "France Travail",
-   "score": 14,
-   "matched": [
-    "rag",
-    "data visualisation"
-   ]
-  },
-  {
    "id": "ft-9303164",
    "title": "Testeur Energies (H/F)",
    "company": "Versusmind",
@@ -927,19 +561,20 @@
    ]
   },
   {
-   "id": "ft-9214648",
-   "title": "Stage Innovation : Ingénieur Intelligence Artificielle / Supply Chain H/F",
+   "id": "ft-9327007",
+   "title": "Chargé(e) Coordination Commerciale - Data Analyst (F/H) h/f",
    "company": "Non précisé",
-   "location": "92 - Sèvres",
+   "location": "75 - Paris",
    "contract": "CDI",
-   "date": "2026-11-26T14:25:22.019Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9214648",
-   "description": "A la Direction de l'Innovation, nous menons des projets de recherche sur des champs d'expérimentation très larges et multi-sectoriels.\nCes projets innovants, développés en équipes, sont encadrés par nos experts au sein des ALTEN Labs (IDF, Toulouse, Grenoble, Rennes et Sophia Antipolis), et tentent de répondre aux enjeux de nos clients en leur fournissant des solutions technologiques originales et disruptives.\nAu sein de notre Lab de Sèvres, vous serez accompagné(e) par un Pilote Innovation (Chef de projet) pour vous permettre de développer vos compétences sur les activités du projet suivant.\nProjet : Application d'Intelligence Artificielle sur les métiers Supply Chain\nDans un contexte de chaînes d'approvisionnement de plus en plus complexes et réactives, l'objectif du projet est de développer des solutions d'Intelligence Artificielle pour automatiser des tâches clés de sourcing, d'analyse logistique et de planification.\nDéveloppement d'IA pour la Supply Chain :\nNLP pour l'analyse des descriptions produits et fournisseurs\nRetrieval-Augmented Generation (RAG) pour intégrer des données externes fiables\nMatching sémantique (ex : Sentence-BERT, MiniLM)\nKnowledge Graphs et ontologies pour structurer et aligner les informations (BoM, fournisseurs, scoring)\nRéconciliation sémantique pour fusionner des sources hétérogènes\nFuzzy matching, validation croisée, logique d'évaluation automatisée\nSimulation légère ou apprentissage par renforcement pour tester des scénarios de perturbation\nU",
+   "date": "2026-11-29T22:15:34.239Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9327007",
+   "description": "Description de l'entrepriseEnvie d'embarquer pour une nouvelle aventure professionnelle ? Rejoignez BPCE Financement ! Qui sommes-nous ? BPCE Financement est le premier acteur bancaire sur le marché du crédit à la consommation en France, offrant une gamme variée de solutions adaptées aux clients des réseaux coopératifs des Banques Populaires et Caisses d'Épargne notamment des prêts personnels et des crédits renouvelables. Rejoindre BPCE Financement, c'est intégrer une entreprise à taille humaine au sein du deuxième groupe bancaire en France, qui compte près de 105 000 collaborateurs. Poste et missionsAu sein de la Direction Commerciale de BPCE Financement, vous rejoignez la Coordination Commerciale, une équipe à taille humaine de 5 collaborateurs au cœur du pilotage de la performance et de l'accompagnement des équipes commerciales. En tant que chargé(e) de Coordination Commerciale Data Analyst, votre mission principale consiste à valoriser la donnée pour produire des analyses et des outils de pilotage au service de la performance commerciale. Vous travaillez en étroite collaboration avec les équipes Data et SI et contribuez aux projets transverses liés à la donnée et au reporting. Au quotidien, vous serez amené à : - Produire des analyses et études commerciales en réponse aux besoins métiers, afin d'identifier les tendances et leviers de développement. - Concevoir et faire évoluer les outils de pilotage, les indicateurs clés et les tableaux de bord, notamment sous Power BI.- ",
    "source": "France Travail",
    "score": 12,
    "matched": [
-    "rag",
-    "nlp"
+    "power bi",
+    "tableau",
+    "data analyst"
    ]
   },
   {
@@ -975,22 +610,19 @@
    ]
   },
   {
-   "id": "js-NTNCRGEtWG5scWN6S19ELUFBQUFBQT09OkVzc0JD",
-   "title": "AI Tech Lead Courbevoie – Développement IA, architecture & déploiement – CDI 60-75k€",
-   "company": "COMPAGNIE DE SAINT-GOBAIN",
-   "location": "Courbevoie, FR",
-   "contract": "À plein temps",
-   "date": "2026-11-28T00:00:00.000Z",
-   "url": "https://offres-travail.com/emploi/ai-tech-lead-courbevoie-developpement-ia-architecture-deploiement-cdi-60-75k/courbevoie/690877",
-   "description": "Pourquoi a-t-on besoin de vous?\nVous allez contribuer au développement, à l'industrialisation et au déploiement à grande échelle de solutions d'Intelligence Artificielle pour les différents métiers et pays du Groupe.\n\nAu sein de l'équipe, vous occuperez le rôle de Tech Lead AI (H/F). À ce titre, vous aurez les responsabilités suivantes :\n\nDéfinir et piloter l'architecture technique des solutions IA, de leur conception jusqu'à leur mise en production, en coordination avec les différentes équipes impliquées dans le projet (CRM, ERP, équipes applicatives, plateformes IA, etc.).\nAssurer le développement des solutions techniques, guider les choix technologiques et accompagner les data scientists et développeurs dans la réalisation des solutions.\nConcevoir et développer des solutions faisant appel à des techniques avancées d'IA, notamment de Generative AI, Machine Learning, NLP et Deep Learning.\nS'appuyer sur les fondations et standards technologiques du Groupe, en collaboration avec l'équipe AI Foundations de Group IT, en privilégiant la réutilisation des composants et actifs existants.\nFavoriser la conception de composants réutilisables et le passage à l'échelle des solutions, afin de faciliter leur déploiement dans plusieurs pays, métiers ou environnements.\nCoordonner les dépendances techniques avec les autres équipes IT et garantir la cohérence de la solution avec l'écosystème applicatif dans lequel elle s'intègre.\nAccompagner l'industrialisation, l'intégration et le déploiemen",
-   "source": "Offres-Travail.com",
-   "score": 12,
+   "id": "ft-216ZDCY",
+   "title": "Machine Learning Engineer, pricing dynamique (H/F)",
+   "company": "MD2 INDUSTRIES",
+   "location": "75 - Paris 9e Arrondissement",
+   "contract": "CDI",
+   "date": "2026-11-28T22:33:00.149Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZDCY",
+   "description": "MD2 Industries (Groupe CREAT), assistance technique et ingénierie, recrute un ou une Machine Learning Engineer pour une mission de 12 mois chez un grand acteur du retail sportif, à Paris (déplacements possibles à Lille).\n\nLe contexte : une équipe data pricing qui fait passer la tarification d'un modèle traditionnel à une tarification dynamique et prédictive, en équilibrant rentabilité et valeur perçue par les clients.\n\nVotre mission :\n- Concevoir et développer les algorithmes de pricing, de l'analyse exploratoire au modèle\n- Industrialiser et mettre en production les modèles (MLOps)\n- Faire évoluer les produits data qui pilotent les prix\n\nVotre profil :\n- Expérience confirmée en machine learning jusqu'à la mise en production\n- Pratique du MLOps, idéalement sur des sujets de pricing\n\nConditions : poste salarié MD2 Industries.\n\nCandidature : envoyez votre CV et votre salaire souhaité à recrutement@groupecreat.com",
+   "source": "France Travail",
+   "score": 11,
    "matched": [
-    "generative ai",
     "machine learning",
-    "deep learning",
-    "nlp",
-    "data scientist"
+    "mlops"
    ]
   },
   {
@@ -1023,22 +655,6 @@
    "score": 11,
    "matched": [
     "genai",
-    "agent"
-   ]
-  },
-  {
-   "id": "ft-9190986",
-   "title": "Ingénieur Programme Intelligence Artificielle (H/F)",
-   "company": "Groupe Talents Handicap",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-11-26T03:25:09.843Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9190986",
-   "description": "Description du poste :\n\nEn tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Sopra Steria recherche actuellement des profils :\n\nDescription du poste\n\nCONTEXTE DE LA MISSION\n\nDans une dynamique d'accélération de mise à disposition de solutions IA Générative pour nos clients, nous avons engagé des partenariats stratégique majeur avec les principaux acteurs du marché Mistral.AI, Anthropic, Open AI, Microsoft, Gooogle. pour fournir des solutions à l'échelle adaptées aux cas d'usage pour des déploiements massifs.\n\nL'Ingenieur IA intervient au sein de notre organisation pour contribuer dans la conception, la cohérence et l'évolutivité de l'architecture IA. Il/elle est garant(e) du socle, sécurité, mutualisabilité, performance et délai de mise en œuvre des cas d'usage IA dans les SI complexe et fortement régulés.\n\nMISSIONS PRINCIPALES***Concevoir et développer des solutions d'IA générative et agentique exploitant les plateformes selon les spécifications métier, en assurant leur qualité technique et leur conformité réglementaire\n* Intégrer, configurer et optimiser les modèles de langage pour les cas d'usage à déploiement massif, en évaluant les modèles et composants les plus adaptés aux contraintes de performance, de coûts et de conformité\n* Implémenter des pipelines techniques",
-   "source": "France Travail",
-   "score": 11,
-   "matched": [
-    "ia générative",
     "agent"
    ]
   },
@@ -1085,102 +701,6 @@
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9287556",
    "description": "RESPONSABILITÉS : \n\nLe poste\nDans le cadre de notre développement, nous recherchons un Responsable IA & Data afin de structurer et accélérer l'exploitation de la donnée et de l'intelligence artificielle au service de nos métiers.\nRattaché(e) à la Direction Technique, vous aurez pour mission de structurer la gouvernance de la donnée et de l'intelligence artificielle afin d'en faire un levier de performance, de qualité et d'innovation pour l'ensemble de nos métiers. Le poste peut être localisé sur Paris, Lyon ou Aix.\nVéritable référent de la gouvernance Data & IA, vous définissez le cadre de gestion des données et des usages de l'intelligence artificielle à l'échelle de l'entreprise. En particulier :\n - Cartographier, structurer et améliorer la qualité des données de l'entreprise,\n - Mettre en place la gouvernance Data et IA,\n - Décliner la charte IA du groupe et définir les usages autorisés,\n - Garantir la conformité au RGPD et à l'AI Act,\n - Développer une bibliothèque de prompts et de cas d'usage métiers,\n - Superviser les assistants et agents IA métiers,\n - Piloter les POC et accompagner leur industrialisation.\n\n\n#SOM\n#LI-AN1\n\nPROFIL RECHERCHÉ : \n\nProfil recherché\nDe formation Ingénieur BAC+5 avec une spécialité data et intelligence artificielle, vous avez 5 ans d'expérience dans la data, le digital ou l'IA.\nVous avez une expérience en gouvernance de la donnée, au pilotage de projets transverses et en transformation digitale. Vous maitrisez les technologies d'IA générative ",
    "source": "France Travail",
-   "score": 11,
-   "matched": [
-    "ia générative",
-    "agent"
-   ]
-  },
-  {
-   "id": "ft-9219112",
-   "title": "Ingénieur(e) IA Générative (Web & Mobile) - Digital Factory - Lille H/F",
-   "company": "Non précisé",
-   "location": "67 - Nordheim",
-   "contract": "CDI",
-   "date": "2026-11-26T14:31:10.933Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9219112",
-   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Sopra Steria recherche actuellement des profils :\nDescription du poste\nVotre rôle et vos missions :\nAu sein de la Digital Factory, vous concevez et développez des produits Web et Mobile de nouvelle génération en intégrant nativement les capacités de l'IA générative.\nVous contribuez à la création d'expériences utilisateur innovantes où copilotes, assistants et agents IA deviennent de véritables composants du produit.\nEnfin, vous participez également à l'évolution de nos pratiques de développement augmentées par l'IA afin d'accélérer la livraison de produits robustes et performants.\nVous serez amené à :\nConcevoir & créer des apps Web (React, Angular) ou mobiles (Kotlin, Swift, KMP, Flutter, React Native)\nMettre en œuvre les nouvelles techniques de fabrication :  génération de code et de tests, revue de code, documentation et workflows de développement augmentés par l'IA.\nParticiper à la veille et à la recherche appliquée autour de l'Agentic AI.\nEncadrement d'équipes, coaching technique.",
-   "source": "France Travail",
-   "score": 11,
-   "matched": [
-    "ia générative",
-    "agent"
-   ]
-  },
-  {
-   "id": "ft-9209128",
-   "title": "Ingénieur de recherche pour la conception et validation des architectures d'ia générative/agentique de confiance (h/f) (H/F)",
-   "company": "Non précisé",
-   "location": "91 - Palaiseau",
-   "contract": "CDI",
-   "date": "2026-11-26T08:15:44.613Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9209128",
-   "description": "Lieu : Palaiseau, France\n\nConstruisons ensemble un avenir de confiance\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d'activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l'environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d'euros par an en Recherche & Développement, notamment dans des domaines clés de l'innovation tels que l'IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays. \n\n\n\n\n\n\nNos engagements, vos avantages- Une réussite portée par notre excellence technologique, votre expérience et notre ambition partagée\n\n- Un package de rémunération attractif\n\n- Un développement des compétences en continu : parcours de formation, académies et communautés internes\n\n- Un environnement inclusif, bienveillant et respectant l'équilibre des collaborateurs\n\n- Un engagement sociétal et environnemental reconnu\n\n\n\n\n\nVotre quotidienThales Research&Technology, notre centre de recherche dans les domaines matériels, et CortAIx Labs, notre centre de recherche en IA et digital ont pour mission de proposer des innovations de ruptures, de maintenir et d'accroitre l'avance technologique et d'en assurer la compétitivité pour le groupe.\n\nThales, acteur majeur de la cybersécurité et des systèmes critiques, investit dans l'IA de confiance : valide, exp",
-   "source": "France Travail",
-   "score": 11,
-   "matched": [
-    "ia générative",
-    "agent"
-   ]
-  },
-  {
-   "id": "ft-9195259",
-   "title": "Ingénieur(e) IA Générative (Web & Mobile) - Digital Factory - Lille (H/F)",
-   "company": "SOPRA STERIA GROUP",
-   "location": "59 - Lezennes",
-   "contract": "CDI",
-   "date": "2026-11-26T04:31:01.136Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9195259",
-   "description": "Description du posteVotre rôle et vos missions :Au sein de la Digital Factory, vous concevez et développez des produits Web et Mobile de nouvelle génération en intégrant nativement les capacités de l'IA générative.Vous contribuez à la création d'expériences utilisateur innovantes où copilotes, assistants et agents IA deviennent de véritables composants du produit.Enfin, vous participez également à l'évolution de nos pratiques de développement augmentées par l'IA afin d'accélérer la livraison de produits robustes et performants. Vous serez amené à :Concevoir & créer des apps Web (React, Angular) ou mobiles (Kotlin, Swift, KMP, Flutter, React Native)Mettre en œuvre les nouvelles techniques de fabrication :  génération de code et de tests, revue de code, documentation et workflows de développement augmentés par l'IA.Participer à la veille et à la recherche appliquée autour de l'Agentic AI.Encadrement d'équipes, coaching technique.\n            ",
-   "source": "France Travail",
-   "score": 11,
-   "matched": [
-    "ia générative",
-    "agent"
-   ]
-  },
-  {
-   "id": "js-bkNxYVg4eHF2bHNZQ0xhT0FBQUFBQT09OkVzd0JD",
-   "title": "Data scientist F/H",
-   "company": "APEC - Offres Gratuites",
-   "location": "Niort, FR",
-   "contract": "À plein temps",
-   "date": "2026-11-26T00:00:00.000Z",
-   "url": "https://www.meteojob.com/jobs/57798395",
-   "description": "Description du poste\nDescription du poste\n\nDans le cadre du développement de projets Data et Intelligence Artificielle dans le secteur de l'assurance, nous recherchons un(e) Data Scientist H/F pour accompagner nos équipes dans l'exploitation et la valorisation des données.\n\nVous interviendrez sur des projets à fort enjeu métier, depuis l'analyse des données jusqu'à la conception, l'évaluation et la mise en œuvre de modèles statistiques et de Machine Learning.\n\nVous travaillerez en étroite collaboration avec les équipes Data, IT et métiers afin de transformer les données en solutions concrètes et exploitables.\n\nVos missions\n\nAu quotidien, vous serez amené(e) à :\n\n•\nCollecter, explorer et analyser des données provenant de différentes sources.\n\n•\nIdentifier les tendances, corrélations et informations pertinentes pour répondre aux problématiques métiers.\n\n•\nConstruire et développer des modèles statistiques et de Machine Learning.\n\n•\nSélectionner les méthodes et algorithmes les plus adaptés aux problématiques rencontrées.\n\n•\nÉvaluer, interpréter et améliorer les performances des modèles.\n\n•\nPréparer, nettoyer et transformer les données nécessaires aux analyses.\n\n•\nConcevoir des indicateurs permettant de mesurer la performance des modèles et des processus.\n\n•\nParticiper à la mise en production et à l'industrialisation des modèles.\n\n•\nCollaborer avec les Data Engineers et les équipes techniques sur les pipelines de données.\n\n•\nRestituer les résultats des analyses auprès des équipes ",
-   "source": "Meteojob",
-   "score": 11,
-   "matched": [
-    "machine learning",
-    "data scientist"
-   ]
-  },
-  {
-   "id": "js-bmhCM18zdG9jVVZoWTQyc0FBQUFBQT09OkVzd0JD",
-   "title": "Ingénieur Ml – Déploiement Ia & Mlops (Télétravail Ponctuel) - €40.000 - €60.000 Par An",
-   "company": "Business At Work",
-   "location": "Antony, FR",
-   "contract": "À plein temps",
-   "date": "2026-11-26T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/e45fae46710430ab85d2398004bcbe95",
-   "description": "Ingénieur Machine Learning recherché à Lyon pour développer et déployer des modèles IA, automatiser leur cycle de vie et collaborer avec les équipes. Expérience de plus de 5 ans requise.",
-   "source": "Jobijoba",
-   "score": 11,
-   "matched": [
-    "machine learning",
-    "mlops"
-   ]
-  },
-  {
-   "id": "js-cmozbHFCUkJVUjh5Q2pkWUFBQUFBQT09OkVzd0JD",
-   "title": "Ingénieur IA générative (F/H) - CDI - Lille",
-   "company": "Talan",
-   "location": "FR",
-   "contract": "À plein temps",
-   "date": "2026-11-26T00:00:00.000Z",
-   "url": "https://bebee.com/fr/jobs/ingenieur-ia-generative-cdi-lille-talan-lille-hauts-de--t7xk-981798388",
-   "description": "Fondé en France, Talan est aujourd’hui un groupe international qui accompagne ses clients dans leur transformation Data &\n\n• IA, de bout en bout, en combinant conseil en management et expertise technologique. Avec plus de 6000 collaborateurs sur 5 continents, nous accélérons les transformations de nos clients à travers des partenariats de long terme, en créant un impact mesurable et durable. Notre proposition de valeur repose sur un écosystème d’innovation structuré : 2 500 experts Data &\n• IA, des solutions propriétaires construites sur des modèles avancés et un laboratoire de recherche dédié à l’innovation tant fondamentale qu’appliquée. Nous traduisons l’innovation technologique en avantage concurrentiel depuis plus de 20 ans dans des secteurs stratégiques : banques et services financiers, énergie, transport et mobilité, luxe et distribution, santé. Porté par sa promesse de Positive Innovation, Talan s’impose comme un acteur de référence pour répondre à la complexité croissante des environnements économiques, technologiques et réglementaires. Nous sommes également une entreprise responsable, reconnue par ses collaborateurs et attachée à la diversité. Des aménagements peuvent être proposés si vous êtes en situation de handicap. Retrouvez nos engagements RSE ici et nos actions en faveur de la diversité ici. Description du poste Envie d'évoluer sur des projets à fort enjeu autour de l'IA Générative, des systèmes multi-agents et de l'industrialisation des solutions IA dans des",
-   "source": "BeBee",
    "score": 11,
    "matched": [
     "ia générative",
@@ -1243,22 +763,6 @@
    "matched": []
   },
   {
-   "id": "ft-9223385",
-   "title": "Agro Modélisateur ou Modélisatrice en monitoring/élevage F/H - ITK",
-   "company": "ITK",
-   "location": "35 - Châteaubourg",
-   "contract": "CDI",
-   "date": "2026-11-26T20:13:30.131Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9223385",
-   "description": "Votre mission\nVous développerez, au sein d'une équipe de modélisatrices/modélisateurs et zootechniciens talentueux, des algorithmes basés sur des approches de Deep Learning et de Machine Learning qui permettent de décrire le comportement zootechnique des bovins équipés de nos colliers accéléromètres. Ces algorithmes sont intégrés dans les outils de monitoring et de suivi du bien-être animal et sont utilisés par des techniciens et par des agriculteurs, que ce soit en France ou à l'étranger.\n \nVous participerez à accompagner les changements de l'agriculture et de l'élevage nécessaires à l'adaptation au dérèglement climatique.\n \nAu sein de cette équipe où la synergie collective prend toute sa dimension au travers de l'agilité, vous serez amenés à :\n \n- \nAnalyser et comprendre les problématiques zootechniques des acteurs du terrain en appui du product owner de votre projet ;\n \n- \nFaire la bibliographie scientifique et technique pour déterminer la meilleure réponse à ces problématiques ;\n \n- \nDiscuter avec les membres de l'équipe des réponses envisagées et choix de la plus pertinente ;\n \n- \nFixer des stratégies pour constituer les bases de données nécessaires à la réalisation des modèles ;\n \n- \nDévelopper et mettre en place les meilleurs modèles d'intelligence artificielle pour faire des modèles de prédiction du comportement animal efficaces et évolutifs ;\n \n- \nRéfléchir à la meilleure façon de représenter les sorties du modèle pour un utilisateur ;\n \n \nVOTRE ENVIRONNEMENT\n \nVous ",
-   "source": "France Travail",
-   "score": 10,
-   "matched": [
-    "machine learning",
-    "deep learning"
-   ]
-  },
-  {
    "id": "ft-9303520",
    "title": "Responsable d'Affaires Junior - Intelligence Artificielle F/H ",
    "company": "Non précisé",
@@ -1272,20 +776,17 @@
    "matched": []
   },
   {
-   "id": "ft-9214663",
-   "title": "Stage Innovation : Ingénieur Intelligence Artificielle H/F",
-   "company": "Non précisé",
-   "location": "92 - Sèvres",
+   "id": "ft-9316173",
+   "title": "CTO, CIO & IA - Consultant-e Junior en Transformation Digitale - CTO/CIO Advisory - CDI (H/F)",
+   "company": "WAVESTONE",
+   "location": "92 - Nanterre",
    "contract": "CDI",
-   "date": "2026-11-26T14:25:23.237Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9214663",
-   "description": "A la Direction de l'Innovation, nous menons des projets de recherche sur des champs d'expérimentation très larges et multi-sectoriels.\nCes projets innovants, développés en équipes, sont encadrés par nos experts au sein des ALTEN Labs (IDF, Toulouse, Grenoble, Rennes et Sophia Antipolis), et tentent de répondre aux enjeux de nos clients en leur fournissant des solutions technologiques originales et disruptives.\nAu sein de notre Lab de Sèvres, vous serez accompagné(e) par un Pilote Innovation (Chef de projet) pour vous permettre de développer vos compétences sur les activités du projet suivant.\nProjet : IA Explicable\nLe sujet de l'IA Explicable suscite beaucoup d'intérêt dans la communauté scientifique. Ceci s'explique principalement par l'utilisation massive des algorithmes d'apprentissage automatique (Machine Learning et Deep Learning), et plus particulièrement des méthodes dites « boîtes noires » qui privilégient la performance prédictive à la compréhension de leur fonctionnement et par conséquent à la décision préconisée. Le besoin de générer des explications compréhensibles par les humains reste un défi ouvert. Pour renforcer la confiance dans l'IA, il faut rendre les décisions préconisées par la machine explicables et transparentes.  \nLe projet est appliqué à un cas d'usage concernant les débats politiques.\nMissions confiées :\nDétecter automatiquement certains actes rhétoriques (ex.: attaques ad hominem, interruptions, appels à l'émotion) dans des vidéos de débats télévis",
+   "date": "2026-11-29T04:30:56.149Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9316173",
+   "description": "Description du posteLa business unit CTO Advisory est composée d'un collectif multi-compétences, de plus de 600 consultant-es, qui combinent compréhension des enjeux business des clients et expertise technologique de premier plan. L'objectif de ces équipes est de contribuer à positionner Wavestone comme le partenaire conseil de confiance des Chiefs Technology Officer (CTO) à l'ère de l'IA dans leurs transformations technologiques et organisationnelles les plus ambitieuses. Une mission qui adresse des clients grands comptes français et internationaux de tous secteurs d'activité : banque, énergie, transport, luxe, services, secteur public.en collaboration avec les autres business units du cabinet.Face à l'accélération de la numérisation des entreprises, à l'urgence de la transition climatique et à une concurrence exacerbée venant notamment de l'irruption de nouveaux acteurs issus de la tech, les Chiefs Technology Officers doivent répondre aux enjeux suivants :Accompagner les métiers dans leur transition vers le Cloud et les réseaux de nouvelles générations ;Adapater le SI aux évolutions induites par l'IATransformer l'environnement de travail des collaborateurs pour amener plus d'efficacité, de collaboration et d'innovation ;Construire des plateformes technologiques plus agiles et tournées vers le business, pour supporter la data et les applications ;Faire évoluer les organisations IT pour les rendre plus efficaces, agiles et orientées vers la valeur client;Mettre en place une d",
    "source": "France Travail",
    "score": 10,
-   "matched": [
-    "machine learning",
-    "deep learning"
-   ]
+   "matched": []
   },
   {
    "id": "ft-9238970",
@@ -1315,24 +816,6 @@
    "source": "France Travail",
    "score": 9,
    "matched": [
-    "machine learning",
-    "python"
-   ]
-  },
-  {
-   "id": "js-U3d4YmlHa2JpVm5GR0w5M0FBQUFBQT09OkVzc0JD",
-   "title": "Ingénieur Développeur IA Senior - Llm & Évaluation K143 H/F",
-   "company": "Kaiman Services",
-   "location": "FR",
-   "contract": "À plein temps",
-   "date": "2026-11-27T00:00:00.000Z",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85933451.html",
-   "description": "Les missions du poste\n\nKAIMAN Services - L'humain au coeur de la tech\n\nChez KAIMAN Services, nous pensons que la vraie richesse d'une ESN, ce sont ses collaborateurs. Depuis plus de 10 ans, nous développons une entreprise à taille humaine, basée à Aix-en-Provence, avec une présence active dans tout le Sud-Est, à Lyon et à Paris. Notre mission : accompagner nos clients dans leurs projets IT, en plaçant l'humain, la transparence et la qualité au centre de chaque action.\n\nNos domaines d'expertise\n\nNous intervenons sur 3 grands pôles techniques :\n\nDéveloppement & Ingénierie logicielle\n\nApplications sur-mesure, API, outils métiers, DevOps, front/back-end, en environnement PHP, Symfony, JavaScript, Python, .NET, Java...\n\nData & Intelligence Artificielle\n\nCollecte, traitement et valorisation de données, automatisation, IA, machine learning, analyse prédictive.\n\nInfrastructure, Cloud & Cybersécurité\n\nSystèmes et réseaux, cloud (Azure, AWS, GCP), support, supervision, sécurité, maintien en conditions opérationnelles.\n\nUne ESN centrée sur ses collaborateurs\n\nChez KAIMAN Services, chaque collaborateur est accompagné avec proximité, respect et bienveillance.\nNous croyons qu'un consultant épanoui, qui comprend son rôle et sa trajectoire, est un acteur clé de la réussite des projets.\n\nPas de missions imposées.\nDes parcours personnalisés selon vos envies et vos compétences.\nUne relation directe avec la direction, fluide et sans superflu.\n\nNos engagements RH\n\nFavoriser l'épanouissement perso",
-   "source": "Hellowork",
-   "score": 9,
-   "matched": [
-    "llm",
-    "gcp",
     "machine learning",
     "python"
    ]
@@ -1368,36 +851,6 @@
    ]
   },
   {
-   "id": "ft-9223629",
-   "title": "Chargé de Travaux Électricité - Nucléaire / Industrie F/H - OET Automation",
-   "company": "OET Automation",
-   "location": "50 - Cherbourg-en-Cotentin",
-   "contract": "CDI",
-   "date": "2026-11-26T20:13:48.102Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9223629",
-   "description": "Rejoignez OET et participez au développement de nos activités dans le secteur du nucléaire !\n \n\nDans le cadre de notre stratégie de développement de l'activité nucléaire Nord-Ouest, OET recrute un Chargé de Travaux Électricité - Nucléaire /Industrie.\n \n\nRattaché au Responsable Chantier, vous assurez la préparation, l'organisation et le suivi des travaux. Vous êtes l'interlocuteur opérationnel des équipes et des différents intervenants, avec pour objectif de garantir la qualité des réalisations, le respect des délais et la sécurité sur site.\n \n\nA ce titre, vos missions sont les suivantes :\n \n\n-  Assurer la préparation et l'encadrement des travaux (visite site client, demande de personnel, rédaction du plan de prévention, accueil et présentation du chantier aux collaborateurs affectés, etc.)\n-  Participer activement à l'exécution des travaux :\n-  Lecture et analyse des plans de montage\n-  Pose de chemins de câbles et tirage de câbles (câbles de puissance, commande courants forts/faibles)\n-  Raccordement et câblage (pose et raccordement des appareillages, équipement machines, raccordement capteurs, moteurs, actionneurs)\n-  Réaliser les essais de mise sous tension\n-  Effectuer les tests des chaînes de sécurité (arrêts d'urgence, accès machine, etc.)\n-  Réaliser les tests d'entrées/sorties avec les automaticiens\n-  Animer les équipes chantier et participer à l'amélioration continue de nos méthodes de travail\n-  Assurer le suivi des heures de chantier\n-  Veiller à l'application et ",
-   "source": "France Travail",
-   "score": 8,
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "id": "ft-9223408",
-   "title": "Technicien SAV Mise en route F/H - OET Automation",
-   "company": "OET Automation",
-   "location": "35 - Betton",
-   "contract": "CDI",
-   "date": "2026-11-26T20:13:30.145Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9223408",
-   "description": "Vous aimez être au plus proche du terrain et êtes mobile ?\n \nVous avez le sens du service et aimez diagnostiquer les éventuels dysfonctionnements et définir les solutions adaptées ?\n \n \n \nRejoignez-nous ! Nous recrutons un Technicien SAV Mise en route.\n \n \n \nIntégré à une équipe de 8 personnes, vous intervenez sur des projets d'extensions, de modifications, d'optimisation d'installations existantes ou de travaux neufs, pour des clients issus de secteurs industriels variés : agroalimentaire, céréalier, pharmaceutique et cosmétique, automobile, aéronautique, énergies renouvelables et infrastructures industrielles.\n \n \n \nVos missions sont les suivantes :\n \n- Participer aux démarrages d'usine et/ou de machines spécifiques \n- Réaliser les essais de mise sous tension \n- Effectuer les tests des chaînes de sécurité (arrêts d'urgence, accès machine, etc.) \n- Réaliser les tests d'entrées/sorties avec les automaticiens \n- Paramétrer et régler les équipements électriques (capteurs, variateurs, démarreurs, etc.) \n- Peut être amené à coordonner les travaux de mise en service en interface avec le client \n- Diagnostiquer et assurer le dépannage en cas de problèmes techniques \n- Veiller à l'application et au respect des règles de sécurité- De formation en électrotechnique ou en maintenance industrielle (CAP, Bac Pro, BTS), vous avez au moins 5 ans d'expérience en maintenance et/ou en électricité industrielle. \n- Vous aimez le travail de terrain et les déplacements réguliers en France, et save",
-   "source": "France Travail",
-   "score": 8,
-   "matched": [
-    "rag"
-   ]
-  },
-  {
    "id": "ft-9288240",
    "title": "Intelligence Artificielle - Ingénieur en Solutions IA (m/f/d) (réf. G) (H/F)",
    "company": "Non précisé",
@@ -1413,29 +866,14 @@
    ]
   },
   {
-   "id": "ft-9214659",
-   "title": "Stage Innovation : Ingénieur Intelligence Artificielle / Bot et Recommender System H/F",
-   "company": "Non précisé",
-   "location": "92 - Sèvres",
+   "id": "ft-216ZDDM",
+   "title": "Ingénieur logiciel déploiement SAP S/4HANA (H/F)",
+   "company": "MD2 INDUSTRIES",
+   "location": "59 - Villeneuve-d'Ascq",
    "contract": "CDI",
-   "date": "2026-11-26T14:25:23.239Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9214659",
-   "description": "A la Direction de l'Innovation, nous menons des projets de recherche sur des champs d'expérimentation très larges et multi-sectoriels.\nCes projets innovants, développés en équipes, sont encadrés par nos experts au sein des ALTEN Labs (IDF, Toulouse, Grenoble, Rennes et Sophia Antipolis), et tentent de répondre aux enjeux de nos clients en leur fournissant des solutions technologiques originales et disruptives.\nAu sein de notre Lab de Sèvres, vous serez accompagné(e) par un Pilote Innovation (Chef de projet) pour vous permettre de développer vos compétences sur les activités du projet suivant.\nProjet : Amélioration d'un Système de Recommandation\nCe stage s'inscrit dans le cadre de l'évolution continue de l'application de gestion RH (plateforme de recrutement interne), qui intègre des fonctionnalités d'Intelligence artificielle de type « Recommender System » que nous avons conçues et utilisons.\nLe/la stagiaire aura pour mission de rechercher, d'évaluer et d'intégrer de nouvelles approches d'IA (qualification automatique des besoins par LLM, appariement sémantique avancé et montée en charge) afin d'optimiser la pertinence, la précision et la robustesse des recommandations.",
-   "source": "France Travail",
-   "score": 8,
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "id": "ft-9214655",
-   "title": "Stage Innovation : Ingénieur Intelligence Artificielle / Optimisation H/F",
-   "company": "Non précisé",
-   "location": "92 - Sèvres",
-   "contract": "CDI",
-   "date": "2026-11-26T14:25:22.418Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9214655",
-   "description": "A la Direction de l'Innovation, nous menons des projets de recherche sur des champs d'expérimentation très larges et multi-sectoriels.\nCes projets innovants, développés en équipes, sont encadrés par nos experts au sein des ALTEN Labs (IDF, Toulouse, Grenoble, Rennes et Sophia Antipolis), et tentent de répondre aux enjeux de nos clients en leur fournissant des solutions technologiques originales et disruptives.\nAu sein de notre Lab de Sèvres, vous serez accompagné(e) par un Pilote Innovation (Chef de projet) pour vous permettre de développer vos compétences sur les activités du projet suivant.\nProjet : Étude d'un problème d'équilibrage réactif de lignes d'assemblage\nDans le cadre d'un projet de R&D visant à développer le pilotage intelligent et résilient d'une usine, ALTEN souhaite concevoir un système capable d'anticiper les perturbations industrielles, de simuler leurs impacts et de proposer des stratégies d'adaptation en temps réel. Le projet s'appuie sur des travaux déjà réalisés autour du jumeau numérique pour la logistique interne et d'algorithmes de robotique mobile afin de construire la prochaine génération de copilotes industriels.\nMissions confiées :\nAnalyser les flux logistiques et de production d'une usine virtuelle.\nModéliser des scénarios et des situations de perturbation (pannes, absentéisme, etc.).\nDévelopper des algorithmes d'aide à la décision et de reconfiguration dynamique.\nÉvaluer l'impact de différentes stratégies de pilotage sur les performances industri",
+   "date": "2026-11-28T23:39:11.485Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZDDM",
+   "description": "MD2 Industries (Groupe CREAT), assistance technique et ingénierie, recrute un ou une Ingénieur logiciel pour accompagner le déploiement de SAP S/4HANA en production, chez un grand acteur du retail sportif, à Villeneuve-d'Ascq.\n\nLe contexte : la transformation digitale de la supply chain, avec la mise en place de S/4HANA comme solution de gestion de la production.\n\nVotre mission :\n- Préparer les données à migrer (extraction, nettoyage) et suivre leur intégration dans S/4 et les systèmes connectés\n- Gérer les erreurs sur les différents environnements\n- Industrialiser et optimiser le processus de migration\n- Réaliser du paramétrage et des adaptations techniques\n- Accompagner les équipes de déploiement sur la partie technique\n\nVotre profil :\n- Expérience technique sur SAP, idéalement S/4HANA\n- Pratique de la migration de données\n\nConditions : poste salarié MD2 Industries.\n\nCandidature : envoyez votre CV et votre salaire souhaité à recrutement@groupecreat.com",
    "source": "France Travail",
    "score": 8,
    "matched": [
@@ -1443,19 +881,48 @@
    ]
   },
   {
-   "id": "ft-9214654",
-   "title": "Stage Innovation : Ingénieur Intelligence Artificielle / NLP H/F",
-   "company": "Non précisé",
-   "location": "35 - Rennes",
+   "id": "ft-216YNNS",
+   "title": "Gestionnaire Infrastructure Matériel Logiciel Informatique (IML) (H/F)",
+   "company": "CAISSE D'ASSURANCE RETRAITE ET DE LA SAN",
+   "location": "33 - BORDEAUX",
    "contract": "CDI",
-   "date": "2026-11-26T14:25:22.414Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9214654",
-   "description": "A la Direction de l'Innovation, nous menons des projets de recherche sur des champs d'expérimentation très larges et multi-sectoriels.\nCes projets innovants, développés en équipes, sont encadrés par nos experts au sein des ALTEN Labs (IDF, Toulouse, Grenoble, Rennes et Sophia Antipolis), et tentent de répondre aux enjeux de nos clients en leur fournissant des solutions technologiques originales et disruptives.\nAu sein de notre Lab de Rennes, vous serez accompagné(e) par un Pilote Innovation (Chef de projet) pour vous permettre de développer vos compétences sur les activités d'un des projets suivants (plusieurs stages à pourvoir).\nProjet : Service IA opérationnels et Paiement Agentique \nLe protocole UPC (Universal Commerce Protocole), standardise les échanges initiés par des Agents Intelligents missions pour effectuer des achats. Ce stage propose :\nUne veille sur l'architecture, les mécanismes de sécurité et les cas d'usage d'UPC\nLe développement d'un démonstrateur simulant des scénarios de paiements autonomes (ex : achats programmés, validation multi-agents).\nUne analyse critique des défis (interopérabilité, conformité réglementaire) et des opportunités pour l'écosystème bancaire et fintech.\nProjet : Exploration de la programmation en langage naturel vers un langage exécutable\nALTEN souhaite disposer d'une plateforme expérimentale donnant les moyens de montrer à ses clients de nouvelles approches en matière d'écriture et d'exécution de scénarios en langage naturel (NLP).  \nNo",
+   "date": "2026-11-27T14:02:46.040Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216YNNS",
+   "description": "La Caisse d'Assurance Retraite et de la Santé au Travail (CARSAT) est un organisme de droit privé chargé de l'exécution d'une mission de service public. \nElle intervient dans la préparation et le paiement de la retraite, l'accompagnement social des personnes en difficulté ainsi que la prévention et la tarification des risques professionnels.\nNous recrutons actuellement un poste de Gestionnaire IML (Infrastructure Matériel Logiciel / Technicien, Technicienne Informatique à pourvoir au sein du service GEREMI de l'Informatique Régionale de la Carsat Aquitaine.\n\nMISSIONS/ACTIVITES\nAu sein du service GEREMI, la personne recrutée exercera les missions suivantes :\n\n1. La gestion du parc informatique :\n- Assurer la gestion des mouvements de matériels (équipements informatiques, téléphonie, logiciels, .) gérés par l'Informatique Régionale de la Carsat Aquitaine. \n- Assurer le suivi et la mise à jour de l'outil de gestion du parc informatique.\n- Assurer la transmission d'informations auprès des services partenaires (DCAM, services comptables, .).\n- Organiser et gérer les opérations d'inventaire sur l'ensemble des sites, y compris les sites distants et les postes en télétravail.\n- Administrer l'outil de gestion du parc : gestion des profils utilisateurs et utilisatrices, paramétrage des outils, réalisation de reporting, .\n- Participer au suivi administratif des contrats de garantie et de maintenance des biens informatiques.\n\n2. L'assistance aux utilisateurs et utilisatrices :\n- Particip",
    "source": "France Travail",
    "score": 8,
    "matched": [
-    "nlp",
-    "agent"
+    "rag"
+   ]
+  },
+  {
+   "id": "ft-9335945",
+   "title": "Responsable maîtrise d'ouvrage logiciel démonstrateur anti-drones f/h (H/F)",
+   "company": "Non précisé",
+   "location": "92 - Plessis-Robinson",
+   "contract": "CDI",
+   "date": "2026-11-30T08:15:46.107Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9335945",
+   "description": "MBDA est le seul groupe européen capable de concevoir et de produire des missiles et systèmes de missiles complexes pour répondre à toute la gamme des besoins opérationnels présents et futurs des trois forces armées (Terre, Marine, Air et Espace). \nLeader européen et acteur mondial, MBDA se positionne au coeur de la souveraineté de nos nations européennes et de leurs alliés en leur fournissant les capacités militaires indispensables à la protection de leur sécurité nationale et permettant leur indépendance stratégique. Les produits du Groupe sont en service dans plus de 90 forces armées dans le monde. Avec plus de 20 000 personnes travaillant ensemble en France, au Royaume-Uni, en Italie et en Allemagne, MBDA est l'exemple le plus abouti d'intégration industrielle réussie dans le secteur de la défense en Europe. Les compétences des collaborateurs couvrent tous les aspects de la conception, du développement, de la production, du support à nos clients et des fonctions support.\nChez MBDA, le sens de notre mission est ce qui nous unit : contribuer à la souveraineté des nations et préserver notre sécurité et notre liberté en Europe. Pour y parvenir, la collaboration et la confiance sont essentielles. MBDA doit relever des défis uniques pour répondre aux besoins des forces armées face à de nouvelles menaces. Motivés par les challenges technologiques, nous repoussons les limites de l'innovation, de la science et de la technologie pour développer des solutions au meilleur niveau.\n \nN",
+   "source": "France Travail",
+   "score": 8,
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "id": "ft-9331689",
+   "title": "Ingénieur / Ingénieure développement logiciel (H/F)",
+   "company": "Non précisé",
+   "location": "35 - Saint-Suliac",
+   "contract": "CDI",
+   "date": "2026-11-30T07:17:02.254Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9331689",
+   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. \n\nL'entreprise Sopra Steria recherche actuellement des profils :\n\nDescription du poste\n\nAfin de répondre aux besoins de nos clients dans la gestion de leur portefeuille de projets nous avons mis en place depuis plusieurs années un centre d'expertise sur le PPM Planisware.\n\nNos domaines d'intervention sont variés passant par\n- L'analyse et la spécification des besoins de nos clients,\n- L'intégration du produit dans les SI de nos clients,\n- La réalisation de son paramétrage,\n- La contribution aux phases de conduite du changement,\n- La prise en compte des montées de version,\n- La réalisation de la maintenance de l'application\n- L'apport d'expertise.\n\nPour compléter notre équipe, nous recherchons un(e) Ingénieur(e) spécialisé(e) dans le développement et l'implémentation du PPM Planisware afin de participer aux projets stratégiques de nos clients. Vous contribuerez à la mise en œuvre, au déploiement et à l'optimisation des processus métiers basés sur les différents modules du produit tout en apportant votre expérience technique et fonctionnelle sur Planisware.\n\nVos missions\n- Analyser le paramétrage et développement des composants logiciels applicatifs existants\n- Participer à l'élaboration des spécifications techniques de la solution\n",
+   "source": "France Travail",
+   "score": 8,
+   "matched": [
+    "rag"
    ]
   },
   {
@@ -1491,18 +958,19 @@
    ]
   },
   {
-   "id": "ft-9219101",
-   "title": "Business Analyst Data - Services Publics - Bordeaux H/F",
-   "company": "Non précisé",
-   "location": "08 - Girondelle",
-   "contract": "CDI",
-   "date": "2026-11-26T14:31:09.720Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9219101",
-   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Sopra Steria recherche actuellement des profils :\nDescription du poste\nVous êtes intégré(e) au sein de l'équipe Data et prenez en charge un périmètre fonctionnel Data de bout en bout.\nVous assurez l'interface entre les équipes métiers, les équipes de réalisation et les instances de pilotage afin de garantir la cohérence des solutions, la qualité des données et la couverture des exigences tout au long du cycle projet.\nEnvironnement de travail\nVous évoluez dans un environnement collaboratif et dynamique, au cœur des enjeux de gouvernance, de qualité et d'exploitation de la donnée. Vous travaillez avec de multiples parties prenantes et participez à la construction de solutions Data pérennes et à forte valeur ajoutée.\nLa mission\nEn tant que Business Analyst Data, vous pilotez un périmètre fonctionnel de bout en bout, du recueil des besoins jusqu'à la recette des solutions.\nVous garantissez la compréhension des besoins métiers, la cohérence fonctionnelle des solutions, la qualité des données et la bonne prise en compte des enjeux réglementaires et de gouvernance : \nRecueil et cadrage des besoins\nPiloter un périmètre fonctionnel Data simple à complexe en maîtrisant les engagements, les dépendances et les risques\nIdentifier,",
-   "source": "France Travail",
+   "id": "js-NHk3NkY0c1BUWVJvWnVWd0FBQUFBQT09OkVzd0JD",
+   "title": "CDI Consultant Data Analyst",
+   "company": "Liebherr",
+   "location": "FR",
+   "contract": "À plein temps",
+   "date": "2026-11-27T00:00:00.000Z",
+   "url": "https://fr.jooble.org/rjdp/-4324656010238287923",
+   "description": "Vos missionsRattaché au Directeur des Achats, vos missions seront les suivantes :Développer, maintenir et améliorer en continu les tableaux de bord KPI, les rapports et les analyses de données afin de soutenir la performance des Achats et la prise de décision.Analyser les données achats, fournisseurs et master data, tout en garantissant un haut niveau de qualité, de cohérence et de fiabilité des données.Gérer et améliorer les solutions existantes de Business Intelligence, de reporting et d’analyse.Traduire les besoins métiers en analyses exploitables et en solutions digitales permettant d’améliorer les processus et l’efficacité opérationnelle.Agir en tant que contributeur clé pour les systèmes, outils et solutions digitales liés aux Achats, en soutenant leur optimisation et leur développement.Collaborer avec les Achats, la Supply Chain, l’IT et le Contrôle de gestion dans le cadre de projets de digitalisation, d’amélioration des systèmes et de transformation.Structurer et déployer les bonnes pratiques BI, notamment en matière d’architecture, de conventions, de documentation, de tests et de standardisation des solutions de reporting.Contribuer aux projets d’amélioration continue des Achats, en soutenant l’optimisation des processus, l’organisation des activités, la préparation des audits et le pilotage de la performanceVotre profilProfil expert/senior disposant de plusieurs années d’expérience professionnelle en Business Intelligence, data analyst, business analysis ou dans un",
+   "source": "Jooble",
    "score": 8,
    "matched": [
-    "rag"
+    "tableau",
+    "data analyst"
    ]
   },
   {
@@ -1518,21 +986,6 @@
    "score": 7,
    "matched": [
     "gcp"
-   ]
-  },
-  {
-   "id": "ft-9190541",
-   "title": "Consultant-e Formateur-rice en Intelligence Artificielle (IA) (H/F)",
-   "company": "MyConnecting",
-   "location": "92 - Boulogne-Billancourt",
-   "contract": "CDI",
-   "date": "2026-11-26T03:01:55.888Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9190541",
-   "description": "MyConnecting IA est la filiale spécialisée en intelligence artificielle de MyConnecting, entreprise à mission et leader de la formation professionnelle depuis 19 ans (Langues, Soft skills, RSE, Management, Bureautique, Digital).\n\nEn plein essor, MyConnecting IA a déjà accompagné plus de 100 entreprises dans leur transformation. Tu évolueras dans un écosystème stimulant, piloté par Nicolas Guyon, expert reconnu, animateur du podcast Comptoir IA et organisateur du plus grand meetup francophone sur l'IA générative.\n\nTes missions\n\n* Animer des sessions de formation dynamiques et engageantes sur l'IA générative (Acculturation, prise en main d'outil tel que ChatGPT, Midjourney.)\n* Accompagner les entreprises dans l'appropriation de ces outils et dans leurs usages concrets\n* Construire des cas d'usage métiers percutants pour illustrer la valeur de l'IA dans les processus internes\n* Concevoir des supports pédagogiques innovants, adaptés à des publics variés\n* Collaborer directement avec l'équipe IA et contribuer activement à la croissance de notre offre\n\nPourquoi nous rejoindre ?\n\n* Pour être au cœur des transformations IA des entreprises\n* Pour monter en compétence dans un environnement expert, apprenant et fun\n* Pour intégrer une équipe bienveillante, passionnée et pluridisciplinaire\n* Pour contribuer à un projet ambitieux, à impact positif, avec un vrai sens\n\nTon profil\n\n* Issu du monde de la formation avec une expérience sur un poste équivalent\n* Une expérience en conseil ou en a",
-   "source": "France Travail",
-   "score": 7,
-   "matched": [
-    "ia générative"
    ]
   },
   {
@@ -1566,33 +1019,67 @@
    ]
   },
   {
-   "id": "ft-9217712",
-   "title": "Stage - Développement d'un assistant documentaire par IA générative - Défense et Sécurité - Toulouse H/F",
-   "company": "Non précisé",
-   "location": "31 - Toulouse",
+   "id": "ft-9302284",
+   "title": "Data Eng AWS - CDI (H/F)",
+   "company": "Collective.work",
+   "location": "75 - Paris",
    "contract": "CDI",
-   "date": "2026-11-26T14:29:25.746Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9217712",
-   "description": "Au sein de la Direction Technique de la Business Unit Défense & Sécurité et encadré(e) par un expert technique, vous évoluerez dans un environnement transverse vous amenant à échanger avec les différentes agences de la BU, des architectes logiciels, des experts en intelligence artificielle et des équipes innovation.\nVous collaborerez notamment avec les équipes de C2SO, fortement impliquées dans les projets d'innovation de la Business Unit. Cet environnement vous permettra d'être au contact de sujets à forte composante technologique dans des domaines tels que les jumeaux numériques, la simulation, les technologies immersives et l'intelligence artificielle.\nLe stage vise à concevoir et développer un assistant intelligent permettant d'exploiter un patrimoine documentaire existant et d'assister la production de documents techniques complexes. Le choix de l'architecture et des technologies fera partie intégrante du stage. Le prototype développé sera expérimenté par un groupe pilote d'utilisateurs métier afin d'évaluer sa pertinence et son potentiel d'industrialisation.\nMissions\nAnalyser et qualifier un corpus de documents techniques existants.\nRecueillir les besoins des utilisateurs et formaliser les principaux cas d'usage.\nComparer différentes solutions d'IA générative, de recherche documentaire et de gestion des connaissances.\nDéfinir une stratégie de structuration et de capitalisation reposant sur des métadonnées et des taxonomies métier.\nConcevoir et mettre en œuvre une archit",
+   "date": "2026-11-28T09:02:50.353Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9302284",
+   "description": "Salaire: 60000\n\nContexte et détails de la mission\n\nContexte :\n\nLe département Data IA (DaIA) est en charge de mettre à disposition des métiers un socle technologique transverse permettant de mettre en production et industrialiser les cas d'usage Data et IA en développant notamment une plateforme d'enrichissement des métadonnées des contenus (IA & GenAI)\n\nPrestations attendues : \n\nNous recherchons une prestation de Data Engineering pour nous aider à concevoir, construire et gérer notre infrastructure AWS.\n\nLivrables attendus : \n- Développement de la plateforme de microservices AWS\n\n * \n\n   Industrialisation des cas d'usage métiers du groupe en lien avec les media\n\n * \n\n   Assurer la qualité, la fiabilité et l'accessibilité des données.\n\n * \n\n   Développer les pipelines de traitement de données avec orientation media\n\n * \n\n   Collaborer avec les équipes de data science pour comprendre les besoins en données et mettre en place les solutions appropriées.\n\n * \n\n   Assurer la maintenance et l'optimisation des systèmes de données existants.\n\nExpertises requises (obligatoires) pour la réalisation de la prestation :\n\n * \n\n   Expérience en ingénierie de données, en particulier avec les technologies de big data : EXPERT\n\n * \n\n   Connaisse de l'ingénierie de traitement de la donnée non structurée : CONFIRME\n\n * \n\n   Connaissance en architecture micro service et l'utilisation d'API externe : CONFIRME\n\n * \n\n   Connaissance AWS (S3, Lambda, RDS, EventBridge) : CONFIRME\n\n * \n\n   Connaissance",
    "source": "France Travail",
    "score": 7,
    "matched": [
-    "ia générative"
+    "genai"
    ]
   },
   {
-   "id": "js-dGM5ZHRvanFCaWlJZFFhTEFBQUFBQT09OkVzc0JD",
-   "title": "Spécialiste Intelligence Artificielle - ai Engineer H/F",
-   "company": "France Frais.",
-   "location": "Massy, FR",
-   "contract": "À plein temps",
-   "date": "2026-11-27T00:00:00.000Z",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85937344.html",
-   "description": "Les missions du poste\n\nBien plus qu'un distributeur, France Frais est une fédération de distributeurs qui appartient à des agriculteurs (la coopérative Les Maîtres Laitiers du Cotentin).\n\nTravailler chez nous, c'est intégrer un modèle économique vertueux qui place la juste rémunération des agriculteurs et la souveraineté alimentaire au coeur de ses priorités. Avec plus de 90% de notre offre produite, fabriquée ou transformée en France, nous sommes fiers de soutenir l'économie locale et de créer un lien direct entre les producteurs et les professionnels des métiers de bouche (Restauration Commerciale et Collective, Boulangerie-Pâtisserie, Bouchers-Charcuteries-Traiteurs, Crémier-Fromager et GMS-Proxi).\n\nFrance Frais en quelques chiffres :\n\n- Leader de la distribution de produits laitiers, frais, surgelés et secs, en tri température\n- Plus de 2 milliards d'euros de chiffre d'affaires\n- 65 filiales réparties sur tout le territoire, alliant force nationale et agilité locale\n- 4500 salariés\n\nNous sommes uniques car nous sommes différents. Vous souhaitez mettre votre expertise au profit d'un réseau engagé et profondément attaché à ses racines ?\n\nVotre mission : faire passer l'IA de la promesse à l'usage\n\nVous serez l'un des acteurs clés de la stratégie IA de France Frais.\n\nVotre terrain de jeu sera très concret : comprendre les problématiques des métiers, identifier là où l'IA peut réellement créer de la valeur, prototyper rapidement, industrialiser les solutions pertinentes et déf",
-   "source": "Hellowork",
+   "id": "ft-216ZDGD",
+   "title": "Data Analyst décisionnel (suivi de production) (H/F)",
+   "company": "MD2 INDUSTRIES",
+   "location": "44 - Nantes",
+   "contract": "CDI",
+   "date": "2026-11-29T00:23:46.646Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZDGD",
+   "description": "MD2 Industries (Groupe CREAT), assistance technique et ingénierie, recrute un ou une Data Analyst décisionnel pour une mission chez un grand groupe bancaire, à Nantes (Lille possible).\n\nLe contexte : au sein de l'équipe cœur du thème décisionnel, vous contribuez à l'analyse des incidents de certification des données, sur un environnement de suivi de production.\n\nVotre mission :\n- Prendre en charge les tickets JIRA et analyser les chaînes de chargement du décisionnel\n- Suivre les alimentations et les traitements\n- Réaliser les analyses de niveau 1 sur les incidents de certification\n- Échanger avec le métier et les experts techniques, et remonter l'avancement et les points d'attention\n\nVotre profil :\n- Expérience en data analyse ou en suivi de production décisionnel\n- Maîtrise de SQL, rigueur et sens de la communication\n\nConditions : poste salarié MD2 Industries.\n\nCandidature : envoyez votre CV et votre salaire souhaité à recrutement@groupecreat.com",
+   "source": "France Travail",
    "score": 7,
    "matched": [
-    "ai engineer"
+    "sql",
+    "data analyst"
+   ]
+  },
+  {
+   "id": "ft-216ZWQL",
+   "title": "Développeur IA / Data Scientist (H/F)",
+   "company": "WINSIDE TECHNOLOGY NORD",
+   "location": "75 - PARIS",
+   "contract": "CDI",
+   "date": "2026-11-30T14:24:50.913Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZWQL",
+   "description": "Bienvenue chez Winside !\n\nNous sommes une ESN, oui. Mais pas seulement.\nDepuis 2020, chez Winside, on grandit avec une conviction : l'expertise technologique n'a de valeur que lorsqu'elle s'accompagne d'humain, de confiance et de proximité.\nAujourd'hui, notre aventure rassemble 300 Winsiders, répartis en 6 agences et 6 pôles d'expertise.\nEt nous vous proposons d'intégrer le pôle Data/IA de Paris, où l'on fait le lien entre le métier et la tech pour livrer des produits utiles, bien pensés et qui répondent vraiment aux besoins des utilisateurs.\n\nCe qu'on vous propose.\nNos missions durent en moyenne 2 à 3 ans et se déroulent auprès de grands comptes de secteurs variés, avec de vrais challenges techniques. Sur Paris, nous sommes notamment référencés à la BNP, Canal+, JCDecaux, Allianz Trade...\nChez Winside, nous recrutons de manière mesurée, sur mission comme sur profil ! L'idée n'est pas de multiplier les recrutements sans visibilité derrière, mais de nous engager lorsque nous savons que nous pouvons réellement répondre à vos attentes.\nEt oui, nous ne cherchons pas simplement à vous trouver le bon projet : nous voulons construire avec vous un parcours qui vous ressemble. Suivi RH, accompagnement dans votre évolution, formations, événements, partage d'expertise... Même en mission chez nos clients, vous restez avant tout un(e) Winsider.\n\nEt chez nous, la tech ne s'arrête pas à votre projet\nSi vous aussi vous souhaitez partager et vous investir dans la vie de Winside, de multiples ",
+   "source": "France Travail",
+   "score": 6,
+   "matched": [
+    "data scientist"
+   ]
+  },
+  {
+   "id": "ft-216ZDDH",
+   "title": "Senior Machine Learning Engineer / Data Scientist, magasins (H/F)",
+   "company": "MD2 INDUSTRIES",
+   "location": "75 - Paris 9e Arrondissement",
+   "contract": "CDI",
+   "date": "2026-11-28T23:30:33.814Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZDDH",
+   "description": "MD2 Industries (Groupe CREAT), assistance technique et ingénierie, recrute un ou une Senior Machine Learning Engineer / Data Scientist pour une mission chez un grand acteur du retail sportif, à Paris (déplacements possibles à Lille et Nantes).\n\nLe contexte : une équipe data dédiée aux magasins, qui conçoit des produits data et IA au service de l'expérience en point de vente.\n\nVotre mission :\n- Concevoir et développer des modèles de machine learning pour les usages magasins\n- Les industrialiser et les mettre en production avec l'équipe\n- Suivre leur performance et les faire évoluer\n\nVotre profil :\n- Expérience confirmée en data science et machine learning, jusqu'à la mise en production\n- Maîtrise de Python et des outils de MLOps\n\nConditions : poste salarié MD2 Industries.\n\nCandidature : envoyez votre CV et votre salaire souhaité à recrutement@groupecreat.com",
+   "source": "France Travail",
+   "score": 6,
+   "matched": [
+    "machine learning",
+    "python",
+    "mlops",
+    "data scientist"
    ]
   },
   {
@@ -1644,18 +1131,18 @@
    ]
   },
   {
-   "id": "ft-9191047",
-   "title": "Consultant Avant-vente Data & Intelligence Artificielle (H/F)",
+   "id": "ft-9236853",
+   "title": "Ingénieur en Développement Logiciel (H/F)",
    "company": "Groupe Talents Handicap",
-   "location": "92 - Hauts-de-Seine",
+   "location": "35 - Ille-et-Vilaine",
    "contract": "CDI",
-   "date": "2026-11-26T03:25:17.561Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9191047",
-   "description": "Description du poste :\n\nEn tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Wavestone recherche actuellement des profils :\n\nDescription du poste\n\nEn tant que Consultant.e confirmé.e, vous aurez comme principales missions :\n\n1) PILOTER LES TRANSFORMATIONS MAJEURES DE NOS CLIENTS***Entretenir une relation de confiance avec nos clients tout en conduisant des chantiers en autonomie, en gérant le planning, les risques et les ressources Être garant de l'engagement qualité de nos réalisations et de la satisfaction client en apportant une expertise sur les thématiques liées à l'exploitation des modèles IA et des données.***Encadrer nos collaborateurs et assurer leur montée en compétences. \n\n2) PARTICIPER AU DEVELOPPEMENT DE NOTRE EXPERTISE DATA & IA***Développer et porter nos convictions Data & IA, en collaboration avec nos experts et data scientists / engineers.***Participer à l'élaboration des accélérateurs autour de l'IA (grille de maturité des métiers, adoption des technologies d'IA, stratégie de construction des filières IA en banque et assurance Identifier les synergies possibles au sein de la practice Financial Services et avec les practices technologiques du cabinet sur les sujets du type cas d'usage, workplace, copilot, pentest IA ou encore framework d'analyse de risq",
+   "date": "2026-11-27T03:36:00.872Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9236853",
+   "description": "Description du poste :\n\nEn tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils Vos missions :\n\nEn tant qu' Ingénieure / Ingénieur Logiciel Fullstack , vous jouerez un rôle crucial dans notre équipe multidisciplinaire en assumant les responsabilités clés suivantes Réaliser les développements complexes et grandir en expertise technique en environnement Java.\n* Anticiper et proposer des solutions techniques pour faire avancer les projets.\n* Réaliser les revues de code et s'assurer de la bonne réalisation des développements.\n* Concevoir / transformer des projets en microservices.\n\nVotre profil Vous êtes diplômé(e) d'une école d'Ingénieurs ou cycle universitaire informatique, ou formation équivalente\n* Minimum 3 ans d'expérience en développement logiciel.\n* Solide autonomie et maîtrise technique en environnement Java et Angular , essentielles pour la réussite des missions.\n* Expérience en gestion d'une équipe de développeurs, avec un fort accent sur le mentorat et le développement professionnel des membres de l'équipe.\n* Connaissance solide des frameworks Java (Spring, Hibernate, Oracle) et aptitude à s'adapter aux environnements agiles et cycles en V Vous utilisez les outils d'Intelligence Artificielle générative de manière respons",
    "source": "France Travail",
    "score": 6,
    "matched": [
-    "data scientist"
+    "gemini"
    ]
   },
   {
@@ -1686,21 +1173,6 @@
    "score": 5,
    "matched": [
     "machine learning"
-   ]
-  },
-  {
-   "id": "ft-9214650",
-   "title": "Stage Innovation : Ingénieur Intelligence Artificielle / Computer Vision H/F",
-   "company": "Non précisé",
-   "location": "92 - Sèvres",
-   "contract": "CDI",
-   "date": "2026-11-26T14:25:22.017Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9214650",
-   "description": "A la Direction de l'Innovation, nous menons des projets de recherche sur des champs d'expérimentation très larges et multi-sectoriels.\nCes projets innovants, développés en équipes, sont encadrés par nos experts au sein des ALTEN Labs (IDF, Toulouse, Grenoble, Rennes et Sophia Antipolis), et tentent de répondre aux enjeux de nos clients en leur fournissant des solutions technologiques originales et disruptives.\nAu sein de notre Lab de Sèvres, vous serez accompagné(e) par un Pilote Innovation (Chef de projet) pour vous permettre de développer vos compétences sur les activités d'un des projets suivants (plusieurs stages à pourvoir).\nProjet : IA pour l'analyse des débats\nCe projet s'inscrit dans la continuité d'un projet de plateforme d'analyse de débats politiques basée sur l'IA : détection de locuteur, thématique, émotions, synthèse d'information... Afin de favoriser l'accessibilité des contenus éducatifs, médiatiques et publics aux personnes sourdes, l'objectif est d'ajouter une fonctionnalité d'accessibilité en traduisant les débats en Langue des Signes Française (LSF) à l'aide d'un avatar 3D.\nL'objectif est de développer un prototype d'IA capable de : Transcrire des contenus audio/vidéo en texte, et les traduire en LSF.\nLe résultat de cette partie sera transféré à une autre équipe au sein du Lab qui s'occupe d'animer un avatar 3D signant en temps réel, avec expression faciale et fluidité gestuelle.\nLe challenge pour cette partie est la traduction fluide vers la LSF à partir ",
-   "source": "France Travail",
-   "score": 5,
-   "matched": [
-    "computer vision"
    ]
   }
  ]
