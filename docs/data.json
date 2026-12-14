@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T19:43:33.146522+00:00",
- "count": 58,
+ "updated": "2026-12-14T21:58:49.573233+00:00",
+ "count": 48,
  "offers": [
   {
    "id": "ft-9735220",
@@ -86,7 +86,7 @@
    ]
   },
   {
-   "id": "js-UDZFbEJhWEhzUzJlR3pfUUFBQUFBQT09OkVzc0JD",
+   "id": "js-UDZFbEJhWEhzUzJlR3pfUUFBQUFBQT09OkVzd0JD",
    "title": "MLOps Engineer (F/H)",
    "company": "Devoteam",
    "location": "Levallois-Perret, FR",
@@ -103,66 +103,6 @@
     "machine learning",
     "deep learning",
     "mlops"
-   ]
-  },
-  {
-   "id": "js-NHAtTUo5VzdsN1lNcnNWakFBQUFBQT09OkVzd0JD",
-   "title": "Builder - Data Scientist Senior CDI - H/F",
-   "company": "Talan",
-   "location": "Bordeaux, FR",
-   "contract": null,
-   "date": "2026-12-10T00:00:00.000Z",
-   "url": "https://www.jobilize.com/job/fr-nouvelle-aquitaine-bordeaux-builder-data-scientist-senior-cdi-h",
-   "description": "Vous rejoignez l'équipe Data & IA de Talan Sud-Ouest à Bordeaux et intervenez auprès d'un client de référence dans les plateformes digitales et l'IA appliquée aux enjeux métiers.Votre rôle consiste à concevoir, développer et industrialiser des agents IA capables d'automatiser des flux de travail complexes, de s'intégrer aux systèmes existants et de générer un impact opérationnel mesurable.Vous intervenez de l'expérimentation à la mise en production, en lien avec les équipes métiers, data et architecture.\nVos principales missions - Concevoir et développer des agents IA orientés métiers, basés sur les LLMs, le RAG et des workflows agentiques multi-étapes- Intégrer ces agents aux systèmes internes via API, MCP, webhooks, connecteurs et plateformes de données- Industrialiser les prototypes en solutions fiables, sécurisées et scalables, avec garde-fous, contrôles d'accès et documentation- Mesurer l'usage, la performance et l'impact métier afin d'améliorer continuellement les agents déployés et favoriser leur adoption-\nDans l'environnement technique suivant - Développement, data et cloud :\nPython, SQL, JSON, modélisation de données, AWS ou GCP\n• LLMs et IA générative :\nOpenAI, Anthropic, Mistral, Gemini\n• Agents IA et RAG :\nn8n, Dust, Claude, LangChain, LangGraph\n• Intégrations :\nAPI, MCP, webhooks, connecteurs, CRM, Jira\nNos avantages - Locaux modernes à Bordeaux proche du centre-ville\n• Organisation hybride entre télétravail et présentiel selon les projets de nos clients\n• Une la",
-   "source": "Jobilize",
-   "score": 38,
-   "matched": [
-    "llm",
-    "rag",
-    "ia générative",
-    "gemini",
-    "gcp",
-    "python",
-    "sql",
-    "agent"
-   ]
-  },
-  {
-   "id": "ft-217MQJM",
-   "title": "Business Analyst IA générative / LLM (H/F)",
-   "company": "EFFICIENT SOLUTION",
-   "location": "13 - Marignane",
-   "contract": "CDI",
-   "date": "2026-12-10T14:07:09.304Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MQJM",
-   "description": "Des milliers de pages de documentation technique aéronautique - manuels de maintenance, données de navigabilité, procédures réglementées - et la question qui se pose : comment permettre à des techniciens et ingénieurs d'y accéder, de les interroger et d'en extraire l'essentiel en quelques secondes, sans erreur, dans un contexte où la fiabilité n'est pas négociable ?\n\nVous intégrez un projet d'intelligence artificielle générative conduit pour un industriel de l'aéronautique. L'enjeu : cadrer et piloter des cas d'usage concrets autour de l'exploitation de la documentation technique, en s'appuyant sur une stack Mistral et des approches RAG. Vous évoluez au cœur d'une équipe pluridisciplinaire réunissant métiers, data scientists et ingénieurs IA, dans un environnement Agile où votre rôle de pivot entre les parties prenantes est central.\n\nVous travaillez avec les Large Language Models Mistral (modèles, API, déploiement), de l'approche RAG (Retrieval-Augmented Generation) appliquée à des corpus documentaires structurés et non structurés, du prompt engineering, de bases vectorielles et d'embeddings. Les outils de pilotage sont Jira et Confluence. Le contexte documentaire est celui de la technical data aéronautique : manuels de maintenance, standards S1000D et iSpec 2200, contraintes EASA et navigabilité.\n\nCe qui rend la mission substantielle, c'est la nature du problème à résoudre : transformer une documentation technique dense et réglementée en base de connaissance interrogeable pa",
-   "source": "France Travail",
-   "score": 34,
-   "matched": [
-    "llm",
-    "rag",
-    "ia générative",
-    "embeddings",
-    "data scientist"
-   ]
-  },
-  {
-   "id": "ft-9669091",
-   "title": "Directeur(trice) / Directeur de solutions IA et engineering H/F",
-   "company": "Non précisé",
-   "location": "34 - Usclas-d'Hérault",
-   "contract": "CDI",
-   "date": "2026-12-10T12:21:30.767Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9669091",
-   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils :\nVous rejoignez le Centre d'Excellence (CoE) AI Engineering de Capgemini Engineering, en tant que Directrice / Directeur de solutions IA et engineering.\nVous êtes la personne qui, face à un client industriel, transforme un enjeu stratégique en solution : vous la concevez, vous la chiffrez, vous la défendez. Et vous êtes responsable de faire gagner le sujet, en fédérant les équipes autour d'une solution gagnante.\nC'est un poste technique, exposé au client, avec une dimension stratégique.\nConcrètement, vos missions sont les suivantes :\nPiloter le solutioning des appels d'offres stratégiques et des demandes clients à composante IA : architecture cible, choix des composants (graphes de connaissance, LLM, RAG, agents), hypothèses de charge, plan de mise en œuvre, engagements techniques.\nCadrer avec le client : comprendre ses enjeux stratégiques, animer des ateliers avec ses directions techniques et métiers, proposer ce qui marche, pas ce qui est à la mode. Nos clients sont les grands industriels de l'aéronautique, de l'énergie, du ferroviaire, de l'automobile et des télécoms.\nAccompagner les décideurs dans la définition et la mise en œuvre de programmes de transformation Data &",
-   "source": "France Travail",
-   "score": 33,
-   "matched": [
-    "llm",
-    "rag",
-    "gemini",
-    "agent",
-    "ai engineer"
    ]
   },
   {
@@ -225,46 +165,6 @@
    ]
   },
   {
-   "id": "ft-217MTDD",
-   "title": "Data scientist senior machine learning (H/F)",
-   "company": "MD2 INDUSTRIES",
-   "location": "59 - Lille",
-   "contract": "CDI",
-   "date": "2026-12-10T15:28:50.816Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MTDD",
-   "description": "MD2 Industries (Groupe CREAT), assistance technique et ingénierie pour l'industrie, recrute pour un grand groupe de distribution un data scientist senior pour son équipe Offre (assortiment), à Lille.\n\nVotre mission : concevoir et développer de bout en bout des modèles de machine learning et des solutions agentiques ; les mettre en production et en assurer le suivi (monitoring, MLflow) ; travailler avec les équipes produit et data.\n\nVotre profil : au moins 4 ans d'expérience en data science ; Python, PySpark, Databricks et MLflow au niveau expert ; Docker, Kubernetes, Streamlit, GCP et AWS confirmés ; anglais courant.\n\nConditions : poste salarié MD2 Industries, démarrage dès que possible, mission sur site à Lille. Frais de déplacement pris en charge si grand déplacement.\n\nCandidature : envoyez votre CV et votre salaire souhaité à recrutement@groupecreat.com",
-   "source": "France Travail",
-   "score": 27,
-   "matched": [
-    "rag",
-    "gcp",
-    "streamlit",
-    "machine learning",
-    "python",
-    "docker",
-    "agent",
-    "data scientist"
-   ]
-  },
-  {
-   "id": "ft-9669170",
-   "title": "Développeur Fullstack Java/Angular - IA Générative H/F",
-   "company": "Non précisé",
-   "location": "Île-de-France",
-   "contract": "CDI",
-   "date": "2026-12-10T12:21:39.409Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9669170",
-   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils :\nConcevoir et développer des applications web robustes en Java (Spring Boot) et Angular.\nIntégrer des modèles d'IA générative (LLMs, diffusion, etc.) dans les produits : génération de texte, d'images, de code, etc.\nCollaborer avec les Data Scientists pour affiner les prompts et améliorer les performances des modèles.\nMettre en place des pipelines d'API avec des services comme OpenAI, Hugging Face ou des modèles internes.\nAssurer la scalabilité et la sécurité des intégrations IA.",
-   "source": "France Travail",
-   "score": 27,
-   "matched": [
-    "llm",
-    "ia générative",
-    "gemini",
-    "data scientist"
-   ]
-  },
-  {
    "id": "ft-9728991",
    "title": "DATA ANALYST (H/F)",
    "company": "U Les Commerçants",
@@ -322,25 +222,6 @@
    ]
   },
   {
-   "id": "js-X3dCbTBkd2R6cVVrMzZfc0FBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist vision par ordinateur F/H",
-   "company": "APEC - Offres Gratuites",
-   "location": "Versailles, FR",
-   "contract": null,
-   "date": "2026-12-11T00:00:00.000Z",
-   "url": "https://www.meteojob.com/jobs/58638648",
-   "description": "Description du poste\nVous rejoignez le plateau que nous ouvrons chez un grand groupe industriel de la défense, à Versailles. Au sein du pôle Traitement d'images, vous développez des applications de vision pour la production : contrôle de la qualité de pièces usinées, analyse de soudures, mesures sur vidéo rapide, aide au contrôle visuel. Chaque application est livrée en quelques semaines, de l'atelier avec les contrôleurs jusqu'à l'outil en service.\nVos missions :\n• Comprendre le poste de contrôle avec les opérateurs : défauts à détecter, cadence, conditions de prise de vue.\n• Constituer et annoter les bases d'images, en limitant l'effort d'annotation (pré-annotation, priorisation).\n• Choisir et entraîner les modèles adaptés : détection, segmentation, détection d'anomalies, apprentissage à partir de peu d'exemples, suivi d'objets sur vidéo.\n• Évaluer les modèles avec le métier : taux de détection, fausses alarmes, explicabilité des décisions.\n• Livrer des applications utilisables : API FastAPI, notions de développement back-end et front-end, maîtrise d'outils de BI et de prototypage (interface Streamlit ou widgets Orange Data Mining).\n\nProfil recherché :\n• Formation d'ingénieur ou doctorat en vision par ordinateur, traitement d'images ou apprentissage automatique.\n• Au moins 3 ans d'expérience en vision appliquée, idéalement en contrôle qualité industriel.\n• Très bonne maîtrise de Python, PyTorch et OpenCV ; bonnes pratiques de développement (Git, tests, Docker).\n• Bonne conn",
-   "source": "Meteojob",
-   "score": 23,
-   "matched": [
-    "streamlit",
-    "pytorch",
-    "python",
-    "docker",
-    "data scientist"
-   ]
-  },
-  {
    "id": "ft-9743653",
    "title": "Business Analyst IA - H/F",
    "company": "STORM GROUP",
@@ -354,24 +235,6 @@
    "matched": [
     "llm",
     "rag",
-    "data scientist"
-   ]
-  },
-  {
-   "id": "ft-217MBCY",
-   "title": "Responsable Plateforme Data Scientist & IA H/F",
-   "company": "CROUZET",
-   "location": "26 - Pont-de-l'Isère",
-   "contract": "CDI",
-   "date": "2026-12-10T00:02:14.520Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MBCY",
-   "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nRattaché au service IT, vous interviendrez au sein d'une équipe proactive et passionnée, afin d'administrer, optimiser et enrichir le socle technique SI Crouzet.\n\n\n? Vos futures missions consisteront donc à: \n\n\nVos missions seront structurées selon plusieurs axes principaux :\n\n\nPiloter le portefeuille Data & Analytics\n\n\n-Disposer d'une feuille de route unique, co-construite avec le Responsable Enterprise Solutions, Data & Innovation, couvrant run, projets, gouvernance, BI, Data Science et IA.\n- Prioriser les demandes selon la valeur, l'urgence, les risques, les dépendances et la capacité disponible.\n- Fournir une vision consolidée des coûts, ressources, jalons, risques, bénéfices et arbitrages.\n\n\nGarantir le run des plateformes legacy\n\n\n- Assurer la disponibilité, la performance et la maintenabilité de SQL Server, SSIS, SSAS, Power BI Report Server, Data Warehouse, cubes, ETL et ordonnanceurs.\n- Réduire les incidents récurrents grâce à la supervision, la gestion des problèmes, la maintenance préventive et des procédures de reprise documentées.\n- Maîtriser les comptes de service, habilitations, certificats, sauvegardes, capacités, obsolescences et plans de continuité.\n\n\nDonner une trajectoire technique cohérente\n\n\n- Proposer les scénarios d'architecture et co-construire avec le Responsable Solutions & Data les choix structurants et les principes d'intégration.\n- Définir les standards de développement,",
-   "source": "France Travail",
-   "score": 21,
-   "matched": [
-    "rag",
-    "power bi",
-    "sql",
     "data scientist"
    ]
   },
@@ -429,24 +292,6 @@
    ]
   },
   {
-   "id": "js-UzNUS3VyaVJ1cFJLMEgzZkFBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist (h/f)",
-   "company": "ADECCO",
-   "location": "Villeneuve-d'Ascq, FR",
-   "contract": null,
-   "date": "2026-12-10T00:00:00.000Z",
-   "url": "https://www.meteojob.com/jobs/58147202",
-   "description": "Description du poste\nDans le cadre du développement de ses équipes Data, notre client recherche un Data Scientist (H/F) afin d'intervenir sur des sujets innovants autour de l'intelligence artificielle appliquée à la logistique et au traitement d'images.\nVous rejoindrez une équipe Data composée de Data Engineers, Data Analysts et Data Scientists, au sein d'un environnement en forte évolution technologique.\nMissions :\n• Développer des modèles de Machine Learning et d'Intelligence Artificielle appliqués aux problématiques métiers\n• Participer à des projets de Computer Vision et traitement d'images\n• Concevoir des solutions permettant notamment : la lecture de QR codes détériorés ou partiellement effacés, l'analyse et la reconnaissance d'images, le calcul automatisé des dimensions de colis, la détection et l'interprétation de données visuelles\n• Participer à l'amélioration continue des modèles et algorithmes\n• Collaborer avec les équipes Data et métiers afin d'industrialiser les solutions développées\n• Travailler en lien avec les équipes internationales\n• Participer à la veille technologique autour des sujets IA, Machine Learning et Computer Vision\nDescription du profil\n• Formation Bac+5 en Data Science, Intelligence Artificielle, Mathématiques appliquées, Informatique ou équivalent\n• Première expérience en Data Science, IA ou Machine Learning (alternance, stage de fin d'études ou première expérience acceptés)\n• Connaissances ou expérience en Computer Vision fortement appréciées\n",
-   "source": "Meteojob",
-   "score": 20,
-   "matched": [
-    "machine learning",
-    "computer vision",
-    "data scientist",
-    "data analyst"
-   ]
-  },
-  {
    "id": "ft-9701326",
    "title": "Ingénieur IA (H/F)",
    "company": "Non précisé",
@@ -499,21 +344,21 @@
    ]
   },
   {
-   "id": "js-NElMaGs0T2RnOEk4YkhEREFBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist IA industrielle F/H",
-   "company": "APEC - Offres Gratuites",
-   "location": "Versailles, FR",
+   "id": "js-aGx2VGdxY25HakhjZzJ3WUFBQUFBQT09OkVzd0JD",
+   "title": "Ingénieur Data & Intelligence Artificielle H/F",
+   "company": "Mercato de l'emploi",
+   "location": "FR",
    "contract": null,
-   "date": "2026-12-11T00:00:00.000Z",
-   "url": "https://www.meteojob.com/jobs/58638663",
-   "description": "Description du poste\nVous rejoignez le plateau que nous ouvrons chez un grand groupe industriel de la défense, à Versailles. Au sein du pôle Industrie, vous développez une dizaine d'applications par an pour l'usine et la logistique : analyse d'images en zone de contrôle et de réception, croisement de référentiels pour déterminer les équipements de protection et les habilitations requis par poste, synthèse en temps réel des stocks et prévision des approvisionnements.\nVos missions :\n• Observer le terrain avec les opérateurs et les référents métier pour formaliser les règles réellement appliquées.\n• Cartographier et fiabiliser les données : système d'information industriel, bases de stock, référentiels, flux caméras (libellés, doublons, clés de jointure).\n• Construire la solution la plus simple qui répond au besoin : règles métier explicites, requêtes SQL, prévision des consommations, détection et comptage d'objets sur image.\n• Connecter les outils aux données du site pour des résultats à jour sans ressaisie.\n• Livrer des applications utilisables : API FastAPI, notions de développement back-end et front-end, maîtrise d'outils de BI et de prototypage (interface Streamlit ou widgets Orange Data Mining).\n\nProfil recherché :\n• Formation d'ingénieur ou master en data science, informatique ou génie industriel.\n• Au moins 3 ans d'expérience en data science ou en analyse de données dans un environnement industriel ou logistique.\n• Très bonne maîtrise de Python et de SQL ; une première e",
-   "source": "Meteojob",
-   "score": 18,
+   "date": "2026-12-14T14:00:00.000Z",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86472753.html",
+   "description": "Les missions du poste\n\nSpécialiste de la planification de safaris en Afrique de l'Est depuis plus de 30 ans, nous avons le privilège de proposer des voyages extraordinaires à travers les zones fauniques les plus recherchées du circuit de safaris du nord de la Tanzanie - et au-delà de l'Afrique de l'Est.\n\nNous recherchons un Ingénieur Data & Intelligence Artificielle pour contribuer au développement de notre plateforme de réservation, de nos infrastructures Data et de nos solutions d'automatisation par l'intelligence artificielle.\n\nEn collaboration directe avec le Technical Lead (basé en France), vous participerez à la conception et au développement de notre backend Python, à l'intégration de nos différents systèmes métiers et à la création d'outils intelligents destinés à optimiser nos opérations.\n\nVos missions :\n\n- Développer et faire évoluer des API et services backend en Python (FastAPI, Django, PostgreSQL).\n- Concevoir des intégrations entre systèmes et des flux de données (data pipelines).\n- Développer des automatisations basées sur l'IA : synthèse d'e-mails, extraction et intégration des tarifs fournisseurs depuis des documents et sites internet.\n- Contribuer aux analyses de données, aux prévisions d'approvisionnement et aux futurs projets de Machine Learning.\n- Déployer et maintenir les applications sur Google Cloud.\n- Développer des interfaces internes simples et fonctionnelles.\n- Utiliser quotidiennement Codex et Claude pour accélérer le développement, avec une valid",
+   "source": "Hellowork",
+   "score": 19,
    "matched": [
-    "streamlit",
+    "google cloud",
+    "machine learning",
     "python",
-    "sql",
-    "data scientist"
+    "sql"
    ]
   },
   {
@@ -551,87 +396,18 @@
    ]
   },
   {
-   "id": "ft-9655494",
-   "title": "Architecte Data /IA H/F - CDI",
-   "company": "Collective.work",
-   "location": "13 - Marseille",
+   "id": "ft-217QHRK",
+   "title": "Contrôleur / Contrôleuse de gestion junior (H/F)",
+   "company": "HOME CARE ALLIANCE GROUP",
+   "location": "09 - Pamiers",
    "contract": "CDI",
-   "date": "2026-12-10T09:04:53.559Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9655494",
-   "description": "Salaire: 65-70K\n\n Qui sommes-nous ?\nDepuis 2002, IPPON accompagne ses clients dans leur transformation digitale et technologique, du Software Engineering à la Data/IA, Cloud & DevOps, en passant par l'architecture et le produit.\n\nAvec plus de 600 collaborateur-trice-s répartis dans 8 agences en France et à l'international, Ippon est un collectif construit sur le partage et la transmission, animé par l'excellence technique et la volonté d'offrir à chacun les moyens de progresser.\nNous évoluons dans un écosystème où le collectif prime. Ici, on partage, on apprend et on se soutient pour aller plus loin, ensemble.\nNos projets s'appuient sur notre expertise et de fortes convictions techniques afin de concevoir des solutions robustes et de haute qualité.\nNous transformons votre potentiel en trajectoire concrète grâce à une montée en compétences continue et personnalisée.\n\n Data :\nNotre Practice Data regroupe 84 expert-e-s réparti-e-s sur 8 agences en France, qui accompagnent des clients de tous secteurs et de toutes tailles, dans la valorisation de leurs données, de l'ingestion jusqu'à la visualisation.\n\nLe cœur de notre activité repose sur le Data Engineering : conception de plateformes de données, pipelines batch et streaming, Data Lakes et Data Warehouses.\nNous nous appuyons sur un écosystème technique solide : Scala, Python, SQL, Spark, Kafka, dbt, Snowflake, Databricks, BigQuery, avec des partenariats forts avec Databricks, Snowflake et dbt notamment.\nNos expert-e-s couvrent é",
-   "source": "France Travail",
-   "score": 15,
-   "matched": [
-    "bigquery",
-    "python",
-    "sql"
-   ]
-  },
-  {
-   "id": "ft-9648996",
-   "title": "Ingénieur de recherche appliquée en Vision par Ordinateur (H/F)",
-   "company": "Ikiway",
-   "location": "75 - Paris 9e Arrondissement",
-   "contract": "CDI",
-   "date": "2026-12-10T03:30:14.092Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9648996",
-   "description": "Description du poste :\n\nEn étroite collaboration avec le CTO et le responsable de la recherche en Machine Learning, vous participez aux travaux de recherche et développement portant sur la perception visuelle et les systèmes embarqués.\n\nVos missions s'articulent autour de trois axes principaux :\n\nComputer Vision Participer aux travaux de recherche en vision par ordinateur, géométrie multi-vues et vision 3D Travailler sur les problématiques de traitement et d'analyse d'images Explorer les applications du Deep Learning à la perception visuelle.\n\nMachine Learning Participer aux travaux d'apprentissage statistique, d'inférence probabiliste et d'optimisation Explorer les approches de Machine Learning scientifique et les modèles guidés par la physique Assurer une évaluation rigoureuse des performances des modèles sur des données réelles.\n\nMachine Learning embarqué Participer aux travaux d'optimisation et de compression des modèles Contribuer à la réflexion sur l'intégration des solutions logicielles dans les architectures matérielles Prendre en compte les contraintes propres aux systèmes embarqués.\n\nAu-delà de vos missions techniques, vous participez activement aux réflexions scientifiques et aux choix technologiques de l'entreprise.\n\nDescription du profil :\n\nIssu d'une formation supérieure scientifique ou d'ingénieur de niveau Bac+5 ou plus, vous disposez d'excellentes bases théoriques, scientifiques et mathématiques.\n\nDeux types de profils pourront particulièrement correspondre à",
-   "source": "France Travail",
-   "score": 15,
-   "matched": [
-    "machine learning",
-    "deep learning",
-    "computer vision"
-   ]
-  },
-  {
-   "id": "ft-9672355",
-   "title": "Data Analyst (H/F)",
-   "company": "Nextep HR",
-   "location": "13 - Martigues",
-   "contract": "CDI",
-   "date": "2026-12-10T14:33:39.406Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9672355",
-   "description": "Nous recrutons pour notre client, acteur majeur de la manutention portuaire, un Data Analyst H/F.\n\nRattaché(e) à la DSI, vous intervenez dans un contexte où l'entreprise souhaite renforcer ses capacités analytiques en recrutant un nouveau collaborateur maîtrisant l'écosystème Microsoft et les enjeux financiers du secteur. Vous aurez pour principales missions :\n\n? Concevoir, développer et maintenir des rapports et tableaux de bord Power BI à destination des directions opérationnelles, financières et de la direction générale.\n? Garantir la fiabilité, la cohérence et la performance des rapports déployés sur Power BI Service (workspaces, Row-Level Security, planification des actualisations).\n? Participer à la gouvernance de la donnée : documentation des flux, gestion des sources de données et contrôle qualité.\n? Développer des pipelines de données (ETL/ELT) via SQL Server Integration Services (SSIS), Azure Data Factory ou Power Query.\n? Participer aux projets de migration et de consolidation des données lors d'opérations de fusion ou d'intégration d'entités.\n? Analyser les données financières issues de la comptabilité (Talantia Finance), produire des analyses de rentabilité, de suivi budgétaire et de performance par entité ou par activité.\n\n\nLe poste est à pourvoir dans le cadre d'un contrat CDI à Martigues (13).\n  \n Diplômé(e) d'un Bac+3 à Bac+5 en informatique, vous justifiez d'une première expérience (au moins 3 ans) sur un poste similaire, acquise impérativement dans un envir",
-   "source": "France Travail",
-   "score": 15,
-   "matched": [
-    "power bi",
-    "tableau",
-    "sql",
-    "data analyst"
-   ]
-  },
-  {
-   "id": "ft-217MFMH",
-   "title": "DATA SCIENTIST IA H/F/NB (H/F)",
-   "company": "NRJ GROUP",
-   "location": "75 - PARIS",
-   "contract": "CDI",
-   "date": "2026-12-10T09:36:07.690Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MFMH",
-   "description": "Rejoignez towerCast, acteur incontournable de la diffusion audiovisuelle en France.\n\nSpécialisé dans la diffusion FM, TNT et DAB+, towerCast est le 2e opérateur du marché français. Expert des technologies hertziennes, towerCast propose une offre complète de services aux entreprises audiovisuelles et opérateurs de télécommunication sur tout le territoire.\nL'innovation est au cœur de nos engagements : passion et technologies, c'est notre signature.\n\nTowerCast est une filiale du Groupe NRJ, l'un des principaux groupes de médias privés en France. Fort de ses 1600 collaborateurs et d'un chiffre d'affaires de 396 millions d'euros, le groupe NRJ exerce les métiers d'éditeur, de producteur et de diffuseur, tout en commercialisant ses propres espaces média.\n\nAvec ses marques fortes - NRJ, CHÉRIE FM, NOSTALGIE et RIRE & CHANSONS pour la radio, NRJ HITS pour la télévision - le groupe s'impose comme un acteur majeur du paysage audiovisuel. Son écosystème digital en pleine croissance (plus de 220 radios digitales, applis, MCN.) en fait aussi le 1er groupe privé de radios digitales en France.\n\nTowerCast a à coeur de favoriser l'épanouissement et l'évolution de ses collaborateurs tout en garantissant l'égalité des chances, la diversité et la non-discrimination en veillant à l'inclusion des personnes en situation de handicap.\n\nType de contrat : Apprentissage\nDurée du contrat : 12 à 24 mois\nDate de démarrage souhaitée : 01/09/2026\nLieu : Paris 16ème\n\nLe Pôle Expert, dédié au Système d'Informa",
+   "date": "2026-12-14T18:16:12.404Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217QHRK",
+   "description": "HOMECARE ALLIANCE est la holding de la société recruteuse LD MEDICARE à Pamiers dans l'Ariège . Le poste recherché sera situé obligatoirement sur site à Pamiers sans télétravail  .\nVos missions\n- Participer à la préparation et au suivi des budgets.\n- Mettre à jour les tableaux de bord et les indicateurs de gestion.\n- Analyser les écarts entre le budget et les résultats réalisés.\n- Contribuer à la préparation du reporting mensuel de gestion.\n- Participer aux travaux de comptabilité courante et de clôture mensuelle, en lien avec l'équipe comptable. Vérifier la cohérence des données comptables utilisées dans les analyses de gestion.\nVotre profil\nFormation en contrôle de gestion avec diplôme Master 2\nTrès bonne connaissance des outils d'intelligence artificielle (IA) et de leurs usages pour l'analyse de données et la préparation de synthèses\n\nCDI -Temps de travail - 39 h par semaine avec RTT. Salaire indicatif en brut",
    "source": "France Travail",
    "score": 14,
    "matched": [
-    "rag",
-    "data scientist"
-   ]
-  },
-  {
-   "id": "ft-9669064",
-   "title": "Business Analyst Data - Services Financiers - Ile- (F/H)",
-   "company": "Non précisé",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-10T12:21:23.965Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9669064",
-   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Sopra Steria recherche actuellement des profils :\nJob Description\nEnvironnement de travail \nRejoignez le Vertical Services Financiers de Sopra Steria et contribuez à des projets Data au service des métiers de la banque et des paiements. À l'interface entre les équipes métiers et les équipes techniques Data, vous transformez les besoins fonctionnels en solutions concrètes, compréhensibles et exploitables.\nLa mission\nVous contribuez sur différentes activités, notamment :\nAnimer les ateliers de recueil des besoins, challenger les attentes et formaliser les enjeux métiers ainsi que les cas d'usage Data.\nTraduire ces besoins en spécifications fonctionnelles, règles de gestion, user stories et critères d'acceptation précis.\nCollaborer au quotidien avec les Data Engineers, Data Architects, Data Managers et experts Data Visualisation pour clarifier les besoins, comprendre les contraintes techniques et contribuer aux arbitrages.\nParticiper à l'analyse des données, à la définition des indicateurs et au contrôle de leur qualité et de leur cohérence.\nPréparer et coordonner la recette fonctionnelle, suivre les anomalies et vérifier l'adéquation des livrables avec les attentes métiers.\nRestituer les résultats avec pédagogie, docume",
-   "source": "France Travail",
-   "score": 14,
-   "matched": [
-    "rag",
-    "data visualisation"
+    "tableau"
    ]
   },
   {
@@ -667,23 +443,6 @@
    ]
   },
   {
-   "id": "ft-9655540",
-   "title": "IA Engineer - CDI (H/F)",
-   "company": "Collective.work",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-10T09:04:55.803Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9655540",
-   "description": "Salaire: 40000 à 65000\n\nCONTEXTE\n\nNous sommes un cabinet de conseil spécialisé à 100 % en Data & Intelligence Artificielle, qui rassemble aujourd'hui près de 70 experts. Nous accélérons actuellement le développement de nos offres IA, aussi bien en interne que chez nos clients. Les premières briques sont déjà en place et nous souhaitons aujourd'hui aller plus loin en nous entourant de profils expérimentés, capables de structurer ces offres, de les enrichir et de les faire passer à l'échelle.\n\nNotre ambition est de positionner SOMA comme un acteur de référence en Data & IA, avec une approche résolument tournée vers l'industrialisation et la mise en production de solutions concrètes. Nous souhaitons offrir à nos consultants la possibilité d'allier expertise technique, autonomie et construction, avec un réel impact sur le développement du cabinet.\n\nMISSIONS\n\n * Apporter une vision technique au-delà des missions clients\n * Définir les méthodologies liées aux offres IA\n * Développer des outils et accélérateurs réutilisables\n * Fédérer les consultants autour des projets IA\n * Contribuer aux orientations stratégiques du cabinet sur les sujets IA\n\nCONDITIONS DE TRAVAIL\n\n * Contrat : CDI\n * Poste à pourvoir au sein d'un cabinet de conseil spécialisé en Data & IA\n\n * \n\n   Bac +5, 2 ans et + en Data Science ou Machine Learning, avec des modèles réellement passés en production.\n\n * \n\n   Solide maîtrise de Python et SQL, de Snowflake et d'un cloud (Azure, AWS), Snowpark.\n\n * \n\n   À l'aise ",
-   "source": "France Travail",
-   "score": 12,
-   "matched": [
-    "machine learning",
-    "python",
-    "sql"
-   ]
-  },
-  {
    "id": "ft-9743641",
    "title": "Data Scientist Cybersécurité / SOC - H/F",
    "company": "STORM GROUP",
@@ -713,6 +472,23 @@
    "matched": [
     "ia générative",
     "agent"
+   ]
+  },
+  {
+   "id": "ft-9764062",
+   "title": "Data Analyst BI & Gouvernance H/F",
+   "company": "Non précisé",
+   "location": "29 - Brest",
+   "contract": "CDI",
+   "date": "2026-12-14T12:24:08.130Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9764062",
+   "description": "Notre client est un groupe familial breton spécialisé dans le négoce de matériaux de construction et les solutions pour l'habitat. Dans le cadre de sa transformation digitale et du développement de sa culture data, il renforce ses équipes afin de mieux valoriser ses données et accompagner les métiers dans leurs prises de décision.Basé à Brest, il recherche un-e Data Analyst BI & Gouvernance H/F capable de faire le lien entre les enjeux opérationnels et les outils décisionnels.En tant que Data Analyst BI & Gouvernance H/F, vous rejoignez une équipe de 3 personnes au sein du pôle ERP M3 et contribuez à la valorisation des données au service de la performance de l'entreprise. Vos missions seront de :\n\nRecueillir et analyser les besoins des métiers afin de les traduire en indicateurs, reportings et outils d'aide à la décision.\nAssurer la qualité, la cohérence et la fiabilité des données en participant aux démarches de gouvernance et au suivi des indicateurs de qualité.\nExploiter et croiser les données issues de l'ERP M3 et des différents outils métiers afin de produire des analyses pertinentes pour les équipes opérationnelles.\nConcevoir, maintenir et optimiser les requêtes SQL ainsi que les modèles de données nécessaires aux usages décisionnels.\nDévelopper et faire évoluer les tableaux de bord et reportings destinés aux différentes directions de l'entreprise.\nAccompagner les utilisateurs dans l'exploitation des données et favoriser l'adoption des outils BI au sein des équipes.\nJo",
+   "source": "France Travail",
+   "score": 11,
+   "matched": [
+    "tableau",
+    "sql",
+    "data analyst"
    ]
   },
   {
@@ -749,49 +525,33 @@
    ]
   },
   {
-   "id": "ft-9666687",
-   "title": "Stage Innovation : Ingénieur Computer Vision / Deep Learning H/F",
-   "company": "Non précisé",
-   "location": "31 - Toulouse",
-   "contract": "CDI",
-   "date": "2026-12-10T12:18:29.063Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9666687",
-   "description": "A la Direction de l'Innovation, nous menons des projets de recherche sur des champs d'expérimentation très larges et multi-sectoriels.\nCes projets innovants, développés en équipes, sont encadrés par nos experts au sein des ALTEN Labs (IDF, Toulouse, Grenoble, Rennes et Sophia Antipolis), et tentent de répondre aux enjeux de nos clients en leur fournissant des solutions technologiques originales et disruptives.\nAu sein de notre Lab de Toulouse, vous serez accompagné(e) par un Pilote Innovation (Chef de projet) pour vous permettre de développer vos compétences sur les activités du projet suivant.\nProjet : IA et Computer Vision pour la navigation de drones\nDans le cadre d'un projet de recherche sur la navigation autonome de drones en environnement privé de GPS), la perception visuelle devient la source d'information principale. Les modèles de segmentation sémantique sont entraînés sur des données synthétiques, mais leurs performances chutent sur des images réelles : c'est le décalage simulation-réalité (domain gap).\nUne première phase d'étude a exploré les approches d'adaptation de domaine et l'apport des modèles de fondation en vision. Vous prendrez la suite de ces travaux pour les consolider et les rapprocher des conditions opérationnelles, dans le cadre d'un partenariat industriel envisagé.\nMissions confiées :\nReprendre les travaux et résultats existants, les consolider et les faire progresser\nAméliorer la robustesse des modèles de perception face aux changements d'environnem",
-   "source": "France Travail",
-   "score": 10,
+   "id": "js-enNSN0RCcUZ4MEllT1hsLUFBQUFBQT09OkVzc0JD",
+   "title": "Data Scientist Ia Expérimenté | Cdi | 2j Télétravail - €46.000 - €53.000 Par An",
+   "company": "Valeuriad",
+   "location": "Gentilly, FR",
+   "contract": null,
+   "date": "2026-12-13T00:00:00.000Z",
+   "url": "https://www.jobijoba.com/fr/annonce/54/ea391f359fab84c2ce67ea3e26a93261",
+   "description": "Data Scientist recherché pour industrialiser l'IA, évoluer un chatbot et développer des fonctionnalités de vision par ordinateur.",
+   "source": "Jobijoba",
+   "score": 11,
    "matched": [
-    "deep learning",
-    "computer vision"
+    "chatbot",
+    "data scientist"
    ]
   },
   {
-   "id": "ft-9673759",
-   "title": "Expert vol F/H",
-   "company": "Polyexpert France - Région Aquitaine Occitanie",
-   "location": "65 - Tarbes",
-   "contract": "CDI",
-   "date": "2026-12-10T14:34:58.772Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9673759",
-   "description": "Description du métier\n \nNotre métier : Agir au plus près des sinistrés.\n\nChez nous, chaque jour est différent. Incendie, dégât des eaux, vol ou bris de machine... Chaque sinistre a son histoire, et nos experts sont là pour l'analyser, en comprendre l'origine et apporter des solutions adaptées.\n\nÊtre expert, c'est allier précision technique et communication transparente...tout en apportant le soutien nécessaire à ceux qui font face à l'imprévu.\n\nDescription des missions\n\nEn tant qu'Expert vol, vous jonglez entre action et réflexion, autonomie et collaboration.\n\nSur le terrain :\n- Vous intervenez sur les lieux sinistrés (bâtiments individuels, collectifs, tertiaires ou industriels...) pour comprendre ce qu'il s'est passé et identifier qui est responsable.\n- Tablette en main, vous constatez ce qui a été endommagé par le sinistre.\n- Vous analysez les contrats d'assurance pour vérifier ce qui est couvert.\n\n\nEn coulisses :\n- Vous estimez les réparations nécessaires.\n- Vous rédigez un compte-rendu précis de la situation.\n- Vous échangez avec assurés, assureurs et entrepreneurs pour que ça matche\n- Vous suivez les dossiers, gérez les réclamations et assurez que chaque partie est bien informée\n\nComment débute votre aventure chez Polyexpert France ?\n\nPas de saut dans l'inconnu, on vous accompagne à chaque étape ! Que vous soyez débutant ou expert aguerri, votre montée en compétences se fera progressivement.\n\nUn tuteur à vos côtés, en immersion sur le terrain pour saisir les rouages du ",
-   "source": "France Travail",
+   "id": "js-OUp1WC1tMVVZaWlGV0pLV0FBQUFBQT09OkVzd0JD",
+   "title": "CDI | Consultant.e Junior en Transformation IT (IA & Technologies) | Nantes",
+   "company": "Wavestone",
+   "location": "Nantes, FR",
+   "contract": null,
+   "date": "2026-12-13T00:00:00.000Z",
+   "url": "https://www.jobteaser.com/fr/job-offers/2e15adc6-755d-4f3e-9b69-5493e38d14a1-wavestone-cdi-consultant-e-junior-en-transformation-it-ia-technologies-nantes",
+   "description": "Description de l'entreprise\n\nRejoignez un cabinet de conseil international qui accompagne les grandes transformations stratégiques.\n\nNous sommes Wavestone : des expert• es passionné• es et orienté• es solutions, qui placent l'humain au cœur de la performance et de la croissance. Ambitieux• ses et en pleine expansion, nous développons sans cesse notre portefeuille de clients et de projets, avec une portée internationale et une réelle volonté de générer un impact positif.\n\nÊtes-vous un vrai team player, porté par des valeurs fortes ? Êtes-vous curieux• se et déterminé• e, avec l'envie d'apprendre chaque jour ? Êtes-vous du genre à relever les défis sans hésiter ? Alors vous êtes au bon endroit. Rejoignez Wavestone et exprimez votre potentiel dans un environnement stimulant et collaboratif, où l'on transforme les défis d'aujourd'hui en opportunités de demain.\n\nPour plus d'informations, consulter www.wavestone.com.\n\nDescription du poste\n\nPourquoi rejoindre le bureau / business unit de Nantes ?\n\nAvec près de 150 consultant(e)s, le bureau de Nantes combine la proximité d'une équipe à taille humaine et la richesse d'expertises variées tout en étant rattaché à un grand groupe.\n\nNos équipes accompagnent les acteurs majeurs du Grand Ouest sur des enjeux de Data & Intelligence Artificielle, Cybersécurité, Cloud et Transformation IT. Cette diversité nous permet d'adresser des problématiques complexes qui dépassent les frontières d'une seule expertise.\n\nConcrètement, vous évoluerez dans u",
+   "source": "JobTeaser",
    "score": 10,
    "matched": []
-  },
-  {
-   "id": "ft-9669279",
-   "title": "Data Analyst Supply Chain H/F",
-   "company": "Non précisé",
-   "location": "13 - Bouches-du-Rhône",
-   "contract": "CDI",
-   "date": "2026-12-10T12:21:51.724Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9669279",
-   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils :\nVos missions\nConcevoir, développer et maintenir des solutions Data & BI au service des activités Supply Chain.\nDévelopper, maintenir et optimiser des pipelines de données et des processus ETL, tout en contribuant à la modélisation des données.\nExploiter l'environnement Skywise et contribuer à la fiabilité, à la qualité et à la performance des traitements de données.\nAnalyser les besoins des équipes Supply Chain et les traduire en solutions data et indicateurs adaptés aux enjeux opérationnels.\nCollaborer avec les équipes Data, IT et Supply Chain dans un environnement international de transformation digitale.",
-   "source": "France Travail",
-   "score": 10,
-   "matched": [
-    "gemini",
-    "data analyst"
-   ]
   },
   {
    "id": "ft-9699606",
@@ -810,21 +570,78 @@
    ]
   },
   {
-   "id": "ft-217MTBT",
-   "title": "Data scientist senior prévision de la demande et des ventes (H/F)",
-   "company": "MD2 INDUSTRIES",
-   "location": "75 - Paris",
+   "id": "ft-217PPDQ",
+   "title": "Référent technique IFS (H/F)",
+   "company": "POUJOULAT",
+   "location": "79 - GRANZAY-GRIPT",
    "contract": "CDI",
-   "date": "2026-12-10T15:27:09.619Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MTBT",
-   "description": "MD2 Industries (Groupe CREAT), assistance technique et ingénierie pour l'industrie, recrute pour un grand groupe de distribution un data scientist senior en prévision de la demande et des ventes (supply chain), à Paris.\n\nVotre mission : concevoir, entraîner et mettre en production des modèles de prévision de la demande et des ventes ; travailler les séries temporelles ; industrialiser les pipelines de données ; suivre la performance des modèles avec les équipes supply chain.\n\nVotre profil : data scientist senior ; machine learning, séries temporelles et Python au niveau expert ; Databricks, PySpark, Airflow et AWS confirmés.\n\nConditions : poste salarié MD2 Industries, démarrage en janvier 2027, mission de plus de 6 mois à Paris (9e), télétravail occasionnel. Frais de déplacement pris en charge si grand déplacement.\n\nCandidature : envoyez votre CV et votre salaire souhaité à recrutement@groupecreat.com",
+   "date": "2026-12-14T11:18:30.548Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217PPDQ",
+   "description": "Créée en 1950 à proximité du Marais Poitevin, l'entreprise familiale est devenue au fil des années un groupe industriel leader sur le marché des solutions de chauffage et des énergies renouvelables. Aujourd'hui, le Groupe Poujoulat compte 22 filiales et plus de 1900 salariés en France et en Europe.\nPortés par une croissance soutenue, des perspectives engageantes et une forte digitalisation, nous innovons sans cesse pour améliorer nos solutions, nos méthodes et nos outils, tout en restant fidèles à nos valeurs, conscients des responsabilités sociales, sociétales et environnementales qui sont celles d'un leader.\nEn nous rejoignant, vous avez l'opportunité d'agir concrètement et durablement, et d'évoluer dans un environnement stimulant. Ensemble, poursuivons le voyage !\n\n\nQui êtes-vous :\n\nVous disposez d'une expertise reconnue sur les architectures applicatives d'entreprise et plus particulièrement sur l'écosystème IFS Cloud. Vous maîtrisez les mécanismes de configuration, d'extension, d'intégration et de développement de la plateforme, ainsi que les concepts d'architecture SI, de modélisation de données, d'APIs et de flux d'échanges.\nDoté d'une forte capacité d'analyse et d'une vision globale des systèmes d'information, vous savez évaluer les impacts techniques d'une évolution, arbitrer et garantir la cohérence des choix d'architecture dans la durée. Pragmatique et orienté résultats, vous êtes reconnu pour votre leadership technique, votre capacité à accompagner les équipes et ",
    "source": "France Travail",
    "score": 8,
    "matched": [
-    "rag",
-    "machine learning",
-    "python",
-    "data scientist"
+    "rag"
+   ]
+  },
+  {
+   "id": "ft-217QHGP",
+   "title": "Téléprospecteur -  LOGICIEL (H/F)",
+   "company": "LES INTERIMAIRES PROFESSIONNELS TERTIAIR",
+   "location": "38 - Échirolles",
+   "contract": "CDI",
+   "date": "2026-12-14T17:46:43.162Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217QHGP",
+   "description": "\n                Rattaché(e) à la Direction Commerciale, vous êtes un véritable support opérationnel de l'équipe commerciale et des équipes avant-vente.\nEn tant que SDR, vous êtes le moteur de la croissance commerciale : votre rôle est d'identifier, contacter et qualifier les établissements de génie climatique, génie électrique, plombier et structures de gros œuvre de vos territoires cibles, puis de décrocher des rendez-vous qualifiés pour nos Account Executives\n\nVos principales missions quotidiennes :\n\n- Prospecter à distance les établissements cibles de territoires attribuées : appels téléphoniques, séquences d'emails, LinkedIn.\n- Construire et enrichir vos listes de comptes cibles (fichiers d'établissements, bases NAF, LinkedIn Sales Navigator) en priorisant les structures de grande taille\n- Identifier les bons interlocuteurs : Directions d'établissement, Direction informatique, Responsable de bureau de chiffrage, Direction des achats,.\n- Qualifier les besoins : Chiffrage actuel, difficultés rencontrées, gestion des affaires, planification de chantier gestion de la marge, ..\n- Décrocher des rendez-vous qualifiés et les positionner dans les agendas des Account Executives.\n- Assurer un suivi rigoureux dans le CRM : chaque compte, contact et interaction est tracé.\n- Collaborer avec les AE : partage d'informations sur les comptes, préparation des rendez-vous, feedback sur la qualité des leads.\n- Contribuer à l'amélioration continue des scripts, séquences et argumentaires de pr",
+   "source": "France Travail",
+   "score": 8,
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "id": "ft-217PZJY",
+   "title": "Consultant logiciel SIRH (H/F)",
+   "company": "BDO RHONE-ALPES",
+   "location": "69 - Saint-Priest",
+   "contract": "CDI",
+   "date": "2026-12-14T15:23:00.586Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217PZJY",
+   "description": "BDO Software & Services, filiale du groupe BDO, est une société de services à taille humaine qui a construit sa notoriété sur la qualité de ses solutions, l'expertise de ses collaborateurs, et les relations de confiance avec ses clients.\n\nBDO Software & Services accompagne les entreprises dans la digitalisation de leur flux d'information en proposant, mettant en œuvre et maintenant des solutions informatiques de gestion basée sur des logiciels leaders (Sage, Pennylane.) et des modules ou services experts (standards ou développés). En capitalisant plus de 40 ans d'expériences, notre entreprise à taille humaine compte parmi les premiers partenaires Sage. BDO Software & Services a rejoint le groupe BDO en 2021 pour compléter leurs offres de service à destination de leurs clients.\n\n\nQuel sera votre rôle chez BDO ?\n\nRattaché au responsable du pôle sur notre bureau de Saint-Priest, en temps que Consultant(e) logiciel SIRH, vous accompagnerez nos clients dans le choix, le paramétrage et le déploiement de leur solution SIRH (LUCCA ou FACTORIAL), de l'analyse des besoins jusqu'à la conduite du changement, la formation des utilisateurs ainsi que le SAV. Vous serez l'interlocuteur de référence côté client pendant toute la durée du projet.\n\nVos mission principale seront donc :\n\n1. Cadrage et analyse des besoins :\n*Recueillir et formaliser les besoins fonctionnels des clients (gestion des temps et absences, notes de frais, planning, entretiens, onboarding, dossier du personnel, pilotage R",
+   "source": "France Travail",
+   "score": 8,
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "id": "ft-9764983",
+   "title": "Chef de projet logiciel H/F - Client final éditeur",
+   "company": "Talents IT",
+   "location": "44 - Nantes",
+   "contract": "CDI",
+   "date": "2026-12-14T14:33:04.347Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9764983",
+   "description": "L'équipe Talents IT s'engage à être réactive et présente pour répondre à vos demandes. Nos consultants ont pour vocation de vous accompagner dans la recherche de vos futurs experts IT, en CDI et en CDD, quel que soit votre secteur d'activité. \n\n        Talents IT est un cabinet de recrutement national spécialisé dans les métiers de l'IT et du digital. Nous vous proposons régulièrement des offres d'emploi dans ces domaines : développement, sécurité, infrastructure, R&D, data, projet, produit...\n\nNos consultants expérimentés vous offrent un accompagnement personnalisé et des conseils avisés pour vous aider à évoluer dans votre carrière.\n\n\nNotre client final, spécialisé dans l'édition et l'intégration de solutions logicielles, renforce ses équipes afin d'accompagner ses clients.\n\nVous rejoignez une équipe de consultants / chefs de projet et êtes rattaché à un directeur de projet.\n\nVotre rôle ? Accompagner les clients tout au long de la mise en place de leur solution logicielle, depuis l'analyse de leurs besoins jusqu'au paramétrage et à la formation des utilisateurs.\n\nVous évoluez dans un environnement mêlant gestion de projets IT,expertise technique et relation client.\n\nMISSIONS :\n\n * Intervenir après la signature du contrat afin de prendre en charge la phase de déploiement\n * Analyser et comprendre les besoins métiers \n * Animer des ateliers \n * Assurer le paramétrage des logiciels en fonction des besoins identifiés\n * Participer à la mise en oeuvre et au déploiement des solut",
+   "source": "France Travail",
+   "score": 8,
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "id": "ft-9763609",
+   "title": "Chargé-e de Support Utilisateurs - Logiciel de Comptabilité (H/F)",
+   "company": "Non précisé",
+   "location": "38 - Grenoble",
+   "contract": "CDI",
+   "date": "2026-12-14T12:23:55.299Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9763609",
+   "description": "Notre client est une PME d'environ 100 collaborateurs, située à Grenoble et spécialisée dans l'intégration d'ERP. Il accompagne ses clients dans le déploiement et l'utilisation de solutions de gestion, en garantissant proximité, qualité et réactivité.\nLe poste de Chargé-e de Support Utilisateurs - Logiciel de Comptabilité s'inscrit dans le renforcement de l'équipe support afin de répondre aux demandes croissantes de ses utilisateurs. Le poste est à pourvoir sur le secteur de Grenoble ou de Valence.En tant que Chargé-e de Support Utilisateurs - Logiciel de Comptabilité, en CDI, vous rejoindrez le pôle support et contribuerez à accompagner les utilisateurs dans leurs problématiques liées à l'usage d'un logiciel de comptabilité et gestion (SAGE 100).Vos missions seront les suivantes :\n\nRépondre aux demandes des utilisateurs par téléphone (hotline)\nPrendre en charge les tickets, analyser les problématiques et proposer une solution adaptée\nAssurer la prise en main à distance lorsque nécessaire\nRésoudre les difficultés courantes de paramétrage et d'utilisation de l'ERP\nRédiger et transmettre des procédures d'utilisation\nCollaborer avec les consultantes/consultants fonctionnel-le-s pour les cas nécessitant un relais\nParticiper aux actions de suivi\nÉchanger avec des interlocuteurs variés au sein des entreprises (finance, achats, administratif, contrôle de gestion.)\n\nTravailler au sein d'un open space permettant les échanges quotidiens\nCDI 39H\nPrime annuelle\nTickets restaurant\nCE\n1jou",
+   "source": "France Travail",
+   "score": 8,
+   "matched": [
+    "rag"
    ]
   },
   {
@@ -873,18 +690,19 @@
    ]
   },
   {
-   "id": "ft-9715246",
-   "title": "Architecte Logiciel .NET C# (H/F)",
-   "company": "mistertemp'",
-   "location": "77 - Melun",
+   "id": "ft-9760632",
+   "title": "Data Analyst H/F",
+   "company": "MICHAEL PAGE",
+   "location": "92 - Nanterre",
    "contract": "CDI",
-   "date": "2026-12-12T03:31:41.291Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9715246",
-   "description": "Description du poste :\n\nLynx RH recrute pour son client, spécialisé en aéronautique, un Développeur CATIA / C++ en CDI, au sein de la direction des systèmes d'information à Melun.\n\n\nVos missions***Choisir les composants logiciels (progiciels, bases de données, développements spécifiques) et les assembler, dans le respect de l'architecture du système d'information.\n* Assister la maîtrise d'ouvrage dans la définition des besoins et des solutions à mettre en œuvre.\n* Réaliser des études de faisabilité technico-fonctionnelles (POC) et participer à l'analyse fonctionnelle des projets.\n* Contribuer à l'évaluation et au choix des solutions, ainsi qu'au choix de l'intégrateur.\n* Définir l'architecture technique et fonctionnelle du périmètre applicatif confié, avec les architectes.\n* Participer aux tests et aux recettes, ainsi qu'à la définition des interfaces.\n* Valider la documentation fournie par l'intégrateur ou l'éditeur.\n* Travailler sur la conception et la maquette 3D, avec des outils PLM.\n\nDescription du profil :\n\nPré-requis\n\nBac +5, diplôme d'ingénieur ou master en informatique\n\n+ de 8 ans d'expérience\n\nContact Profil recherché\n\nVous maîtrisez l'administration des systèmes Windows et Linux. Vous savez écrire un script simple et déboguer un développement Java ou C++. Vous avez des bases sur les services réseau et l'annuaire (DNS, DHCP, AD), les bases de données et les serveurs web. Une expérience de CATIA V5, dont l'administration, est exigée. Une connaissance de la gestion de",
+   "date": "2026-12-14T07:10:50.917Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9760632",
+   "description": "Au sein d'une équipe experte de la donnée, vous participez au développement et à l'évolution d'une plateforme data stratégique :\n\n\n\n\n- Piloter un portefeuille de cas d'usage Data Platform\n- Recueillir et analyser les besoins métiers\n- Rédiger les spécifications fonctionnelles\n- Organiser et coordonner les tests utilisateurs\n- Assurer l'accompagnement et l'intégration des nouveaux utilisateurs\n- Suivre les indicateurs et produire les tableaux de bord de pilotage\n- Contribuer aux projets de migration vers une plateforme cloud Databricks\n- Collaborer avec les équipes métiers, data, SI et architecture\n\n\n \nL'entreprise développe une politique active en matière d'inclusion et veille à offrir à chaque collaborateur un environnement de travail adapté à ses besoins.\n\nLocalité :\nNanterre\n\n\n- Formation Ingénieur, Master Data ou équivalent\n- Expérience en gestion de données, BI ou projets data\n- Connaissance des environnements Data Lake, Data Platform ou Cloud\n- Bonne maîtrise des outils de reporting et de valorisation des données\n- Capacité d'analyse et de synthèse\n- Excellentes qualités rédactionnelles\n- Sens de l'écoute et de la relation client interne\n- Capacités de coordination et de pilotage\n- Anglais écrit professionnel\n\n\n\n\nContrat :\nCDI\nSalaire :\n43000 à 53000 EUR",
    "source": "France Travail",
    "score": 8,
    "matched": [
-    "rag"
+    "tableau",
+    "data analyst"
    ]
   },
   {
@@ -897,6 +715,36 @@
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9743669",
    "description": "Pilote la conformité et la donnée\n\nNous recherchons un(e) Business Analyst pour renforcer nos équipes transverses en charge de la collecte, du stockage et de la distribution des données. Référent(e) fonctionnel(le) au cœur d'un écosystème Datalake, ton rôle sera de sécuriser les jalons des projets de construction des dispositifs de solvabilité et de liquidité, tout en pilotant les évolutions techniques du socle certifié de données.\n\n\nTon futur environnement\n\nTu intégreras une entité stratégique responsable de l'alimentation de la chaîne Risques et Finance. Dans un environnement Big Data complexe, tu travailleras sur la création de composants transverses et d'accès mutualisés aux données au sein d'un Datalake. C'est un cadre idéal pour relever des défis de modélisation à grande échelle, participer à l'instruction d'enjeux métiers majeurs et évoluer au sein d'une organisation agile orientée vers l'excellence technologique.\n\n\nTes missions clés\n\nCadrage SI & Analyse Stratégique :\n\n\n\nInstruire les enjeux et les bénéfices des évolutions définies pour le socle technique.\n\n\n\n\nRéaliser les analyses de l'existant et les études d'impacts sur le SI Risques et Finance.\n\n\n\n\nÉlaborer la StoryMap des besoins, proposer les chiffrages associés et définir le planning des travaux.\n\n\n\n\nContribuer activement aux comités de projet et assurer le reporting de l'activité.\n\n\n\n\nModélisation & Conception de l'Assiette :\n\n\n\nConcevoir les modèles de données sous forme de diagrammes (UML ou MERISE) et maint",
    "source": "France Travail",
+   "score": 8,
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "id": "js-dE0tbVNRaVBISUFzbnVlSkFBQUFBQT09OkVzc0JD",
+   "title": "Expert Data - Nantes, France (H/F)",
+   "company": "Astek Group",
+   "location": "Nantes, FR",
+   "contract": null,
+   "date": "2026-12-12T00:00:00.000Z",
+   "url": "https://fr.jooble.org/jdp/2376394510590627282",
+   "description": "Ce que nous allons accomplir ensemble : Vous rejoignez un acteur majeur du secteur banque / assurance, au sein d’un environnement IT et data à forts enjeux où la valorisation de la donnée, la maîtrise des coûts et la qualité des décisions métiers sont stratégiques.Aux côtés des équipes produit et des clients internes, vous jouerez un rôle clé dans la conception et l’évolution de solutions décisionnelles à forte valeur ajoutée.Votre expertise permettra de transformer des contraintes métier, opérationnelles et techniques en solutions BI robustes, performantes et industrialisées, tout en garantissant leur cohérence dans l’écosystème IT existant.Un rôle transverse, à forte hauteur de vue, à l’interface entre IT, data et métiers, où vous serez à la fois conseiller, concepteur et référent technique. Votre mission (…si vous l’acceptez !) : En tant qu’Expert IT / Data, vous intervenez sur la conception, l’évolution et l’optimisation des solutions BI, avec une forte dimension conseil et structuration. Concevoir des solutions décisionnelles répondant aux besoins des clients internes, en lien étroit avec les Product Managers.Analyser les contraintes opérationnelles, techniques et métier afin de les traduire en solutions efficaces et maîtrisées en coûts et délais.Étudier la faisabilité technique des demandes et contribuer à la définition des architectures data.Estimer les charges, participer au chiffrage des solutions et sécuriser les trajectoires de delivery.Développer et maintenir des ",
+   "source": "Jooble",
+   "score": 8,
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "id": "js-Tl81blplbC1pMVI5dGVmc0FBQUFBQT09OkVzd0JD",
+   "title": "Responsable Projet Data et IA RH F/H",
+   "company": "MBDA",
+   "location": "Nanterre, FR",
+   "contract": null,
+   "date": "2026-12-11T00:00:00.000Z",
+   "url": "https://www.cadremploi.fr/emploi/detail_offre?offreId=156592804749983437",
+   "description": "Dans le cadre de sa transformation Data & IA RH, MBDA poursuit le développement de solutions innovantes destinées à accompagner la fonction Ressources Humaines dans ses enjeux de pilotage, de gestion des talents et de prise de décision.\nAu sein d'un environnement international et en étroite collaboration avec les équipes métiers et techniques, vous pilotez la mise en oeuvre de projets stratégiques, de leur cadrage jusqu'à leur déploiement. Vous veillez à concilier les besoins des utilisateurs, les capacités offertes par la data, les exigences techniques ainsi que les enjeux de gouvernance, de sécurité et de confidentialité des données, afin de délivrer des solutions pérennes et à forte valeur ajoutée.\nLes missions proposées :\n- Piloter les projets Data & IA RH de bout en bout, depuis le recueil et le cadrage des besoins métiers jusqu'au déploiement des solutions, en garantissant le respect des délais, des coûts, de la qualité et des objectifs de création de valeur\n- Assurer la coordination des différentes parties prenantes (RH, Data, IT, DPO, Juridique...), animer les instances de gouvernance projet et garantir l'alignement entre les besoins métiers, les solutions techniques et les priorités de l'organisation\n- Structurer et suivre l'exécution des projets, en pilotant le planning, les ressources, les risques, les dépendances et les indicateurs d'avancement, tout en assurant un reporting régulier auprès des décideurs\n- Garantir la qualité des solutions livrées, en supervisant ",
+   "source": "Cadremploi",
    "score": 8,
    "matched": [
     "rag"
@@ -919,49 +767,19 @@
    ]
   },
   {
-   "id": "ft-9655339",
-   "title": "IA - ML Engineer H/F - CDI",
-   "company": "Collective.work",
-   "location": "75 - Paris",
+   "id": "ft-217PHJW",
+   "title": "DATA ANALYST (H/F)",
+   "company": "POK",
+   "location": "10 - NOGENT SUR SEINE",
    "contract": "CDI",
-   "date": "2026-12-10T09:04:47.584Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9655339",
-   "description": "Salaire: 45-70K\n\nChez Ippon, nous accélérons les roadmaps digitales, cloud et data de nos client-es en transformant leurs idées novatrices en solutions logicielles de haute qualité.\n\nNotre mission : apporter une valeur concrète et durable aux utilisateur-rices grâce à des technologies de pointe et des méthodologies éprouvées.\nAvec 700 collaborateur-trices passionné-es réparti-es dans 5 communautés d'expertises : Data/IA, Cloud & DEVOPS, Software Engineering, Architecture et Produit/Agilité/Design.\n\nNous sommes présent-es dans 14 agences à travers le monde, dont 8 en France.\nNotre équipe de consultant-es certifié-es (AWS, Snowflake, Databricks, Anthropic, Kubernetes, GCP, Confluent, Azure...) s'implique activement dans les communautés techniques.\nEn plus, notre blog reconnu est une référence incontournable pour les professionnel-les du secteur.\n\nCe qui nous distingue ?\n- Un ADN Technologies : une véritable culture de l'expertise et une approche d'early adopter qui font notre force. Nos consultant-es sont à la pointe, ce qui garantit des conseils et des solutions de haut niveau.\n- Un ADN Projet : des engagements forts, de la conception à la mise en oeuvre, avec des équipes agiles dédiées à des projets critiques pour nos client-es.\n- Des engagements forts en Expertise, en Conseil et en Delivery des projets.\n- Les valeurs du sport de haut niveau appliquées au monde de l'entreprise : Performance, Exigence, Éthique, Remise en question, Progression !\n- Une organisation en communauté",
-   "source": "France Travail",
-   "score": 7,
-   "matched": [
-    "gcp"
-   ]
-  },
-  {
-   "id": "ft-217MLKT",
-   "title": "Data analyst assurance santé et prévoyance (H/F)",
-   "company": "MD2 INDUSTRIES",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-10T11:40:28.141Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MLKT",
-   "description": "MD2 Industries (Groupe CREAT), assistance technique et ingénierie pour l'industrie, recrute pour un grand groupe d'assurance un data analyst expert en assurance santé, prévoyance et emprunteur à Paris.\n\nVotre mission : au sein de l'unité d'audit des délégataires de gestion et de souscription, exploiter et contrôler de gros volumes de données (cotisations, commissions, prestations, affiliations) ; détecter les anomalies et les écarts ; produire les analyses et les restitutions qui alimentent les audits.\n\nVotre profil : data analyst expérimenté en assurance santé, prévoyance ou emprunteur ; maîtrise de SQL et des outils d'analyse de données ; connaissance de la gestion déléguée appréciée ; rigueur et sens de l'analyse.\n\nConditions : poste salarié MD2 Industries, mission de 6 mois et plus à Paris. Frais de déplacement pris en charge si grand déplacement.\n\nCandidature : envoyez votre CV et votre salaire souhaité à recrutement@groupecreat.com",
+   "date": "2026-12-14T08:38:18.385Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217PHJW",
+   "description": "Dans le cadre du développement de la société POK, vous serez responsable de l'analyse de données issues de l'activité de l'entreprise. \n\nPoste à pourvoir dès que possible, en Temps Plein ou Temps Partiel\n\nVos missions :\nPréparation d'un plan de travail de correction des données\nRecueillir toutes les données statiques pour L'ERP de l'entreprise\nSaisir, mettre à jour, vérifier la cohérence, contrôler la qualité des données\nCatégoriser les données afin de les exploiter au mieux\nCréer et mettre à jour des manuels de gestion de données\nParticiper à la création d'un système d'analyse de la qualité des données\nAnalyser des données simples existantes et rechercher des écarts de données\nModéliser et assurer les mises à jour régulières de la base de données\nSe déplacer physiquement pour voir les utilisateurs (relation de confiance et meilleures compréhensions des contraintes)\nAccompagner les utilisateurs sur l'utilisation des données de l'ERP\n\nVotre profil :\nConnaissance des techniques et outils analytiques (statistiques et de data mining)\nConnaissance des langages de requêtes de type SQL\nConnaissance des systèmes d'information et de données : ERP (comprendre la cartographie donnée d'un système)\nMaitrise des outils bureautiques, notamment analytiques (excel, macro )\nConnaissance des processus de production et de supply chain et du rôle des données dans ces processus\nÊtre capable d'obtenir les informations nécessaires auprès des différents services internes et contacts externes\nSavoir p",
    "source": "France Travail",
    "score": 7,
    "matched": [
     "sql",
     "data analyst"
-   ]
-  },
-  {
-   "id": "ft-9655374",
-   "title": "Chef de projet IA / Product Owner IA - Luxe (CDI) H/F - CDI",
-   "company": "Collective.work",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-10T09:04:50.411Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9655374",
-   "description": "Notre client est un cabinet de conseil indépendant d'une trentaine de personnes, spécialiste de la transformation digitale, de la data et de l'IA. Ce n'est pas une ESN : ses consultants interviennent en équipe projet, avec des livrables à la clé. Le cabinet ouvre un bureau à Paris et y constitue son équipe.\n\nCe qui fait la différence\n\n * \n\n   Organisation plate : tout le monde au même niveau, des team leaders en appui, proximité directe avec les associés\n\n * \n\n   Participer à l'ouverture du bureau parisien, avec la même culture que les équipes en région\n\n * \n\n   Parcours non linéaires bienvenus : le cabinet ne s'arrête ni au diplôme ni au type d'entreprise\n\n * \n\n   Équilibre vie pro / vie perso\n\nLe poste\n\nVous reprenez une mission de chef de projet IA à temps plein dans une grande maison de luxe, à Paris. Le cabinet y intervient depuis 2 ans et y a déjà acculturé les équipes à l'IA. Mission d'un an minimum, renouvelable.\n\nVos missions\n\n * \n\n   Piloter le portefeuille de projets IA : prioriser le backlog et identifier les projets prêts à partir en production\n\n * \n\n   Faire le lien entre les data scientists, les équipes IT et les métiers\n\n * \n\n   Traiter les sujets SI liés aux projets IA\n\n * \n\n   Embarquer les métiers et trouver de nouveaux cas d'usage\n\n * \n\n   Produire les livrables et présenter les projets à la direction\n\n * \n\n   Prendre part à la vie du cabinet et, si vous le souhaitez, à son développement commercial\n\n * \n\n   4 ans d'expérience minimum\n\n * \n\n   Double compét",
-   "source": "France Travail",
-   "score": 6,
-   "matched": [
-    "data scientist"
    ]
   },
   {
@@ -980,7 +798,7 @@
    ]
   },
   {
-   "id": "js-NE0zRk5GbEw0dTE3bE5MQkFBQUFBQT09OkVzd0JD",
+   "id": "js-NE0zRk5GbEw0dTE3bE5MQkFBQUFBQT09OkVzc0JD",
    "title": "Data Analyst - Analyste de Données Senior H/F",
    "company": "Extia",
    "location": "Lille, FR",
@@ -996,21 +814,6 @@
     "sql",
     "data scientist",
     "data analyst"
-   ]
-  },
-  {
-   "id": "ft-9666684",
-   "title": "Stage Innovation : Ingénieur Intelligence Artificielle / Computer Vision H/F",
-   "company": "Non précisé",
-   "location": "92 - Sèvres",
-   "contract": "CDI",
-   "date": "2026-12-10T12:18:29.065Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9666684",
-   "description": "A la Direction de l'Innovation, nous menons des projets de recherche sur des champs d'expérimentation très larges et multi-sectoriels.\nCes projets innovants, développés en équipes, sont encadrés par nos experts au sein des ALTEN Labs (IDF, Toulouse, Grenoble, Rennes et Sophia Antipolis), et tentent de répondre aux enjeux de nos clients en leur fournissant des solutions technologiques originales et disruptives.\nAu sein de notre Lab de Sèvres, vous serez accompagné(e) par un Pilote Innovation (Chef de projet) pour vous permettre de développer vos compétences sur les activités d'un des projets suivants (plusieurs stages à pourvoir).\nProjet : IA pour l'analyse des débats\nCe projet s'inscrit dans la continuité d'un projet de plateforme d'analyse de débats politiques basée sur l'IA : détection de locuteur, thématique, émotions, synthèse d'information... Afin de favoriser l'accessibilité des contenus éducatifs, médiatiques et publics aux personnes sourdes, l'objectif est d'ajouter une fonctionnalité d'accessibilité en traduisant les débats en Langue des Signes Française (LSF) à l'aide d'un avatar 3D.\nL'objectif est de développer un prototype d'IA capable de : Transcrire des contenus audio/vidéo en texte, et les traduire en LSF.\nLe résultat de cette partie sera transféré à une autre équipe au sein du Lab qui s'occupe d'animer un avatar 3D signant en temps réel, avec expression faciale et fluidité gestuelle.\nLe challenge pour cette partie est la traduction fluide vers la LSF à partir ",
-   "source": "France Travail",
-   "score": 5,
-   "matched": [
-    "computer vision"
    ]
   }
  ]
