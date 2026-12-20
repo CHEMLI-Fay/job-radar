@@ -1,29 +1,7 @@
 {
- "updated": "2026-12-19T10:28:11.640946+00:00",
- "count": 64,
+ "updated": "2026-12-20T10:35:54.060583+00:00",
+ "count": 49,
  "offers": [
-  {
-   "id": "ft-9821396",
-   "title": "Assistant / Assistante Ressources Humaines (RH) (H/F)",
-   "company": "Non précisé",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T08:05:54.338Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9821396",
-   "description": "Senior AI Engineer / Agentic AI Engineer (Entreprise handi-accueillante - RQTH) Cette offre est diffusée par Handicarrière, plateforme dédiée à l'emploi des personnes en situation de handicap. Accenture est une entreprise handi-accueillante qui bénéficie d'un niveau d'accueil « Très bon » selon l'Index H, un indicateur permettant aux candidats de mieux connaître les engagements et les actions des entreprises en matière de recrutement, d'intégration et d'accompagnement des personnes en situation de handicap.\nVotre profil\nFormation & parcours :\n Diplôme (Licence ou Master) en informatique, data science, machine learning, mathématiques, physique ou domaine connexe\n 3 à 5 ans d'expérience en cabinet de conseil (obligatoire), avec delivery de projets IA/ML et GenAI de bout en bout\n Expérience sur des initiatives client en IA ou GenAI avec interaction métier\n Certifications (Azure, AWS, GCP, IA/ML) ou formations avancées appréciéesCompétences techniques :\n Programmation : excellente maîtrise de Python et des écosystèmes data science / ML\n Machine Learning & Deep Learning : expérience en développement, évaluation et optimisation de modèles (TensorFlow, PyTorch, JAX, ONNX)\n IA Générative & LLM : expérience pratique en prompt engineering, systèmes RAG, bases vectorielles et retrieval avancé (hybride, Graph RAG), frameworks (LangChain, LlamaIndex, Haystack, DSPy)\n IA Agentique : bonne compréhension des systèmes à base d'agents : architectures multi-agents, utilisation d'outils, workflo",
-   "source": "France Travail",
-   "score": 71,
-   "matched": [
-    "llm",
-    "rag",
-    "genai",
-    "ia générative",
-    "gcp",
-    "machine learning",
-    "deep learning",
-    "pytorch"
-   ]
-  },
   {
    "id": "ft-9900118",
    "title": "Senior Data Scientist / AI Engineer GCP (H/F) - CDI",
@@ -47,64 +25,47 @@
    ]
   },
   {
-   "id": "ft-9811901",
-   "title": "AI Engineer GenAI & Agents - H/F",
-   "company": "STORM GROUP",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T03:02:26.439Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811901",
-   "description": "Développe les architectures agentiques de pointe et industrialise l'IA générative en environnement bancaire\n\nDans le cadre de l'accélération stratégique de l'intelligence artificielle au sein d'un grand groupe bancaire, nous recherchons un(e) AI Engineer GenAI & Agents. Ton rôle sera hautement structurant : tu transformeras des opportunités GenAI en solutions concrètes, robustes et mesurables, intégrées aux processus métiers critiques au sein d'un écosystème exigeant en termes de sécurité, de conformité et de protection des données sensibles.\n\n\nTon futur environnement\n\nTu évolueras au sein d'un centre d'excellence en intelligence artificielle dédié au secteur bancaire. En interface directe avec les directions métiers, les équipes de cybersécurité, la conformité et les ingénieurs cloud, tu interviendras de bout en bout sur le cycle de vie des produits IA. C'est le cadre idéal pour orchestrer des systèmes multi-agents complexes, concevoir des architectures RAG avancées et déployer des modèles de langage à grande échelle en production.\n\n\nTes missions clés\n\nConception & Orchestration Agentique (Mode BUILD) :\n\n\n\nConcevoir des architectures IA de bout en bout et sélectionner les modèles optimaux (Claude, GPT, Mistral) selon les exigences de chaque cas d'usage.\n\n\n\n\nRéaliser les arbitrages techniques clés entre performance algorithmique, latence, coût d'inférence et robustesse opérationnelle.\n\n\n\n\nDévelopper des solutions complexes basées sur les LLMs et les agents autonomes : pipelin",
-   "source": "France Travail",
-   "score": 41,
-   "matched": [
-    "llm",
-    "rag",
-    "genai",
-    "ia générative",
-    "agent",
-    "ai engineer"
-   ]
-  },
-  {
-   "id": "ft-9811899",
-   "title": "NLP / LLM Scientist - H/F",
-   "company": "STORM GROUP",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T03:02:26.437Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811899",
-   "description": "Révèle la puissance sémantique des modèles de langage et adapte l'IA générative aux cas d'usage métier\n\nDans le cadre du développement stratégique de ses solutions avancées de traitement automatique du langage naturel, un grand compte recherche un(e) NLP / LLM Scientist. Ton rôle sera central et à forte valeur scientifique : tu concevras, adapteras et évalueras des modèles de langage de pointe (LLMs propriétaires et modèles ouverts) pour répondre aux défis métiers spécifiques du groupe avec un niveau d'exigence maximal sur la performance, la fiabilité et la reproductibilité.\n\n\nTon futur environnement\n\nTu évolueras au sein d'une équipe de recherche appliquée et d'ingénierie IA de premier plan, en collaboration étroite avec les data scientists, les ingénieurs MLOps et les directions métiers. Dans un environnement équipé d'infrastructures de calcul accéléré (GPU), tu travailleras sur des corpus textuels d'entreprise riches et volumineux. C'est le cadre parfait pour mener une veille scientifique de pointe, expérimenter des techniques d'adaptation paramétrique avancées (LoRA, QLoRA) et déployer des architectures RAG robustes.\n\n\nTes missions clés\n\nModélisation, Fine-Tuning & Architectures Génératives (Mode R&D & BUILD) :\n\n\n\nAnalyser, benchmarker et sélectionner les architectures de modèles de langage les plus adaptées aux cas d'usage (arbitrage modèles propriétaires vs modèles open-weight comme Llama ou Mistral).\n\n\n\n\nRéaliser le fine-tuning et l'alignement de modèles ouverts sur de",
-   "source": "France Travail",
-   "score": 39,
+   "id": "js-SFFBbTFsUENsaFpSZEFLTkFBQUFBQT09OkVzd0JD",
+   "title": "Senior Data Scientist / AI Engineer GCP - CDI F/H",
+   "company": "Collective",
+   "location": "Paris, FR",
+   "contract": "À plein temps",
+   "date": "2026-12-19T00:00:00.000Z",
+   "url": "https://bebee.com/fr/jobs/senior-data-scientist-ai-engineer-gcp-cdi-collective-paris--techmap_fr_9898888",
+   "description": "Descriptif du poste:\n\nSalaire: 65000\nJEMS est un acteur spécialisé dans la Data et l'Intelligence Artificielle, accompagnant les entreprises dans la valorisation de leurs données, la transformation digitale et la mise en œuvre de solutions Data & IA à forte valeur ajoutée.\nPrésentation du poste\nDans le cadre de projets de transformation Data & IA, nous recherchons un Senior Data Scientist / AI Engineer GCP capable de concevoir, développer et industrialiser des modèles de Machine Learning et des solutions d'Intelligence Artificielle Générative.\nLe consultant interviendra sur des cas d'usage métiers à forte valeur ajoutée, en particulier dans un environnement industriel ou automobile.\nIl contribuera à la mise en œuvre de solutions basées sur Vertex AI, Gemini et les technologies MLOps, depuis la phase d'exploration jusqu'au déploiement en production.\nMissions principales\n*\nIdentifier et co-construire des cas d'usage Data Science et IA avec les équipes métiers.\n*\nConcevoir, développer et entraîner des modèles de Machine Learning supervisés et non supervisés.\n*\nDévelopper des solutions d'IA générative basées sur Vertex AI et Gemini.\n*\nConcevoir des assistants métiers, chatbots, copilots et solutions de génération automatique de contenu.\n*\nMettre en œuvre des architectures RAG / Grounding pour connecter les LLM aux données internes.\n*\nIntégrer les modèles d'IA dans des applications et services GCP.\n*\nIndustrialiser les modèles via des pipelines MLOps.\n*\nDéployer et monitorer les m",
+   "source": "BeBee",
+   "score": 58,
    "matched": [
     "llm",
     "rag",
     "ia générative",
-    "mlops",
-    "nlp",
-    "data scientist"
-   ]
-  },
-  {
-   "id": "ft-9811917",
-   "title": "Validateur de Modèles IA / Model Risk Management - H/F",
-   "company": "STORM GROUP",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T03:02:27.053Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811917",
-   "description": "Évalue l'intégrité algorithmique et pilote la validation indépendante des modèles au sein du secteur financier\n\nAu sein du département Model Risk Management d'un acteur majeur du secteur financier, nous recherchons un(e) Validateur de Modèles IA / Model Risk Management. Ton rôle sera hautement critique et stratégique en tant que 2e ligne de défense : tu veilleras à la qualité, à la robustesse et à la conformité des modèles développés dans le groupe, en réalisant des revues critiques et des benchmarks indépendants sur des solutions de Machine Learning et d'IA générative/agentique.\n\n\nTon futur environnement\n\nTu évolueras au sein d'une équipe d'experts quantitatifs et de data scientists dédiée à la maîtrise des risques de modèles. En prise directe avec les équipes de modélisation (1re ligne), les Risk Managers et les instances d'audit interne, tu bénéficieras d'une position d'indépendance pour challenger les choix méthodologiques. C'est le cadre idéal pour appliquer des protocoles mathématiques rigoureux, analyser en profondeur les comportements de systèmes multi-agents et garantir la résilience des algorithmes face aux exigences réglementaires.\n\n\nTes missions clés\n\nValidation Indépendante & Benchmarking Avancé (Mode AUDIT & EXPERTISE) :\n\n\n\nConduire la revue critique et la validation indépendante des modèles statistiques, de Machine Learning classique et d'IA générative (scikit-learn, XGBoost, PyTorch, LLMs).\n\n\n\n\nConcevoir et exécuter des benchmarks quantitatifs pour tester les ",
-   "source": "France Travail",
-   "score": 39,
-   "matched": [
-    "llm",
-    "ia générative",
+    "vertex ai",
+    "gemini",
+    "gcp",
     "machine learning",
+    "mlops"
+   ]
+  },
+  {
+   "id": "js-bjQyaGhaemFoOTlQS1FiQ0FBQUFBQT09OkVzd0JD",
+   "title": "Offre d'emploi – Ingénieur IA (HF)",
+   "company": "ALTEN",
+   "location": "",
+   "contract": "À plein temps",
+   "date": "2026-12-18T00:00:00.000Z",
+   "url": "https://fr.talent.com/view?id=650953766916592657",
+   "description": "Type de contrat : CDI\nLocalisation : Ile de France / Télétravail partiel\nMissions :\n• Concevoir et développer des modèles dintelligence artificielle (Machine Learning Deep Learning NLP Computer Vision).\n• Analyser des données complexes pour en extraire des insights et des prédictions.\n• Collaborer avec des experts métiers pour traduire des besoins en solutions techniques.\n• Optimiser et industrialiser des algorithmes pour une intégration en production.\n• Veiller à léthique et à la conformité des solutions dIA (biais RGPD etc.).\n\nQualifications :\n\n• Formation : Bac5 en informatique data science mathématiques appliquées ou équivalent.\n• Expérience : 3 ans minimum en intelligence artificielle (recherche développement ou déploiement).\n• Compétences techniques :• Maîtrise des algorithmes dIA (réseaux de neurones NLP Computer Vision).\n• Expérience avec des librairies (TensorFlow PyTorch scikit-learn OpenCV).\n• Connaissance des outils de data engineering (Spark Pandas SQL).\n• Familiarité avec les bonnes pratiques DevOps/MLOps (Docker Kubernetes MLflow).\n\n• Langues : Français courant anglais technique (B2 minimum).\n\nInformations supplémentaires :\n\nPourquoi rejoindre ALTEN\n• Intervenir sur des programmes stratégiques auprès de grands comptes.\n• Évoluer dans des environnements technologiques complexes et innovants.\n• Bénéficier dun parcours de carrière personnalisé et de nombreuses opportunités dévolution.\n• Rejoindre un groupe présent dans plus de 30 pays et reconnu comme un acteur ma",
+   "source": "Talent.com",
+   "score": 44,
+   "matched": [
+    "machine learning",
+    "deep learning",
+    "computer vision",
     "pytorch",
+    "tensorflow",
     "scikit",
-    "agent",
-    "data scientist"
+    "sql",
+    "docker"
    ]
   },
   {
@@ -123,27 +84,6 @@
     "ia générative",
     "machine learning",
     "mlops",
-    "data scientist",
-    "ai engineer"
-   ]
-  },
-  {
-   "id": "js-Z2sxUkRVZUNZRkpQbXF3Q0FBQUFBQT09OkVzd0JD",
-   "title": "Lead Applied AI Engineer (F/H)",
-   "company": "ILLUIN Technology",
-   "location": "Puteaux, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-18T00:00:00.000Z",
-   "url": "https://www.welcometothejungle.com/fr/companies/illuin-tech/jobs/lead-data-scientist_paris",
-   "description": "→ Votre mission\nEn tant que Lead Applied AI, votre rôle sera de participer à la conception et au développement de solutions de GenAI - en mode projet sur mesure ou en mode produit - à fort impact auprès de nos clients, de leurs utilisateurs et de la société.\n→ Vos responsabilités\n• Contribuer et être référent techniquement à la réalisation de projets de GenAI ou non générative, depuis le simple POC à la mise en production de système multi-agents à l'échelle industrielle\n\n• Être moteur dans gestion du projet et de la relation client\n\n• Être garant de l'expertise technique sur les projets sur lesquels vous intervenez\n\n• Participer au développement de projets internes transverses : revues de code d'autres projets, partage d’expérience, montée en compétences de Data Scientists plus juniors, …\n\n• Continuer à progresser en équipe et à faire progresser l'équipe en partageant votre expérience !\n\nProfil recherché\nNous cherchons le match parfait 💓 …mais nous croyons à la richesse des rencontres ! Alors si vous n’êtes pas certain.e de matcher notre recherche nous vous encourageons à nous contacter quand même ✉️\n✅ Must have\n• Au moins 4 ans d'expérience dans un environnement de haut niveau en IA\n\n• Connaissances théoriques génériques en Machine Learning et Deep Learning dont GenAI\n\n• Expériences techniques de réalisations concrètes en GenAI\n\n• Niveau d'Anglais courant (niveau C1), pour mener les projets auprès de clients internationaux.\n\n🌈 Nice to have\n• Capacités de communication et rel",
-   "source": "Welcome To The Jungle",
-   "score": 37,
-   "matched": [
-    "rag",
-    "genai",
-    "machine learning",
-    "deep learning",
-    "agent",
     "data scientist",
     "ai engineer"
    ]
@@ -169,101 +109,42 @@
    ]
   },
   {
-   "id": "ft-9843758",
-   "title": "Data Scientist Paiements (H/F)",
-   "company": "SG",
-   "location": "92 - Hauts-de-Seine",
-   "contract": "CDI",
-   "date": "2026-12-17T03:02:26.212Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9843758",
-   "description": "Des millions de données de paiement. Des problématiques métier concrètes. À vous d'en faire des modèles et des analyses utiles.\nRejoignez la Direction des Paiements de la Banque de Détail SG en France et mettez l'analyse et la data science au service de problématiques directement liées à l'activité bancaire : connaissance client, lutte contre la fraude, développement commercial, etc.\nAu sein du Pôle Produits Data Paiements, vous travaillerez avec les équipes commerciales, produits et supports, pour valoriser les données de paiements et développer des cas d'usage data de bout en bout : compréhension du besoin, exploration des données, modélisation, restitution, mise à disposition des résultats, accompagnement métier, etc.\nL'univers des paiements vous ouvrira ses portes et vous pourrez notamment :\nTravailler sur des problématiques de profilage et de segmentation\nDétecter des signaux de fragilisation de la relation client ou d'attrition potentielle\nIdentifier des comportements atypiques susceptibles de générer de la fraude\nConstruire des indicateurs clés pour aider les équipes à piloter leur activité\nDévelopper des modèles de scoring d'appétence pour mieux cibler les campagnes commerciales\nVotre terrain de jeu : Big Data / Datalab / SQL / Python / Snowflake / Strategy / BI / IA / Machine Learning / LLM / Claude / Copilot\n\n \n\n Notre vision est de jouer un rôle moteur dans les transformations positives du monde et de contribuer à un avenir plus écologique, respectueux de la planèt",
-   "source": "France Travail",
-   "score": 34,
-   "matched": [
-    "llm",
-    "rag",
-    "machine learning",
-    "python",
-    "sql",
-    "data scientist"
-   ]
-  },
-  {
-   "id": "js-YWROa1Q4ZDFKVlQyRHZzakFBQUFBQT09OkVzd0JD",
-   "title": "Data AI Analyst",
-   "company": "Licorne Society",
-   "location": "Paris, FR",
+   "id": "js-UzlQZWdTa2J0b1Q5UUV1VkFBQUFBQT09OkVzd0JD",
+   "title": "HAVAS BUSINESS SCIENCE - CDI - CONSULTANT DATA SCIENTIST - H/F",
+   "company": "Havas France",
+   "location": "Puteaux, FR",
    "contract": "À plein temps",
-   "date": "2026-12-16T00:00:00.000Z",
-   "url": "https://www.welcometothejungle.com/fr/companies/licorne-society/jobs/data-ai-analyst_paris_LS_Op6oNG5",
-   "description": "Nous accompagnons l'un des leaders européens du conseil dans le renforcement de sa Business Unit Intelligence Artificielle (près de 200 experts).\nPourquoi ce projet est unique ? Parce qu'il ne s'agit pas de faire de la \"veille technologique\", mais de construire l'infrastructure vitale qui permet à l'IA d'exister à l'échelle industrielle. Pour notre client, nous recherchons les architectes et bâtisseurs de ces fondations : les Consultants AI & Data Platform.\n\nConsultant AI & Data Platform : L'Infrastructure de l'Impact\nPassez de la théorie à l'industrialisation. Vous ne créez pas seulement des modèles, vous concevez les autoroutes (Data Lakes, pipelines RAG, orchestrateurs) qui permettent à l'IA générative et agentique de transformer réellement les grandes organisations mondiales.\nVos piliers d'intervention :\n• Vision Stratégique & Design : Définir l'architecture cible des plateformes IA au sein des SI complexes (Cloud, Hybride, Souverain).\n• Construction de Plateformes de Nouvelle Génération : Déploiement de Vector Stores, pipelines RAG et orchestrateurs d’agents pour donner vie aux solutions GenAI.\n• Maîtrise de la Donnée (Lakehouse) : Pilotage de l'ingestion massive, de la qualité et du lignage de la donnée, socle indispensable de toute IA performante.\n• Industrialisation (DataOps / LLMOps) : Mise en place du CI/CD, de l'observabilité et du monitoring pour garantir des solutions fiables et scalables.\n• Gouvernance Responsable : Intégration native des enjeux de sécurité, de ",
+   "date": "2026-12-18T00:00:00.000Z",
+   "url": "https://www.welcometothejungle.com/fr/companies/havas-sa/jobs/havas-business-science-cdi-consultant-data-scientist-h-f_puteaux",
+   "description": "Dans le cadre de son hyper croissance, HAVAS DBi, l’agence conseil en data marketing du Groupe Havas, recherche un Consultant Data scientist.\n• 2 ans d'expérience minimum dans le domaine de la data science et du data marketing.\n• Rôle clé dans une agence en pleine croissance, avec une expertise sur des projets innovants. En étroite collaboration avec les équipes conseil et data engineering.\n\nEtablie en 2005, HAVAS Data Business Intelligence rayonne au sein d’un réseau international.\nAu service du business de ses clients, HAVAS DBi transforme la data en actif stratégique pour les acteurs d’un grand nombre de secteurs (EDF, Groupe Crédit Agricole, Hyundai Kia, Michelin, Canal+, …). L’équipe regroupe les meilleurs talents du marché : consultants data en stratégie, data project managers, data analystes, data engineers, data scientists et experts de la data visualisation.\n\nResponsabilités Principales :\n\nI) Expertise en Data Science :\n• Mettre en œuvre des techniques de machine learning et d'apprentissage profond pour résoudre des problèmes complexes.\n• Utiliser des outils et des langages de data science tels que Python, R et TensorFlow.\n• Développer des modèles prédictifs, des recommandations personnalisées et des analyses avancées.\n\nII) Intelligence Artificielle Générative :\n• Posséder un point de vue en intelligence artificielle générative, y compris la génération de contenu textuel, d'images, ou d'autres types de données.\n\nIII) Conseil:\n• Comprendre les besoins des clients et c",
    "source": "Welcome To The Jungle",
-   "score": 34,
-   "matched": [
-    "llm",
-    "rag",
-    "genai",
-    "ia générative",
-    "agent"
-   ]
-  },
-  {
-   "id": "ft-9811921",
-   "title": "Data Scientist IA - H/F",
-   "company": "STORM GROUP",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T03:02:27.055Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811921",
-   "description": "Révèle la puissance du Deep Learning et transforme les données complexes en leviers décisionnels\n\nDans le cadre d'un projet stratégique autour de la Data Science et de l'Intelligence Artificielle, notre partenaire recherche un(e) Data Scientist IA confirmé(e). Ton rôle sera central et opérationnel : tu interviendras de manière autonome sur des problématiques complexes de Machine Learning et de Deep Learning pour concevoir des modèles prédictifs haute performance répondant directement aux enjeux métiers du groupe.\n\n\nTon futur environnement\n\nTu évolueras au sein d'une équipe Data Science d'excellence, en prise directe avec les Product Owners métiers, les data engineers et les spécialistes MLOps. Dans un écosystème technique moderne et stimulant (Databricks, Dataiku, environnements conteneurisés), tu travailleras sur des volumétries massives de données. C'est le cadre idéal pour explorer des approches algorithmiques avancées, concevoir des métriques de précision sur mesure et industrialiser des modèles prédictifs robustes.\n\n\nTes missions clés\n\nExploration, Modélisation & Évaluation Avancée (Mode R&D & BUILD) :\n\n\n\nRéaliser l'exploration approfondie des jeux de données, le nettoyage et le feature engineering avancé (Python, pandas, SQL).\n\n\n\n\nConcevoir, développer et optimiser des pipelines complets de Machine Learning et Deep Learning pour des cas d'usage variés : scoring, prédiction, classification supervisée/non supervisée et détection d'anomalies.\n\n\n\n\nBenchmarker différentes fa",
-   "source": "France Travail",
    "score": 29,
    "matched": [
+    "data visualisation",
     "machine learning",
-    "deep learning",
+    "tensorflow",
     "python",
-    "sql",
-    "mlops",
-    "data scientist"
+    "data scientist",
+    "data analyst"
    ]
   },
   {
-   "id": "js-VDA0ZlZsU3l1RUdMSFFmVkFBQUFBQT09OkVzd0JD",
-   "title": "Offre d'Emploi - Ingénieur IA H/F",
-   "company": "ALTEN",
-   "location": "Boulogne-Billancourt, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-16T00:00:00.000Z",
-   "url": "https://www.jobintree.com/emplois/86567834.html",
-   "description": "ALTEN, leader mondial de l'Ingénierie et du Conseil en Technologies, depuis 35 ans accompagne les grands acteurs des secteurs Banque, Assurance, Télécoms, Énergie, Transport, Industrie et Défense dans leurs projets de transformation digitale et d'innovation. Avec plus de 57 000 collaborateurs à travers le monde, ALTEN participe au développement de solutions technologiques à fort impact, notamment autour de l'Intelligence Artificielle et des architectures logicielles de nouvelle génération. L'entreprise offre à ses collaborateurs des opportunités de développement professionnel dans des environnements dynamiques et stimulants.\nType de contrat : CDILocalisation : Ile de France / Télétravail partielMissions :Concevoir et développer des modèles d'intelligence artificielle (Machine Learning, Deep Learning, NLP, Computer Vision).Analyser des données complexes pour en extraire des insights et des prédictions.Collaborer avec des experts métiers pour traduire des besoins en solutions techniques.Optimiser et industrialiser des algorithmes pour une intégration en production.Veiller à l'éthique et à la conformité des solutions d'IA (biais, RGPD, etc.).\nFormation : Bac +5 en informatique, data science, mathématiques appliquées ou équivalent.Expérience : 3 ans minimum en intelligence artificielle (recherche, développement ou déploiement).Compétences techniques :Maîtrise des algorithmes d'IA (réseaux de neurones, NLP, Computer Vision).Expérience avec des librairies (TensorFlow, PyTorch, scik",
-   "source": "Jobintree",
-   "score": 28,
+   "id": "ft-9952137",
+   "title": "Data Scientist - Vision par Ordinateur / Traitement d'Images (H/F)",
+   "company": "Agixis",
+   "location": "69 - Lyon 1er Arrondissement",
+   "contract": "CDI",
+   "date": "2026-12-20T11:21:27.581Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9952137",
+   "description": "Agixis - Société de conseil et d'expertise IT, spécialisée dans la santé, l'IoT et l'industrie 4.0 ainsi que la transformation digitale. \n\n Qui sommes-nous - \n\nChez Agixis, nous sommes des Agicien-nes passionné-e-s qui accompagnons nos clients dans la création de services numériques à fort impact. \nDepuis 2010, nous combinons expertise technique, créativité et agilité pour concevoir des solutions performantes, robustes et évolutives dans des domaines variés : santé, industrie, énergie, banque/assurance, green IT, etc. \n\nNotre force : une culture d'entreprise conviviale, le partage des savoirs, des challenges techniques stimulants et le plaisir de construire ensemble des solutions innovantes\n\nLe poste : \n\nNous recrutons aujourd'hui 2 Data Scientist avec des compétences en traitement d'images par ordinateur pour nos clients, l'un dans le domaine de la santé, l'autre dans la robotique.\n\nVos responsabilités au quotidien :\n\n- R&D et Conception : Explorer, concevoir et implémenter des architectures de Deep Learning (CNN, Transformers pour la vision) adaptées aux problématiques d'images.\n\n- Traitement de la donnée : Gérer le cycle de vie de la donnée (nettoyage, augmentation d'images, labellisation).\n\n-Industrialisation : Optimiser et déployer les modèles en production (MLOps), parfois sous des contraintes de calcul embarqué (Edge AI).\n\n-Veille et Conseil : Assurer une veille scientifique active sur l'état de l'art (Computer Vision) et être force de proposition auprès du client.\n\nPr",
+   "source": "France Travail",
+   "score": 27,
    "matched": [
-    "machine learning",
     "deep learning",
     "computer vision",
-    "pytorch",
-    "tensorflow",
-    "nlp"
-   ]
-  },
-  {
-   "id": "ft-9811964",
-   "title": "Consultant Power BI & Python - H/F",
-   "company": "STORM GROUP",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T03:02:29.338Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811964",
-   "description": "Valorise les données pour piloter la performance\n\nTu accompagneras nos clients dans la conception, le développement et l'optimisation de solutions décisionnelles innovantes. Ta mission : transformer des données complexes en leviers stratégiques grâce à Microsoft Power BI, tout en intégrant la puissance de Python pour des analyses et des automatisations avancées.\n\n\nTon futur environnement\n\nTu intégreras des projets stimulants où la donnée est au cœur de la prise de décision. Tu travailleras en interface directe avec les métiers pour traduire leurs enjeux en solutions techniques concrètes. Dans cet écosystème, tu combineras l'expertise BI classique et la Data Science pour apporter une réelle valeur ajoutée technologique.\n\n\nTes missions clés\n\n\nAnalyse & Cadrage : Recueil et analyse des besoins métiers pour définir les indicateurs clés (KPIs).\n\nIngénierie de la Donnée : Modélisation et transformation des données pour garantir leur qualité et leur performance.\n\nVisualisation & Reporting : Développement de rapports et tableaux de bord percutants sous Power BI (Maîtrise de DAX et Power Query).\n\nAdvanced Analytics : Développement de scripts Python pour le traitement, l'automatisation et l'analyse statistique des données.\n\nConnectivité : Connexion aux différentes sources de données, notamment via des requêtes SQL optimisées.\n\nAccompagnement : Formation et support aux utilisateurs finaux pour favoriser l'adoption des outils.\n\n\n\nTon profil\n\n\nTu es diplômé(e) d'un Bac +5 en informatique,",
-   "source": "France Travail",
-   "score": 23,
-   "matched": [
-    "rag",
-    "power bi",
-    "tableau",
-    "python",
-    "sql"
+    "transformers",
+    "mlops",
+    "data scientist"
    ]
   },
   {
@@ -285,23 +166,6 @@
    ]
   },
   {
-   "id": "ft-9811920",
-   "title": "Business Analyst IA - H/F",
-   "company": "STORM GROUP",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T03:02:27.055Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811920",
-   "description": "Traduis les besoins métiers en solutions intelligentes et structure la recette des cas d'usage d'IA\n\nDans le cadre de la déclinaison opérationnelle de sa stratégie d'intelligence artificielle, un grand compte recherche un(e) Business Analyst IA. Ton rôle sera hautement valorisant et stratégique : tu feras le pont indispensable entre les directions métiers et les équipes techniques pour qualifier des cas d'usage réalistes, cartographier les processus cibles et valider la pertinence des réponses générées par les modèles d'IA.\n\n\nTon futur environnement\n\nTu évolueras au sein d'une équipe de cadrage et de transformation digitale, en contact quotidien avec les responsables opérationnels, les consultants MOA, les data scientists et les développeurs. Dans un contexte d'entreprise stimulant (secteur bancaire ou assurantiel), tu analyseras des flux de travail complexes. C'est le cadre idéal pour valoriser ta double compétence métier et technologique, concevoir des méthodes d'évaluation de la qualité des LLMs et accompagner le changement sur le terrain.\n\n\nTes missions clés\n\nRecueil de Besoins, Cadrage & Modélisation (Mode CONSEIL & BUILD) :\n\n\n\nRecueillir, analyser et formaliser les besoins des équipes opérationnelles afin d'identifier et qualifier les cas d'usage d'IA prédictive et générative.\n\n\n\n\nRéaliser le diagnostic des processus existants (as-is) et modéliser les processus cibles (to-be) intégrant des fonctionnalités d'IA (BPMN).\n\n\n\n\nRédiger les expressions de besoins, cahiers des ",
-   "source": "France Travail",
-   "score": 22,
-   "matched": [
-    "llm",
-    "rag",
-    "data scientist"
-   ]
-  },
-  {
    "id": "ft-9911577",
    "title": "Business Analyst (F/H)",
    "company": "Non précisé",
@@ -318,24 +182,6 @@
     "tableau",
     "sql",
     "data analyst"
-   ]
-  },
-  {
-   "id": "ft-9811916",
-   "title": "Computer Vision Engineer - H/F",
-   "company": "STORM GROUP",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T03:02:27.056Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811916",
-   "description": "Révèle l'intelligence visuelle et orchestre la reconnaissance documentaire par les modèles multimodaux\n\nDans le cadre d'un programme stratégique de traitement automatisé de documents, notre partenaire recherche un(e) Computer Vision Engineer confirmé(e). Ton rôle sera technique et à forte valeur ajoutée : tu concevras, développeras et déploieras des modèles de vision par ordinateur, d'analyse d'images et de modèles multimodaux (Vision-Language Models) au sein d'un environnement sécurisé imposant de strictes exigences de confidentialité, de reproductibilité et de traçabilité.\n\n\nTon futur environnement\n\nTu évolueras au sein d'un pôle d'ingénierie IA et Computer Vision d'excellence, en lien direct avec les data scientists, les ingénieurs MLOps et les équipes métiers. Dans un cadre de recherche appliquée et d'industrialisation sur serveurs de calcul accéléré (GPU), tu travailleras sur des corpus documentaires massifs et hétérogènes. C'est le cadre parfait pour concevoir des chaînes de traitement d'images complexes, exploiter la puissance des VLMs de dernière génération et intégrer des algorithmes de pointe au sein d'architectures conteneurisées.\n\n\nTes missions clés\n\nTraitement d'Images & Modélisation Multimodale (Mode R&D & BUILD) :\n\n\n\nDévelopper des pipelines de prétraitement et d'analyse d'images avancés : redressement géométrique, binarisation adaptative, recalage et alignement de documents complexes (OpenCV, Python).\n\n\n\n\nConcevoir et entraîner des architectures de segmentatio",
-   "source": "France Travail",
-   "score": 21,
-   "matched": [
-    "computer vision",
-    "python",
-    "mlops",
-    "data scientist"
    ]
   },
   {
@@ -414,7 +260,7 @@
    "company": "ADECCO",
    "location": "Villeneuve-d'Ascq, FR",
    "contract": "À plein temps",
-   "date": "2026-12-18T11:00:00.000Z",
+   "date": "2026-12-18T00:00:00.000Z",
    "url": "https://www.meteojob.com/jobs/58762665",
    "description": "Description du poste\nDans le cadre du développement de ses équipes Data, notre client recherche un Data Scientist (H/F) afin d’intervenir sur des sujets innovants autour de l’intelligence artificielle appliquée à la logistique et au traitement d’images.\nVous rejoindrez une équipe Data composée de Data Engineers, Data Analysts et Data Scientists, au sein d’un environnement en forte évolution technologique.\nMissions :\n• Développer des modèles de Machine Learning et d’Intelligence Artificielle appliqués aux problématiques métiers\n• Participer à des projets de Computer Vision et traitement d’images\n• Concevoir des solutions permettant notamment : la lecture de QR codes détériorés ou partiellement effacés, l’analyse et la reconnaissance d’images, le calcul automatisé des dimensions de colis, la détection et l’interprétation de données visuelles\n• Participer à l’amélioration continue des modèles et algorithmes\n• Collaborer avec les équipes Data et métiers afin d’industrialiser les solutions développées\n• Travailler en lien avec les équipes internationales\n• Participer à la veille technologique autour des sujets IA, Machine Learning et Computer Vision\nDescription du profil\n• Formation Bac+5 en Data Science, Intelligence Artificielle, Mathématiques appliquées, Informatique ou équivalent\n• Première expérience en Data Science, IA ou Machine Learning (alternance, stage de fin d’études ou première expérience acceptés)\n• Connaissances ou expérience en Computer Vision fortement appréciées\n",
    "source": "Meteojob",
@@ -424,24 +270,6 @@
     "computer vision",
     "data scientist",
     "data analyst"
-   ]
-  },
-  {
-   "id": "js-ckpyNTFxemxueEtGWm9BQ0FBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist / Data Engineer H/F (CDI)",
-   "company": "SQLI",
-   "location": "FR",
-   "contract": "À plein temps",
-   "date": "2026-12-17T00:00:00.000Z",
-   "url": "https://fr.jooble.org/rjdp/4666352324644237051",
-   "description": "SQLI, leader européen de l’expérience client et de la transformation digitale, aide les grandes marques internationales à créer de la valeur grâce à la technologie et à l’innovation digitale. De la stratégie au déploiement des actifs technologiques de nos clients, nous imaginons et construisons des architectures robustes et performantes ainsi que des expériences engageantes en combinant technologies de pointe, méthodologies éprouvées et expertise technologique approfondie. Afin de renforcer nos équipes (2200 personnes, réparties dans 12 pays), nous recrutons des collaborateurs passionnés et qui partagent nos valeurs : Creative spirit, Commitment, Forward thinking.Description du posteUn poste de Data Scientist IA Generative (F/H)) -CDI est ouvert à PARIS, pour faire partie des leaders de l’équipe Data/IA chez SQLI et vous investir dans un environnement technique innovant.Identifier et choisir les solutions d'IA générative appropriées en fonction des exigences et des objectifs spécifiques des cas d'usageOptimiser la manipulation des données en élaborant des pipelines de données efficaces pour l'ingestion, le prétraitement, et l’input des modèlesProposer des méthodologies de fine-tuning en arbitrant entre précision et efficienceConcevoir des cadres d'évaluation pour mesurer l'efficacité et la performance des modèles de Data Science et d'IA générativeCollaborer étroitement avec des équipes multidisciplinaires pour identifier de nouvelles opportunités dans le domaine de la modélis",
-   "source": "Jooble",
-   "score": 20,
-   "matched": [
-    "ia générative",
-    "sql",
-    "agent",
-    "data scientist"
    ]
   },
   {
@@ -458,6 +286,22 @@
    "matched": [
     "llm",
     "ia générative",
+    "agent"
+   ]
+  },
+  {
+   "id": "js-NDJzczM1QmFwUVNmQnVFdEFBQUFBQT09OkVzd0JD",
+   "title": "Consultant·e stratégie, gouvernance et sécurité de l’IA en entreprise - CDI ou Stage (H/F)",
+   "company": "Wavestone",
+   "location": "Nanterre, FR",
+   "contract": "À plein temps",
+   "date": "2026-12-19T00:00:00.000Z",
+   "url": "https://www.engagement-jeunes.com/fr/detail-offre/40608798/cdi-wavestone-consultant-e-strategie-gouvernance-et-securite-de-l-ia-en-entreprise-cdi-ou-stage-h-f.html",
+   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Wavestone\n\nDescription du poste\nVotre équipe\nUne communauté de +500 consultants IA & Data, renforcée depuis septembre 2026 par l’intégration d’AI Builders. Nous accompagnons les organisations de bout en bout :\n• Identifier les cas d’usage IA à plus forte valeur métier\n• Concevoir des plateformes Data & IA performantes et industrialisées\n• Définir des modèles de gouvernance responsables et scalables\nDu concret, pas de l’IA de démonstration : nos équipes développent des solutions déployées en production, parmi lesquelles :\n• Une plateforme Data Groupe sur Microsoft Fabric\n• Un système multi-agents traitant 80 000 demandes d’achat par an\n• Une plateforme de services IA basée sur l’écosystème Mistral\n• Un modèle de computer vision atteignant 91 % de précision terrain\nUn écosystème technologique de premier plan : nous travaillons avec les principaux acteurs du marché : Microsoft, Google, AWS, Mistral, Anthropic, Databricks et Dataiku, tout en conservant une approche indépendante, guidée par la valeur créée pour nos clients.\nRole Overview\nVous êtes étudiant·e ou jeune diplômé·e en école de commerce ou école d'ingénieurs, passionné·e par l'Intelligence Artificielle et convaincu·e de son potentiel pour transformer les entrepr",
+   "source": "Engagement Jeunes",
+   "score": 19,
+   "matched": [
+    "computer vision",
     "agent"
    ]
   },
@@ -498,37 +342,20 @@
    ]
   },
   {
-   "id": "ft-9811968",
-   "title": "Data Quality / Data Steward - H/F",
-   "company": "STORM GROUP",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T03:02:29.341Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811968",
-   "description": "Garantis l'intégrité du patrimoine data et certifie la qualité au service de l'IA\n\nDans le cadre du renforcement de la gouvernance globale de ses actifs informationnels et de la fiabilisation de ses modèles d'intelligence artificielle, un grand compte recherche un(e) Data Quality / Data Steward. Ton rôle sera transverse et garant de confiance : tu piloteras la qualité, la conformité réglementaire et la documentation des données exploitées par les cas d'usage analytiques et les modèles d'IA générative et prédictive.\n\n\nTon futur environnement\n\nTu évolueras au sein d'un pôle dédié à la gouvernance et à l'excellence des données d'entreprise. En interface permanente avec les Product Owners métiers, les Chief Data Officers, les équipes de Data Engineering et les data scientists, tu agiras comme le garant de la fiabilité des flux d'information. C'est le cadre idéal pour valoriser ta double compétence analytique et organisationnelle, automatiser les contrôles qualité sur des architectures modernes et structurer la conformité des corpus d'entraînement IA.\n\n\nTes missions clés\n\nPilotage de la Qualité & Contrôles Automatisés (Mode BUILD & RUN) :\n\n\n\nDéfinir, formaliser et suivre les règles de qualité des données critiques : complétude, cohérence, fraîcheur, conformité et unicité.\n\n\n\n\nConcevoir et mettre en place des contrôles qualité automatisés au sein des pipelines de données (Great Expectations, Talend DQ, scripts Python) alimentant les modèles d'IA.\n\n\n\n\nIdentifier, qualifier et suivre",
-   "source": "France Travail",
-   "score": 17,
-   "matched": [
-    "ia générative",
-    "python",
-    "data scientist"
-   ]
-  },
-  {
-   "id": "js-ZWJubXVkU2RjUW9hWGZDX0FBQUFBQT09OkVzd0JD",
-   "title": "Ingénieur IA & Machine Learning — Télétravail partiel",
-   "company": "ALTEN",
-   "location": "Boulogne-Billancourt, FR",
+   "id": "js-N3RrY0s1WklIUmxoWWVzd0FBQUFBQT09OkVzd0JD",
+   "title": "Data Analyst (h/f) (CDI)",
+   "company": "LHH",
+   "location": "",
    "contract": "À plein temps",
-   "date": "2026-12-17T00:00:00.000Z",
-   "url": "https://www.jobleads.com/fr/job/ingenieur-ia-machine-learning-teletravail-partiel--boulogne-billancourt--e2c56154ae862bec8b20732ec9dd61532",
-   "description": "ALTEN, leader mondial de l’ingénierie et du conseil en technologies, recrute un profil en intelligence artificielle en CDI en Île-de-France, avec télétravail partiel. Vous concevrez des modèles de Machine Learning, Deep Learning, NLP et vision par ordinateur, et analyserez des données complexes pour produire des prédictions.\nVous collaborerez avec des experts métiers, industrialiserez les algorithmes et veillerez à l’éthique et à la conformité des solutions.",
-   "source": "JobLeads",
-   "score": 14,
+   "date": "2026-12-19T00:00:00.000Z",
+   "url": "https://fr.talent.com/view?id=645567477720947008",
+   "description": "LHH accompagne entreprises et talents pour atteindre leurs objectifs et créer un impact durable. Nos solutions en conseil RH et gestion des talents couvrent tous les enjeux de transformation : recrutement, développement du leadership, formation, reconversion et mobilité professionnelle. Grâce à plus de 50 ans d’expertise, 12 000 spécialistes dans 60 pays et 1 000 consultants en France, nous apportons une approche alliant innovation, pragmatisme et attention à l’humain, pour des résultats mesurables. Nos expertises recrutement : - Intérim spécialisé - Recrutement CDI - Management de transition - RPO - Executive search\n\nLHH Recruitment Solutions recherche, pour le compte d'un acteur reconnu de l'assurance affinitaire, un Data Analyst BI (H/F) en CDI.\nRattaché(e) à une équipe Data & IA en pleine croissance, vous intervenez en tant que référent data auprès d'un portefeuille de clients stratégiques.\nVéritable partenaire des équipes métiers, vous transformez les données en outils d'aide à la décision grâce à des analyses pertinentes et des reportings à forte valeur ajoutée.\nÀ ce titre, vos principales responsabilités seront les suivantes :\n\n• Être l'interlocuteur privilégié des métiers sur l'ensemble des sujets liés à la data.\n• Recueillir, analyser et formaliser les besoins fonctionnels afin de concevoir des solutions décisionnelles adaptées.\n• Développer et faire évoluer des tableaux de bord et reportings sous Tableau.\n• Réaliser des analyses de données permettant d'orienter les ",
+   "source": "Talent.com",
+   "score": 16,
    "matched": [
-    "machine learning",
-    "deep learning",
-    "nlp"
+    "rag",
+    "tableau",
+    "data analyst"
    ]
   },
   {
@@ -545,54 +372,6 @@
    "matched": [
     "google cloud",
     "data scientist"
-   ]
-  },
-  {
-   "id": "ft-9811918",
-   "title": "AI Privacy Engineer - H/F",
-   "company": "STORM GROUP",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T03:02:27.056Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811918",
-   "description": "Sécurise le patrimoine data et impulse le Privacy by Design au cœur des algorithmes\n\nDans le cadre du déploiement à grande échelle de ses systèmes d'intelligence artificielle, un acteur de référence du secteur financier recherche un(e) AI Privacy Engineer. Ton rôle sera hautement stratégique et transverse : tu garantiras la conformité réglementaire, la protection des données personnelles et la minimisation des risques cyber et éthiques sur l'ensemble du cycle de vie des modèles de Machine Learning et des architectures LLM.\n\n\nTon futur environnement\n\nTu évolueras au sein d'un pôle d'ingénierie et de gouvernance de premier plan, au carrefour de la cybersécurité, de la conformité réglementaire et de la data science. En interface directe avec le DPO, les juristes en droit du numérique, les data engineers et les développeurs IA, tu interviendras sur des cas d'usage financiers novateurs. C'est le cadre de travail idéal pour valoriser ta double compétence technique et réglementaire, appliquer les standards de l'AI Act et du RGPD, et faire du Privacy by Design un moteur de confiance pour le groupe.\n\n\nTes missions clés\n\nIngénierie & Techniques de Protection des Données (Mode BUILD) :\n\n\n\nAnalyser en profondeur les traitements de données personnelles au sein des pipelines IA : corpus d'entraînement, flux d'inférence, métadonnées et historiques conversationnels.\n\n\n\n\nConcevoir et implémenter des techniques avancées de protection des données : anonymisation, pseudonymisation, masquage à la",
-   "source": "France Travail",
-   "score": 13,
-   "matched": [
-    "llm",
-    "machine learning"
-   ]
-  },
-  {
-   "id": "js-MmpvR1hoY3VGTDlZcjFyTUFBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist Transport / Logistique - Cdi - €55.000 - €60.000 Par An",
-   "company": "Decathlon",
-   "location": "Montrouge, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-16T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/55a8c3686e246f0644adf306c93b8939",
-   "description": "Data scientist spécialisé dans le transport et la logistique, il crée des solutions avancées d'IA et GenAI pour optimiser les processus, tout en assurant la qualité des données et l'accompagnement des utilisateurs.",
-   "source": "Jobijoba",
-   "score": 13,
-   "matched": [
-    "genai",
-    "data scientist"
-   ]
-  },
-  {
-   "id": "js-S2NXRjRPaTlzMHp6OENmb0FBQUFBQT09OkVzd0JD",
-   "title": "Consultant Data Scientist/Ai Engineer - €45.000 - €60.000 Par An",
-   "company": "Licorne Society",
-   "location": "Le Pré-Saint-Gervais, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-16T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/e5e334f65641d3f2daedc60f8cc6e898",
-   "description": "Consultant spécialisé en Data Science et Ingénierie IA pour des missions de conseil en stratégie et transformation data des opérations, intervenant sur des projets variés et innovants.",
-   "source": "Jobijoba",
-   "score": 13,
-   "matched": [
-    "data scientist",
-    "ai engineer"
    ]
   },
   {
@@ -628,51 +407,20 @@
    ]
   },
   {
-   "id": "ft-217SMHK",
-   "title": "UN DATA ANALYST (F/H)  TEMPS PLEIN (1 ETP) (H/F)",
-   "company": "Fondation COS Alexandre Glasberg",
-   "location": "75 - PARIS",
-   "contract": "CDI",
-   "date": "2026-12-16T16:09:12.675Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SMHK",
-   "description": "La Fondation COS Alexandre Glasberg reconnue d'utilité publique est engagée dans les secteurs sanitaire, médico-social et social, et accompagne des personnes âgées, des personnes en situation de handicap, des demandeurs d'asile et des personnes en grande précarité sociale - 3 200 salariés, 91 établissements et services - recrute pour son Siège situé à Paris 75003, \n\nUN DATA ANALYST (F/H) \nTEMPS PLEIN (1 ETP) \n\nSous l'autorité du Directeur des Systèmes d'Information, vous êtes le garant de la valorisation des données de la Fondation. Vous accompagnez les directions métiers au Siège (Direction Générale Finances, RH, Qualité) dans leur prise de décision grâce à des outils de pilotage fiables et lisibles.\n\nMissions\n1. Conception et développement BI (Business Intelligence) :\n- Recueillir et analyser les besoins en indicateurs auprès des différentes directions opérationnelles et fonctionnelles.\n- Concevoir, développer et maintenir des tableaux de bord dynamiques et des rapports automatisés (sous Power BI, Tableau ou équivalent).\n- Modéliser les données et participer à l'alimentation et à l'optimisation de l'entrepôt de données (Data Warehouse) et des flux ETL.\n2. Exploitation, fiabilisation et analyse des données :\n- Extraire, croiser et contrôler la cohérence des données issues de nos différents logiciels métiers (Dossier Usager Informatisé, Paie/RH, Comptabilité/Finance, Gestion des temps).\n- Identifier les anomalies de saisie à la source et accompagner les utilisateurs vers une ",
-   "source": "France Travail",
-   "score": 12,
-   "matched": [
-    "power bi",
-    "tableau",
-    "data analyst"
-   ]
-  },
-  {
-   "id": "js-SHZJNWwtSlUyZjBIbmxnbEFBQUFBQT09OkVzd0JD",
-   "title": "Ingénieur(e) IA F/H",
-   "company": "CGI France",
-   "location": "Toulouse, FR",
+   "id": "js-S2JmeFVfRzBFOW5IX2ZxX0FBQUFBQT09OkVzd0JD",
+   "title": "CDI - Data Technical Manager (HF)",
+   "company": "Hermes",
+   "location": "Paris, FR",
    "contract": "À plein temps",
-   "date": "2026-12-16T00:00:00.000Z",
-   "url": "https://lesjeudis.com/offers/ingenieur-e-ia-f-h-dd0ea54d",
-   "description": "Description de poste\nData, cloud, automatisation, modernisation des SI... Nos équipes accompagnent les acteurs des télécoms et médias dans la transformation digitale et la création de nouvelles expériences innovantes.\n\nDans le cadre d'un projet dans le secteur de l'Energie, nous recherchons un Ingénieur IA.\n\nVous développez des assistants et des agents IA qui exploitent les connaissances de l'entreprise et s'intègrent à des processus métier comme la finance, les achats, les appels d'offres ou la qualité.\n\nFonctions et responsabilités\nVous interviendrez sur les missions suivantes:\n\n• Travailler avec les métiers pour comprendre leurs processus et leurs besoins documentaires, puis traduire ces besoins en cas d'usage IA.\n• Prototyper des agents, construire des pipelines RAG et intégrer les solutions aux API et systèmes d'entreprise.\n• Tester les solutions avec les utilisateurs et évaluer la qualité, la fiabilité et la traçabilité des réponses.\n• Contribuer au déploiement et améliorer les workflows à partir des retours utilisateurs et des résultats des tests.\n\nEn rejoignant CGI, vous bénéficiez d'une offre complète de formations (techniques, métiers, développement personnel,...), de flexibilité grâce à notre accord télétravail (jusqu'à 3 jours de télétravail par semaine), d'une politique de congés avantageuse (27 jours de congés payés, RTT, congés ancienneté et enfant malade,...) et d'un package d'avantages intéressant (régime d'achats d'actions, participation, CSE,...).\n\nQualités",
-   "source": "LesJeudis",
+   "date": "2026-12-17T00:00:00.000Z",
+   "url": "https://bandana.com/jobs/ff6855ae-f425-47a1-900e-085e7a4b48b6",
+   "description": "Artisans du code depuis 1837\n\nChez Hermès Digital, nous prolongeons notre tradition d'artisanat dans le monde numérique. Notre équipe développe, maintient et opère la plateforme web et e-commerce de la Maison à travers 33 sites dans le monde, dans un contexte d'hyper-croissance.\n\nLe poste en quelques mots\n\nEn tant que Data Technical Manager, vous dirigerez une équipe pluridisciplinaire de Data Scientists et Data Engineers. Vous serez au carrefour du leadership technique, du management d'équipe et de la vision stratégique de la donnée, transformant notre patrimoine de données en leviers de performance opérationnelle et d'amélioration de l'expérience client.\n\nVous rapporterez à un Engineering Manager et travaillerez en étroite collaboration avec les Product Owners, les architectes, et les équipes Infrastructure et RUN.\n\nVos missions au quotidien\n\nLeadership technique & vision – Vous définirez et porterez la vision technique Data, ML et IA au sein de la division digitale. Vous identifierez les contraintes d'architecture et concevrez les solutions techniques avec les architectes, en garantissant cohérence, performance et scalabilité. Vous serez garant des standards de qualité du code, des bonnes pratiques (TDD, CI/CD, MLOps, Data. Ops) et de la sécurité des données. Vous suivrez activement les évolutions du marché (IA générative, LLMs, nouvelles architectures Data) et proposerez des Po. C innovants.\n\nManagement & animation d'équipe – Vous encadrerez et ferez grandir une équipe mi",
+   "source": "Bandana",
    "score": 12,
    "matched": [
-    "rag",
-    "agent"
-   ]
-  },
-  {
-   "id": "ft-9811922",
-   "title": "Data Scientist Cybersécurité / SOC - H/F",
-   "company": "STORM GROUP",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T03:02:27.053Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811922",
-   "description": "Détecte les menaces invisibles et révolutionne l'analyse comportementale du SOC\n\nAu sein du Security Operations Center (SOC) d'un grand compte, nous recherchons un(e) Data Scientist Cybersécurité / SOC. Ton rôle consistera à renforcer les capacités de détection des cybermenaces par l'exploitation avancée des données de sécurité, en concevant des modèles prédictifs et d'analyse comportementale pour isoler les signaux faibles et optimiser la réponse aux incidents.\n\n\nTon futur environnement\n\nTu évolueras au cœur du Security Operations Center d'une infrastructure d'envergure. En interface directe avec les analystes SOC, les ingénieurs SIEM et les spécialistes de la Threat Intelligence, tu interviendras sur des flux massifs de journaux d'événements. C'est le cadre idéal pour appliquer le Machine Learning et la Data Science à la lutte contre les cyberattaques, tout en industrialisant des modèles au sein d'architectures de données distribuées.\n\n\nTes missions clés\n\nModélisation & Détection Avancée des Menaces (Mode DATA & IA) :\n\n\n\nConcevoir, développer et entraîner des modèles de détection d'anomalies sur des volumétries massives de journaux de sécurité (logs réseau, système, identité et applicatifs).\n\n\n\n\nDévelopper et déployer des algorithmes d'analyse comportementale des utilisateurs et des entités (UEBA) pour identifier les compromissions de comptes et les mouvements latéraux.\n\n\n\n\nMettre en œuvre des modèles de scoring et de priorisation dynamique des alertes afin de réduire le br",
-   "source": "France Travail",
-   "score": 11,
-   "matched": [
-    "machine learning",
+    "llm",
+    "ia générative",
+    "mlops",
     "data scientist"
    ]
   },
@@ -690,56 +438,6 @@
    "matched": [
     "agent",
     "ai engineer"
-   ]
-  },
-  {
-   "id": "ft-9822356",
-   "title": "Business Analyst / PMO - CDI (H/F)",
-   "company": "Collective.work",
-   "location": "74 - Annecy",
-   "contract": "CDI",
-   "date": "2026-12-16T09:03:20.122Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9822356",
-   "description": "Salaire: 52000\n\nDans le cadre du renforcement d'une équipe chargée du pilotage et de la qualité opérationnelle du système d'information, nous recherchons un Consultant BI / Business Analyst confirmé avec une dimension PMO.\n\nVous interviendrez sur la fiabilisation des référentiels, l'automatisation des reportings et le développement d'un cockpit de pilotage du RUN.\n\nVos principales missions seront les suivantes :\n\n * \n\n   Reprendre et faire évoluer les tableaux de bord existants sous MicroStrategy.\n\n * \n\n   Concevoir des reportings et des indicateurs permettant de suivre la qualité opérationnelle du SI, les vulnérabilités et les risques.\n\n * \n\n   Automatiser les traitements et réduire les manipulations manuelles à l'aide d'Excel, Power Query et SQL.\n\n * \n\n   Améliorer la fiabilité, les performances et la maintenabilité des outils de reporting.\n\n * \n\n   Contribuer à la cohérence et à la synchronisation des données entre les référentiels internes.\n\n * \n\n   Accompagner l'évolution de l'environnement décisionnel de MicroStrategy vers Power BI.\n\n * \n\n   Participer à la construction et au déploiement d'un cockpit de pilotage du RUN.\n\n * \n\n   Assurer le suivi des travaux, animer des comités mensuels avec les équipes concernées et suivre les plans d'action.\n\nPROFIL RECHERCHÉ\n\nVous disposez d'une expérience confirmée en BI et Business Analysis, complétée par des compétences en pilotage de projet ou PMO.\n\nCompétences attendues :\n\n * \n\n   Solide maîtrise de MicroStrategy et Power BI.\n\n *",
-   "source": "France Travail",
-   "score": 11,
-   "matched": [
-    "power bi",
-    "tableau",
-    "sql"
-   ]
-  },
-  {
-   "id": "js-Ry0xeXlHNllPa1FOdHF4ckFBQUFBQT09OkVzd0JD",
-   "title": "Data Engineer / Data Analyst Expérimenté·e - €38.000 - €45.000 Par An",
-   "company": "Valeuriad",
-   "location": "Montrouge, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-16T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/aa99001edbf6ca9e69ea0f4cc76de704",
-   "description": "Ingénieur/Analyste de données expérimenté pour construire des pipelines de données robustes, créer des visualisations pertinentes et assurer la fiabilité des données. Utilisation de Python, SQL, Dataiku et Digdash.",
-   "source": "Jobijoba",
-   "score": 11,
-   "matched": [
-    "python",
-    "sql",
-    "data analyst"
-   ]
-  },
-  {
-   "id": "js-dG1JVi1Gb2tlRTVBNTFRakFBQUFBQT09OkVzd0JD",
-   "title": "Ingénieur Ml – Déploiement Ia & Mlops (Télétravail Ponctuel) - €40.000 - €60.000 Par An",
-   "company": "Business At Work",
-   "location": "Montrouge, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-16T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/b92a3c945176751313c16fcfcf2b8c1e",
-   "description": "Ingénieur Machine Learning recherché à Lyon pour développer et déployer des modèles IA, automatiser leur cycle de vie et collaborer avec les équipes. Expérience de plus de 5 ans requise.",
-   "source": "Jobijoba",
-   "score": 11,
-   "matched": [
-    "machine learning",
-    "mlops"
    ]
   },
   {
@@ -811,6 +509,35 @@
    ]
   },
   {
+   "id": "ft-9936169",
+   "title": "Développeur Python Angular IA (H/F)",
+   "company": "Non précisé",
+   "location": "75 - Paris",
+   "contract": "CDI",
+   "date": "2026-12-19T12:08:29.264Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9936169",
+   "description": "Développer des applications full-stack en Python (backend) et Angular (frontend) intégrant des modèles d'IA.\nConcevoir et implémenter des API REST/GraphQL pour exposer des fonctionnalités IA.\nCollaborer avec des data scientists pour intégrer des algorithmes d'IA dans des applications métiers.\nOptimiser les performances des applications (backend Python, frontend Angular).\nParticiper à la conception d'architectures logicielles (microservices, conteneurisation).\nAssurer la qualité du code (tests unitaires, intégration, E2E) et les bonnes pratiques DevOps.",
+   "source": "France Travail",
+   "score": 10,
+   "matched": [
+    "python",
+    "data scientist"
+   ]
+  },
+  {
+   "id": "js-OG1qNXhTWlM0YWgwWFIxS0FBQUFBQT09OkVzd0JD",
+   "title": "Consultant·e AI Strategy & Solutions | CDI ou Stage (H/F)",
+   "company": "Wavestone",
+   "location": "Nanterre, FR",
+   "contract": "À plein temps",
+   "date": "2026-12-19T00:00:00.000Z",
+   "url": "https://www.engagement-jeunes.com/fr/detail-offre/40608795/cdi-wavestone-consultant-e-ai-strategy-solutions-cdi-ou-stage-h-f.html",
+   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Wavestone\n\nDescription du poste\nVotre équipe\nVous rejoignez la Business Unit Data & IA, une communauté de près de 600 consultants qui accompagnent les entreprises dans leurs transformations stratégiques et technologiques autour de la Data et de l'Intelligence Artificielle.\nNos équipes interviennent sur l'ensemble de la chaîne de valeur :\n• Définition de stratégies IA et de feuilles de route de transformation.\n• Identification et priorisation de cas d'usage IA à fort impact business.\n• Conception et déploiement de solutions Data & IA.\n• Structuration de la gouvernance Data & IA et promotion d'une IA responsable.\n• Accompagnement des organisations dans l'adoption de l'IA et la conduite du changement.\nRole Overview\nVous êtes étudiant·e ou jeune diplômé·e d'école de commerce ou école d'ingénieurs, passionné·e par l'Intelligence Artificielle et convaincu·e de son potentiel pour transformer les entreprises ? Vous souhaitez évoluer à l'intersection de la stratégie, du conseil et des nouvelles technologies ?\nCette opportunité est faite pour vous !\nEn tant que Consultant·e AI Strategy & Solutions, vous contribuerez à accompagner les entreprises dans l'identification, la conception et le déploiement de solutions d'Intelligence ",
+   "source": "Engagement Jeunes",
+   "score": 10,
+   "matched": []
+  },
+  {
    "id": "js-aTRqYjBNOUtOTHl2YWZ4TEFBQUFBQT09OkVzd0JD",
    "title": "Senior Consultant - IA Product Expert (H/F)",
    "company": "Groupe Talents Handicap",
@@ -829,19 +556,19 @@
    ]
   },
   {
-   "id": "js-WW5aR3M1d0Jubkxzamp0WEFBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist (F/H) (Basé à Colombes) - Argenteuil 🏆",
-   "company": "Expectra",
-   "location": "Argenteuil, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-17T00:00:00.000Z",
-   "url": "https://devitjobs.fr/jobs/Expectra-Data-Scientist-FH-Bas--Colombes---Argenteuil",
-   "description": "Data Scientist (F/H) (Basé à Colombes) - Argenteuil\nExpectra recherche un spécialiste Data! Echelle salariale 38 000 - 38 000 € par an\n\n🛠️ Technologies utilisées:\nGrafana, PostgreSQL, SQL\n\n📝 Ce que nous attendons de vous:\n- Diplômé Bac+5 en informatique industrielle, data science, ingénierie ou dans un domaine scientifique équivalent.\n- Intérêt pour lanalyse de données, la visualisation et/ou les systèmes industriels.\n- Une expérience en création de dashboards et en gestion de bases de données est appréciée.\n- Bonnes capacités relationnelles pour échanger avec les utilisateurs métiers et comprendre leurs besoins.\n- Maîtrise des outils informatiques de base et volonté dapprofondir des technologies comme Grafana, InfluxDB (langage Flux) et SQL.\n\n👩‍💻👨‍💻 Quelles sont vos responsabilités:\n- Concevoir et réaliser des dashboards de suivi sur Grafana à partir de bases de données time-series (InfluxDB, PostgreSQL).\n- Exploiter les données avec le langage Flux.\n- Recueillir et analyser les besoins des utilisateurs (techniciens, service Méthodes, maintenance…) afin dorienter la création des dashboards et de proposer les visualisations les plus pertinentes.\n- Échanger avec différents secteurs industriels du site pour comprendre les machines et les paramètres à suivre.\n- Définir, avec les experts métiers, les seuils dalerte pertinents et mettre en place des systèmes dalerting efficaces.\n- Participer à lamélioration continue des outils de suivi afin doptimiser la maintenance conditionnelle",
-   "source": "DevITJobs",
+   "id": "ft-9952386",
+   "title": "Data Platform AWS / Snowflake (H/F)",
+   "company": "AMILTONE",
+   "location": "69 - Lyon 1er Arrondissement",
+   "contract": "CDI",
+   "date": "2026-12-20T11:21:40.175Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9952386",
+   "description": "Qui sommes-nous ?\n\nNous sommes passionnés par les nouvelles technologies, et vous ? \n\nRejoindre Amiltone, c'est intégrer des équipes dynamiques et soudées dans le cadre de projets novateurs et ambitieux. Nous relevons les challenges techniques de nos clients et les accompagnons dans leur transformation digitale.\n\nPourquoi choisir Amiltone \n\n Amiltone, plus qu'une entreprise, un état d'esprit !\n\nNotre objectif ? Votre épanouissement professionnel !\n\nNous avons à cœur de :\n\nVous accompagner au mieux au travers d'un suivi personnalisé\nVous faire monter en compétences en vous proposant des formations tout au long de votre carrière\nComprendre vos besoins et respecter nos engagements\nVous proposer des missions de qualité avec des technologies innovantes\nCultiver votre potentiel grâce à notre programme de développement personnel Addvise\n\n\nVotre bien-être passe aussi par des activités extraprofessionnelles, c'est pourquoi nous vous proposons des séances sportives animées par nos coachs, soirées pour se retrouver et animations (à l'agence ou en visio), Gaming nights...\n\nLe poste : \n\nVos missions  ?\n\nIntégré à nos équipes sur notre Factory ou chez nos clients vous interviendrez sur un projet de développement data.\nEn tant que Développeur Python / Machine Learning (H/F), vous assurez les missions suivantes :\n - Concevoir et implémenter des algorithmes & nouvelles fonctionnalités du logiciel \n - Maintenir et améliorer l'architecture ainsi que les fonctionnalités existantes \n - Réaliser d",
+   "source": "France Travail",
    "score": 9,
    "matched": [
-    "sql",
-    "data scientist"
+    "machine learning",
+    "python"
    ]
   },
   {
@@ -890,6 +617,21 @@
    ]
   },
   {
+   "id": "ft-9932697",
+   "title": "Ingénieur-e certification développement logiciel, matériel électronique et équipements/systèmes comp f/h (H/F)",
+   "company": "Non précisé",
+   "location": "Île-de-France",
+   "contract": "CDI",
+   "date": "2026-12-19T08:15:49.806Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9932697",
+   "description": "Safran est un groupe international de haute technologie opérant dans les domaines de l'aéronautique (propulsion, équipements et intérieurs), de l'espace et de la défense. Sa mission : contribuer durablement à un monde plus sûr, où le transport aérien devient toujours plus respectueux de l'environnement, plus confortable et plus accessible. Implanté sur tous les continents, le Groupe emploie 110 000 collaborateurs pour un chiffre d'affaires de 31,3 milliards d'euros en 2025, et occupe, seul ou en partenariat, des positions de premier plan mondial ou européen sur ses marchés. \n\nSafran est la 2ème entreprise du secteur aéronautique et défense du classement « World's Best Companies 2025 » du magazine TIME.\n\n\n\nSafran Electronics & Defense est une entreprise internationale de plus de 19 000 collaboratrices et collaborateurs, qui mobilisent expertises et esprit de corps pour concevoir des solutions de haute technologie dans les domaines de l'aéronautique, de la défense et du spatial. En combinant intelligence humaine et technologique, l'entreprise développe des produits et services pour les acteurs du monde civil et militaires, sur terre, en mer, dans le ciel et dans l'espace.\n\n\n\nParce que nous sommes persuadés que chaque talent compte, nous valorisons et encourageons les candidatures de personnes en situation de handicap pour nos opportunités d'emploi.\n\n\n\nDescriptif mission\no Évaluer la conformité des systèmes et équipements complexes aux exigences réglementaires du secteur aéronau",
+   "source": "France Travail",
+   "score": 8,
+   "matched": [
+    "rag"
+   ]
+  },
+  {
    "id": "ft-9912949",
    "title": "Data Business Analyst F/H",
    "company": "Cogep",
@@ -905,34 +647,19 @@
    ]
   },
   {
-   "id": "ft-9811908",
-   "title": "Business Analyst - Risque, Finance et Big Data - H/F",
-   "company": "STORM GROUP",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T03:02:26.687Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811908",
-   "description": "Pilote la conformité et la donnée\n\nNous recherchons un(e) Business Analyst pour renforcer nos équipes transverses en charge de la collecte, du stockage et de la distribution des données. Référent(e) fonctionnel(le) au cœur d'un écosystème Datalake, ton rôle sera de sécuriser les jalons des projets de construction des dispositifs de solvabilité et de liquidité, tout en pilotant les évolutions techniques du socle certifié de données.\n\n\nTon futur environnement\n\nTu intégreras une entité stratégique responsable de l'alimentation de la chaîne Risques et Finance. Dans un environnement Big Data complexe, tu travailleras sur la création de composants transverses et d'accès mutualisés aux données au sein d'un Datalake. C'est un cadre idéal pour relever des défis de modélisation à grande échelle, participer à l'instruction d'enjeux métiers majeurs et évoluer au sein d'une organisation agile orientée vers l'excellence technologique.\n\n\nTes missions clés\n\nCadrage SI & Analyse Stratégique :\n\n\n\nInstruire les enjeux et les bénéfices des évolutions définies pour le socle technique.\n\n\n\n\nRéaliser les analyses de l'existant et les études d'impacts sur le SI Risques et Finance.\n\n\n\n\nÉlaborer la StoryMap des besoins, proposer les chiffrages associés et définir le planning des travaux.\n\n\n\n\nContribuer activement aux comités de projet et assurer le reporting de l'activité.\n\n\n\n\nModélisation & Conception de l'Assiette :\n\n\n\nConcevoir les modèles de données sous forme de diagrammes (UML ou MERISE) et maint",
-   "source": "France Travail",
+   "id": "js-NHk3NkY0c1BUWVJvWnVWd0FBQUFBQT09OkVzd0JD",
+   "title": "CDI Consultant Data Analyst",
+   "company": "Liebherr",
+   "location": "FR",
+   "contract": "À plein temps",
+   "date": "2026-12-18T00:00:00.000Z",
+   "url": "https://fr.jooble.org/rjdp/-4324656010238287923",
+   "description": "Vos missionsRattaché au Directeur des Achats, vos missions seront les suivantes :Développer, maintenir et améliorer en continu les tableaux de bord KPI, les rapports et les analyses de données afin de soutenir la performance des Achats et la prise de décision.Analyser les données achats, fournisseurs et master data, tout en garantissant un haut niveau de qualité, de cohérence et de fiabilité des données.Gérer et améliorer les solutions existantes de Business Intelligence, de reporting et d’analyse.Traduire les besoins métiers en analyses exploitables et en solutions digitales permettant d’améliorer les processus et l’efficacité opérationnelle.Agir en tant que contributeur clé pour les systèmes, outils et solutions digitales liés aux Achats, en soutenant leur optimisation et leur développement.Collaborer avec les Achats, la Supply Chain, l’IT et le Contrôle de gestion dans le cadre de projets de digitalisation, d’amélioration des systèmes et de transformation.Structurer et déployer les bonnes pratiques BI, notamment en matière d’architecture, de conventions, de documentation, de tests et de standardisation des solutions de reporting.Contribuer aux projets d’amélioration continue des Achats, en soutenant l’optimisation des processus, l’organisation des activités, la préparation des audits et le pilotage de la performanceVotre profilProfil expert/senior disposant de plusieurs années d’expérience professionnelle en Business Intelligence, data analyst, business analysis ou dans un",
+   "source": "Jooble",
    "score": 8,
    "matched": [
-    "rag"
-   ]
-  },
-  {
-   "id": "ft-9811903",
-   "title": "Data Engineer - Azure DataLake - H/F",
-   "company": "STORM GROUP",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-16T03:02:26.437Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811903",
-   "description": "Aligne les enjeux métiers et les solutions SI\n\nNous recherchons un(e) Data Engineer pour renforcer nos équipes et piloter la valorisation de la donnée au sein d'écosystèmes Big Data complexes. Référent(e) technique de premier plan, ton rôle combinera l'intégration massive de flux de données dans un DataLake Azure, la conception d'architectures distribuées scalables et le support avancé des solutions décisionnelles de nos clients.\n\n\nTon futur environnement\n\nTu évolueras au sein d'une entité de pointe dédiée à l'ingénierie des données et aux infrastructures Cloud. En interface directe avec les utilisateurs métiers et les équipes de delivery, tu travailleras sur des environnements Cloud Azure de grande envergure et des technologies de conteneurisation modernes. C'est un cadre idéal pour exprimer ton expertise en développement (Python, Java, Spark), automatiser des cycles de release via des chaînes CI/CD et révéler la valeur ajoutée de données multi-sources.\n\n\nTes missions clés\n\nIngénierie de Données & Architecture Big Data :\n\n\n\nAssurer la gestion, la modélisation et l'intégration continue des données au sein du DataLake Azure.\n\n\n\n\nAnalyser, croiser et corréler des flux de données complexes provenant de sources hétérogènes (SQL, NoSQL, Hadoop).\n\n\n\n\nDéfinir l'architecture et maintenir les composants de traitement distribué et de streaming de données en temps réel.\n\n\n\n\nDéveloppement, Déploiement & Industrialisation :\n\n\n\nRédiger les spécifications techniques générales et détaillées.",
-   "source": "France Travail",
-   "score": 7,
-   "matched": [
-    "python",
-    "sql"
+    "tableau",
+    "data analyst"
    ]
   },
   {
@@ -959,21 +686,6 @@
    "date": "2026-12-18T03:29:57.808Z",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9882858",
    "description": "Description du poste :\n\nEn tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Sopra Steria recherche actuellement des profils :\n\nDescription du poste\n\nEnvironnement de travail\n\nVous voulez faire passer l'IA générative de la démo à la production, au cœur de l'aéronautique ? Rejoignez Sopra Steria Aeroline à Aix-en-Provence, au plus près de nos clients.\n\nVous intégrez l'agence Aero Intégration de Sopra Steria, au sein du vertical Aeroline dédié à l'aéronautique et à la défense. Depuis Aix-en-Provence, nos équipes conçoivent, intègrent et maintiennent les applications critiques d'acteurs majeurs du secteur, dont Airbus Helicopters, Dassault Aviation, ST Microelectronics, Naval Group : ingénierie, production, maintenance, supply chain, formation et services aux opérateurs.\n\nNos clients ne cherchent plus des démonstrateurs d'IA : ils veulent des solutions qui fonctionnent en production, dans leurs processus et leurs systèmes d'information. C'est le rôle du Forward Deployed Engineer : un ingénieur qui s'immerge chez le client, comprend son problème métier et livre une solution d'IA générative opérationnelle, de bout en bout.\n\nVous travaillez avec des développeurs, Tech Leads, architectes, experts data et chefs de projet, et vous faites partie des FDE de l'agence. Le poste est ",
-   "source": "France Travail",
-   "score": 7,
-   "matched": [
-    "ia générative"
-   ]
-  },
-  {
-   "id": "ft-9868354",
-   "title": "Chef de Projet IA Juridique (F/H)",
-   "company": "Non précisé",
-   "location": "75 - Paris",
-   "contract": "CDI",
-   "date": "2026-12-17T12:40:09.811Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9868354",
-   "description": "Notre client est une fédération professionnelle nationale de premier plan, reconnue pour son expertise juridique et son rôle central dans l'animation d'un réseau de juristes spécialisés en droit social répartis sur l'ensemble du territoire. Soucieuse d'accompagner l'évolution des métiers du droit, elle a développé un assistant juridique basé sur l'intelligence artificielle générative afin de faciliter l'accès à l'information juridique, de valoriser l'expertise de son réseau et d'accompagner l'évolution des pratiques professionnelles, dans une logique de service aux adhérents. C'est dans ce contexte qu'elle recherche son futur Chef de Projet IA Juridique (F/H).\n\nPiloter la feuille de route d'un assistant juridique fondé sur l'IA générative et assurer son amélioration continue ;\nSuivre les objectifs, indicateurs d'adoption, performances et usages de la solution ;\nCoordonner les différents acteurs du projet : utilisateurs métiers, ambassadeurs, prestataires techniques et instances de gouvernance ;\nGarantir l'adéquation de l'outil aux besoins des juristes et veiller à la qualité des données utilisées ;\nOrganiser et animer les instances de pilotage, les communautés d'ambassadeurs et les groupes de travail métiers ;\nAccompagner les utilisateurs dans l'évolution de leurs pratiques et conduire les actions de communication, formation et acculturation ;\nPiloter les prestataires techniques, suivre les développements, incidents et évolutions fonctionnelles ;\nAssurer une veille active sur",
    "source": "France Travail",
    "score": 7,
    "matched": [
@@ -1013,45 +725,60 @@
    ]
   },
   {
-   "id": "ft-9811919",
-   "title": "Business Analyst Data - H/F",
-   "company": "STORM GROUP",
+   "id": "ft-9936076",
+   "title": "Product Owner IA (H/F)",
+   "company": "Non précisé",
    "location": "75 - Paris",
    "contract": "CDI",
-   "date": "2026-12-16T03:02:27.053Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9811919",
-   "description": "Aligne les enjeux métiers et les solutions SI\n\nNous recherchons un(e) Business Analyst Data pour renforcer nos équipes et accompagner l'évolution stratégique du Système d'Information Décisionnel (SID) de nos clients. Référent(e) fonctionnel(le) au cœur de la squad DATA, ton rôle combinera l'accompagnement des métiers dans l'expression de leurs besoins, la conception détaillée d'architectures décisionnelles (DWH/Data Marts) et le suivi technique des phases de mise en œuvre.\n\n\nTon futur environnement\n\nTu évolueras au sein d'un pôle d'experts passionnés par la valorisation de la donnée et l'intelligence décisionnelle. En tant que passerelle essentielle entre les directions métiers et les équipes de développement, tu interviendras sur des environnements technologiques de pointe (Big Data, environnements Cloud et outils de dataviz). C'est un cadre idéal pour exprimer ta maîtrise de la modélisation de données, participer activement aux rituels agiles et porter une vision analytique à forte valeur ajoutée.\n\n\nTes missions clés\n\nConception Décisionnelle & Modélisation :\n\n\n\nParticiper activement à la conception détaillée des nouvelles briques du SID.\n\n\n\n\nModéliser le Data Warehouse (DWH) et les différents Data Marts (DTM) en s'adaptant précisément aux besoins et cas d'usages métiers (modélisation en étoile, en flocon.).\n\n\n\n\nRédiger les Spécifications Fonctionnelles Détaillées (SFD) à destination des équipes techniques.\n\n\n\n\nAccompagnement & Rituels Agiles :\n\n\n\nRecueillir, analyser et ch",
+   "date": "2026-12-19T12:08:25.056Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9936076",
+   "description": "Définir la vision produit et la roadmap pour des solutions basées sur l'IA.\nPrioriser le backlog produit en collaboration avec les équipes métiers et techniques.\nRédiger des user stories et des critères d'acceptation pour les fonctionnalités IA.\nCollaborer avec les data scientists, développeurs et architectes pour garantir la faisabilité technique.\nAssurer le suivi des sprints (Scrum/Agile) et valider les livrables.\nMesurer l'impact des fonctionnalités IA (KPI, ROI) et ajuster la stratégie produit.",
    "source": "France Travail",
-   "score": 6,
-   "matched": [
-    "dataviz"
-   ]
-  },
-  {
-   "id": "js-UGRSOEd2RmpOWXNHSTVTakFBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist – Hedge Fund (Client Final) – Cdi – 75 – 120/180 K€ - €75.000 - €180.000 Par An",
-   "company": "Mr Search",
-   "location": "Villeneuve-la-Garenne, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-16T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/a1077330f2b60f59fd41eeb3a85f597a",
-   "description": "Expertise en science des données pour améliorer la productivité des équipes de trading en acquérant et en intégrant des données, en résolvant des problèmes liés aux données et en gérant le cycle de vie des projets data.",
-   "source": "Jobijoba",
    "score": 6,
    "matched": [
     "data scientist"
    ]
   },
   {
-   "id": "js-OHFHNmpNaGJFeEo3Nm1FMUFBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist H/F direction des Risques Emergents F/H (CDI)",
-   "company": "BESSE",
-   "location": "",
+   "id": "ft-9945203",
+   "title": "Ingénieur test et validation logiciel (H/F)",
+   "company": "Groupe Talents Handicap",
+   "location": "83 - Var",
+   "contract": "CDI",
+   "date": "2026-12-20T03:29:58.393Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9945203",
+   "description": "Description du poste :\n\nEn tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils :\n\nDescription du poste\n\nNous recherchons notre futur(e) Ingénieure / Ingénieur QA pour rejoindre une équipe dynamique travaillant sur des projets innovants dans le domaine naval sur la région de Toulon. Vous intégrerez une équipe agile composée d'environ 4 développeurs où vous interviendrez sur des activités de développement logiciel liées à un système de combat.\n\nVous aurez pour principales responsabilités Accompagner le client sur les activités de tests et de validation logicielle du système de combat\n* Garantir que les développements réalisés répondent aux exigences fonctionnelles et techniques\n* Définir, rédiger et maintenir les plans de tests et cas de tests\n* Mettre en œuvre et maintenir des tests automatisés\n* Identifier, suivre et analyser les anomalies via des outils de gestion de bugs",
+   "source": "France Travail",
+   "score": 6,
+   "matched": [
+    "gemini"
+   ]
+  },
+  {
+   "id": "ft-9937176",
+   "title": "Business Analyst Data / Aix-en-Provence H/F",
+   "company": "Non précisé",
+   "location": "13 - Bouches-du-Rhône",
+   "contract": "CDI",
+   "date": "2026-12-19T12:09:25.832Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9937176",
+   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils :\nCapgemini Engineering, leader mondial des services d'ingénierie, rassemble des équipes d'ingénieurs, de scientifiques et d'architectes pour aider les entreprises les plus innovantes dans le monde à libérer leur potentiel.\nDes voitures autonomes aux robots qui sauvent des vies, nos experts en technologies digitales et logicielles sortent des sentiers battus en fournissant des services uniques de R&D et d'ingénierie dans tous les secteurs d'activité.\nRejoignez-nous pour une carrière pleine d'opportunités, où vous pouvez faire la différence et où aucun jour ne se ressemble.",
+   "source": "France Travail",
+   "score": 6,
+   "matched": [
+    "gemini"
+   ]
+  },
+  {
+   "id": "js-bDI3MmRUbF9veDgya3JVNUFBQUFBQT09OkVzd0JD",
+   "title": "CDD 12 mois - Data Scientist (F/H) | Nanterre, FR",
+   "company": "AXA France",
+   "location": "Nanterre, FR",
    "contract": "À plein temps",
-   "date": "2026-12-17T00:00:00.000Z",
-   "url": "https://fr.talent.com/view?id=648839148543148275",
-   "description": "Depuis plus de 65 ans, nous accompagnons les Entreprises de Taille Intermédiaire (ETI) et Grandes Entreprises dans la protection de leurs activités et de leurs salariés en France et à l’international. Derrière cette mission, ce sont 540 collaborateurs qui mettent chaque jour leur savoir-faire et leur esprit d’initiative au service de nos clients.\nRejoindre Bessé, c’est intégrer une entreprise indépendante, en croissance, où l’expertise rime avec engagement collectif et des valeurs fortes : confiance, savoir être, créativité, fierté.\nBessé s’engage pour la diversité et l’inclusion et garantit l’équité hommes/femmes. Chaque parcours compte, nous recherchons des personnalités prêtes à grandir avec nous.\nLa nouvelle équipe dédiée aux risques émergents a pour mission d’analyser les nouveaux risques et de mettre en place des solutions d’assurance pour tous les sujets de risques mal ou non adressés par le marché traditionnel sur les filières dans lesquelles intervient Bessé. En tant que Data Scientist H/F, votre rôle sera de réaliser des études d’exposition aux risques, de les modéliser, de les analyser, de les pricer et de proposer de nouvelles solutions.\nAu quotidien, vos missions seront de :\n• Récupérer des données en lien avec chaque nouveau sujet adressé dans le cadre d’une étude confiée par un de nos clients,\n• Nettoyer des données et mettre en forme la modélisation du risque à couvrir,\n• Projeter en fonction de différents scénarios à tester,\n• Estimer le prix de transfert au ",
-   "source": "Talent.com",
+   "date": "2026-12-20T04:00:00.000Z",
+   "url": "https://www.efinancialcareers.fr/emploi-France-Nanterre-CDD_12_mois_-_Data_Scientist_FH.id25100654",
+   "description": "CDD 12 mois - Data Scientist (F/H)\r\n\r\nVOTRE RÔLE ET VOS MISSIONS \r\n\r\nLa data est au cœur de la transformation d'AXA. L'équipe Innovation Data et IA d'AXA Santé et Collectives y contribue activement en exploitant pleinement les données disponibles afin de mieux servir nos clients, de développer des services innovants et d'affiner la connaissance de nos risques. Les informations recueillies sur nos assurés et leurs ayants droit répondent à différents besoins de gestion, notamment la connaissance client, les campagnes réglementaires et la fiabilisation des données. Compte tenu de leur sensibilité, leur utilisation représente un enjeu majeur pour les équipes de gestion comme pour les clients. Une connaissance plus fine de chaque client nous permet de mieux l'accompagner aux différentes étapes de la vie de son contrat. \r\n\r\nNous traitons en continu d'importants volumes de données sur nos assurés pour répondre aux besoins de gestion et aux exigences réglementaires, et pour concevoir des solutions adaptées aux enjeux quotidiens. \r\nDans le cadre de la connaissance client et de l'optimisation de nos traitements, plusieurs dispositifs ont été mis à la disposition des équipes de gestion et des équipes métiers. Ils les aident à mieux accompagner les clients. \r\n\r\nPour prolonger ces actions, les missions du postes sont les suivantes : \r\n\r\n• Approfondir les travaux visant à améliorer la connaissance client \r\n• Contribuer à l'amélioration des outils existants grâce aux résultats de ces travau",
+   "source": "EFinancialCareers FR",
    "score": 6,
    "matched": [
     "data scientist"
@@ -1073,18 +800,18 @@
    ]
   },
   {
-   "id": "js-bkwzTHZidWhRX2hCdU9wbkFBQUFBQT09OkVzd0JD",
-   "title": "Stage - Ingénieur Data Science Ml H/F",
-   "company": "BASSETTI Group",
-   "location": "Grenoble, FR",
-   "contract": "Stage",
-   "date": "2026-12-18T13:00:00.000Z",
-   "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-data-science-ml-h-f-at-bassetti-group-4473247454",
-   "description": "Les missions du poste\n\nDescription :\n\nMotivé(e), curieux(se) et déterminé(e), vous désirez prendre part dans un projet professionnel stimulant? Depuis plus de 30 ans, le Groupe BASSETTI est éditeur et intégrateur de la suite TEEXMA® à destination des industriels : un ensemble de progiciels spécialisés dans la gestion des données techniques. Dans notre contexte de forte croissance (30% par an) nous recherchons de nouveaux talents !\n\nSujet: Création de l'algorithme et machine learning dans des aspects laboratoire\n\nEn tant qu'assistant Ingénieur Data Science vous serez intégré au sein de notre équipe Recherche et Innovation (R&I). Vous emploierez vos connaissances en Data Science et en Machine Learning à résoudre des problématiques techniques complexes pour permettre à nos clients d'exploiter au mieux les données résultant de leur essais qu'ils capitalisent dans nos logiciels TEEXMA®.\n\nAu terme d'une période de formation, vous prendrez progressivement votre autonomie et aurez à démontrer vos compétences, votre capacité d'anticipation et votre créativité, sur les missions suivantes :\nMissions:\n• Participer à la conception et au développement de nouvelles fonctionnalités du module d'Analyse et Prédiction intégré au logiciel TEEXMA\n• Gérer le déploiement des solutions en tenant compte des contraintes techniques clients (infrastructure, sécurité, ..)\n• Développer et maintenir une documentation technique exhaustive\n• Assurer une veille technologique continue pour intégrer les dernièr",
-   "source": "LinkedIn",
+   "id": "js-YWtCQjhxX05ub0tBSlNzQ0FBQUFBQT09OkVzd0JD",
+   "title": "Product Owner IA / Relation Client - Lille",
+   "company": "LOMEGARD",
+   "location": "Lille, FR",
+   "contract": "À plein temps et Prestataire",
+   "date": "2026-12-17T00:00:00.000Z",
+   "url": "https://www.free-work.com/fr/tech-it/job-mission/product-owner/product-owner-ia-relation-client-lille",
+   "description": "Dans le cadre de l'accélération de sa stratégie Intelligence Artificielle, notre client, acteur majeur du secteur bancaire et des services financiers, souhaite renforcer son équipe avec un Product Owner IA dédié à la Direction Relation Client.\nL'objectif est d'identifier, de structurer et de piloter les opportunités de transformation des processus métiers grâce à l'intelligence artificielle, en capitalisant sur les solutions existantes et les nouvelles possibilités technologiques.\nLe consultant interviendra en proximité directe avec les équipes métiers, sur un périmètre stratégique comprenant notamment :\n• La gestion des centres d'appels.\n\n• Le back-office client.\n\n• L'analyse et le traitement des demandes de financement.\n\n• La gestion des réclamations.\n\n• L'automatisation du traitement des sollicitations clients.\n\nPhase 1 - Diagnostic et construction de la feuille de route IA (2 à 3 mois)\n• S'immerger au sein de la Direction Relation Client afin de comprendre les enjeux, les processus et les besoins métiers.\n\n• Cartographier les solutions existantes : voicebots, chatbots, téléphonie, automatisation des réponses aux emails, etc.\n\n• Identifier et qualifier les nouveaux cas d'usage IA à forte valeur ajoutée.\n\n• Analyser les évolutions technologiques et leur applicabilité aux enjeux métiers.\n\n• Évaluer et challenger les solutions existantes, notamment Salesforce.\n\n• Étudier les différentes stratégies de mise en œuvre : développement interne, solutions éditeurs ou approches hybri",
+   "source": "Free-Work",
    "score": 5,
    "matched": [
-    "machine learning"
+    "chatbot"
    ]
   }
  ]
