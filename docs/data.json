@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-29T13:18:27.859458+00:00",
- "count": 24,
+ "updated": "2026-12-30T12:33:31.640835+00:00",
+ "count": 32,
  "offers": [
+  {
+   "id": "ft-218BZRQ",
+   "title": "Ingénieur en Intelligence Artificielle (H/F)",
+   "company": "DATUM ACADEMY",
+   "location": "64 - Bidart",
+   "contract": "CDI",
+   "date": "2026-12-30T12:40:10.296Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/218BZRQ",
+   "description": "Dans le cadre de notre développement, nous recherchons un Ingénieur en Intelligence Artificielle (H/F) pour concevoir et déployer des solutions innovantes basées sur l'intelligence artificielle.\n\nVos missions principales :\nConcevoir et développer des agents intelligents et chatbots (mono/multi-agents)\nIntégrer des modèles de langage (LLMs : OpenAI, Hugging Face)\nDévelopper des pipelines de données (ETL/ELT) et automatiser les workflows\nOrchestrer des processus automatisés (Make, n8n, Power Automate)\nConnecter des services via API REST et webhooks\nMettre en place des architectures RAG (Retrieval-Augmented Generation)\nDéployer des solutions sur le cloud (Azure, AWS ou GCP)\nAssurer le monitoring, la performance et l'amélioration continue\nCollaborer avec les équipes métiers pour comprendre les besoins et proposer des solutions adaptées\nMissions complémentaires :\nAssurer la gestion et le suivi des Campus Associés Numériques\nParticiper à la conception et à la mise en place de MOOCs et contenus pédagogiques digitaux\nContribuer à la structuration de parcours de formation autour de l'IA et de la data\n\nCompétences techniques\nPython (pandas, scikit-learn)\nMachine Learning (Random Forest, Régression logistique)\nNLP / LLMs / Prompt engineering\nLangChain, LangGraph, agents IA\nData engineering (ETL, SQL)\nAPIs REST, webhooks\nOutils d'automatisation (Make, n8n, Power Automate)\nCloud (Azure, idéalement Copilot Studio / Azure AI)\nGit, Docker, CI/CD",
+   "source": "France Travail",
+   "score": 55,
+   "matched": [
+    "llm",
+    "rag",
+    "gcp",
+    "machine learning",
+    "scikit",
+    "python",
+    "sql",
+    "docker"
+   ]
+  },
+  {
+   "id": "ft-0165596",
+   "title": "AI Plateform Owner Dataiku et Solutions IA Gen F/H",
+   "company": "Non précisé",
+   "location": "92 - Malakoff",
+   "contract": "CDI",
+   "date": "2026-12-30T12:32:06.096Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0165596",
+   "description": "Vous contribuez à la stratégie produit et au déploiement des plateformes au cœur du socle Data & IA d'Orano.\nEn premier lieu Dataiku, outil pivot de data science, d'IA self-service et d'agentique pour les métiers, mais aussi les solutions d'IA générative de l'écosystème (ex. Coble) et les briques à venir. Au-delà de la gestion produit, vous êtes un contributeur clé de la veille LLM et de la réflexion stratégique IA générative du Groupe, dans un environnement industriel exigeant (souveraineté, sécurité, contraintes SI réglementé).\nVous faites le lien entre les besoins des Business Units, les équipes techniques (Data Scientists, ML Engineers, IA-DataOps) et les éditeurs, pour maximiser l'adoption et la valeur de ces plateformes à l'échelle du Groupe.\nVOS MISSIONS\n1. Product Owner Dataiku\nMaîtrise fonctionnelle de la plateforme : vous êtes le référent de la solution et maîtrisez ses fonctions clés :\nFlows & recipes (préparation visuelle, jointures, transformations), datasets et connexions aux sources\nModélisation ML (Visual ML / AutoML), déploiement et scoring, API endpoints, MLOps\nDataiku Applications, dashboards et webapps pour la restitution métier\nGestion de projets, environnements de code (Python/R), plugins et extensions\nCapacités GenAI et agentiques de Dataiku (LLM Mesh, Prompt Studios, RAG, agents, Govern node)\nAdministration : gouvernance des espaces, rôles et permissions, gestion des licences et des nœuds\nDéploiement, adoption\nPiloter la roadmap de déploiement de Datai",
+   "source": "France Travail",
+   "score": 50,
+   "matched": [
+    "llm",
+    "rag",
+    "genai",
+    "ia générative",
+    "python",
+    "mlops",
+    "agent",
+    "data scientist"
+   ]
+  },
+  {
+   "id": "js-UGMzYXBaRE5VTER0eWNULUFBQUFBQT09OkVzd0JD",
+   "title": "Ingénieur IA Générative H/F (CDI)",
+   "company": "LEA Recrutement",
+   "location": "Roussillon, FR",
+   "contract": "À plein temps",
+   "date": "2026-12-28T00:00:00.000Z",
+   "url": "https://bebee.com/fr/jobs/ingenieur-ia-generative-cdi-lea-recrutement-roussillon--techmap_fr_56398868321",
+   "description": "Description de l'offre\n\nType de poste: CDI, Temps plein\n\nLe Pôle IT se tient à disposition pour échanger avec vous !\n\nAvez-vous les compétences, l'expérience et la motivation nécessaires pour réussir dans ce rôle ? Découvrez-le ci-dessous.\n\nLa confidentialité de votre candidature est assurée. LEA Recrutement présente une nouvelle offre d'emploi\n\nNotre client, entreprise engagée dans des projets à forte dimension technologique et environnementale, recherche un Ingénieur IA Générative H/F pour renforcer sa DSI. Vous intégrerez une équipe de développement à taille humaine et collaborerez en binôme avec le Product Owner pour concevoir, développer et déployer des solutions d'IA générative au service de la transformation numérique des métiers.\n\n• Concevoir des architectures basées sur des LLM et modèles d'IA générative.\n• Développer des solutions RAG, agents IA et workflows intelligents.\n• Définir les choix techniques : modèles, frameworks, infrastructures et outils.\n• Concevoir, tester et optimiser les prompts et chaînes de traitement.\n• Travailler avec des frameworks comme LangChain, LlamaIndex ou équivalents.\n• Participer à la stratégie IA générative de la DSI.\n• Intégrer les solutions IA aux applications existantes via API.\n• Mettre en œuvre des protocoles modernes comme MCP.\n• Déployer les solutions dans des environnements cloud (Azure, AWS, GCP).\n• Industrialiser les pipelines de données, entraînement et déploiement.\n• Participer aux démarches MLOps / LLMOps.\n• Définir et sui",
+   "source": "BeBee",
+   "score": 40,
+   "matched": [
+    "llm",
+    "rag",
+    "ia générative",
+    "gcp",
+    "mlops",
+    "agent"
+   ]
+  },
   {
    "id": "ft-0104637",
    "title": "Data Analyst (F/H) - MASSY",
@@ -24,22 +88,23 @@
    ]
   },
   {
-   "id": "js-OFRVSnVrblplMW4xMEpkRUFBQUFBQT09OkVzd0JD",
-   "title": "Data Engineer IA H/F",
-   "company": "Storm Group",
-   "location": "Paris, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-26T00:00:00.000Z",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84789694.html",
-   "description": "Les missions du poste\n\nStorm Group est un cabinet de conseil spécialisé dans la transformation des Systèmes d'Information et des Organisations. Nous accompagnons ainsi nos clients sur l'ensemble de la chaîne de valeur IT, du sourcing d'experts jusqu'au conseil stratégique et à l'ingénierie logicielle.\n\nNotre clientèle est principalement composée de grands acteurs de la banque, de l'assurance et de la finance, pour qui nous mobilisons des consultants sélectionnés avec rigueur sur leurs projets les plus stratégiques.\n\n#StormYourCareer Rejoins STORM GROUP et construis ta carrière avec nous !\n\nBâtis les pipelines de données massives et alimente les moteurs de l'IA générative\n\nDans le cadre du développement et du passage à l'échelle des cas d'usage IA d'un grand compte, nous recherchons un(e) Data Engineer IA. Ton rôle sera hautement structurant et central : tu concevras, développeras et industrialiseras les pipelines de données volumineux et temps réel qui alimentent les modèles de Machine Learning et les applications d'IA générative, en garantissant la qualité, la traçabilité et la performance des flux de données.\n\nTon futur environnement\n\nTu évolueras au sein d'une équipe pluridisciplinaire réunissant data engineers, data scientists, architectes data et ingénieurs MLOps. En prise directe avec les équipes plateformes et les squads de développement GenAI, tu travailleras sur des architectures Lakehouse modernes en environnement Cloud. C'est le cadre idéal pour manipuler des volum",
-   "source": "Hellowork",
-   "score": 31,
+   "id": "ft-0167848",
+   "title": "AI Engineer - IA Générative & Agents IA (H/F)",
+   "company": "Non précisé",
+   "location": "75 - Paris",
+   "contract": "CDI",
+   "date": "2026-12-30T12:52:07.810Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0167848",
+   "description": "Vos missions\nConcevoir et développer des applications basées sur les LLM et l'IA générative.\nDévelopper des agents IA et des workflows intelligents pour automatiser des processus métiers.\nMettre en œuvre des architectures RAG et intégrer des modèles via API.\nConstruire des solutions avec Python et des frameworks d'orchestration IA.\nParticiper à l'évaluation des réponses, à la sécurité et à la fiabilité des systèmes IA.\nCollaborer avec les équipes Data, Cloud, Software Engineering et les métiers pour industrialiser les solutions.",
+   "source": "France Travail",
+   "score": 38,
    "matched": [
-    "genai",
+    "llm",
+    "rag",
     "ia générative",
-    "machine learning",
-    "mlops",
-    "data scientist"
+    "python",
+    "agent",
+    "ai engineer"
    ]
   },
   {
@@ -61,6 +126,44 @@
    ]
   },
   {
+   "id": "ft-218BWQV",
+   "title": "Data Analyst (H/F)",
+   "company": "U-LOGISTIQUE",
+   "location": "44 - CARQUEFOU",
+   "contract": "CDI",
+   "date": "2026-12-30T10:26:31.163Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/218BWQV",
+   "description": "Vous aimez le challenge ? Vous souhaitez évoluer ?\nU Logistique, société au service des magasins U au plan national, vous propose une expérience professionnelle unique où vous pourrez développer vos talents dans un environnement innovant.\n\n\nFier(e) de vos missions !\n\nIntégré(e) au sein du pôle Data/IA, vous concevez, développez et maintenez des solutions techniques (tableaux de bord automatisés, robots administratifs, modélisation de données) pour l'ensemble des directions de l'entreprise.\n\nVotre rôle consiste à étudier et à traduire les problématiques métiers en cahiers des charges Data. Dans ce cadre, vous serez chargé de :\n- Analyser le besoin de vos clients internes et rédiger les cahiers des charges Data.\n- Travailler et modéliser la donnée au sein de l'environnement GCP (SQL avancé, BigQuery)\n- Construire, optimiser et rationaliser les tableaux de bord dans QLIK.\n- Développer de nouveaux robots (RPA) et assurer la maintenance du parc RPA existant.\n- Travailler en étroite collaboration avec les équipes métiers pour comprendre les besoins, les accompagner dans la prise en main des solutions et documenter les solutions.\n\n\nVous êtes fait(e) pour cet emploi si...\n\nVous justifiez d'une première expérience réussie en Data Analyse ou Data Science.\nCurieux et proactif, vous êtes reconnu(e) pour votre pédagogie ainsi que pour votre capacité à convaincre et à accompagner les utilisateurs. \nVous êtes à l'aise avec la manipulation de données (SQL avancé, outils BI, BigQuery) et vous",
+   "source": "France Travail",
+   "score": 26,
+   "matched": [
+    "gcp",
+    "bigquery",
+    "tableau",
+    "sql",
+    "data analyst"
+   ]
+  },
+  {
+   "id": "ft-0157322",
+   "title": "DATA ANALYST (H/F)",
+   "company": "U Les Commerçants",
+   "location": "44 - Carquefou",
+   "contract": "CDI",
+   "date": "2026-12-30T07:14:04.578Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0157322",
+   "description": "Vous aimez le challenge ? Vous souhaitez évoluer ?\nU Logistique, société au service des magasins U au plan national, vous propose une expérience professionnelle unique où vous pourrez développer vos talents dans un environnement innovant.\n\n\n\n\n\nFier(e) de vos missions !\n\n\n\nIntégré(e) au sein du pôle Data/IA, vous concevez, développez et maintenez des solutions techniques (tableaux de bord automatisés, robots administratifs, modélisation de données) pour l'ensemble des directions de l'entreprise.\n\n\n\nVotre rôle consiste à étudier et à traduire les problématiques métiers en cahiers des charges Data. Dans ce cadre, vous serez chargé de :\n\n\n- \nAnalyser le besoin de vos clients internes et rédiger les cahiers des charges Data.\n- \nTravailler et modéliser la donnée au sein de l'environnement GCP (SQL avancé, BigQuery)\n\n\n- \nConstruire, optimiser et rationaliser les tableaux de bord dans QLIK.\n- \nDévelopper de nouveaux robots (RPA) et assurer la maintenance du parc RPA existant.\n- \nTravailler en étroite collaboration avec les équipes métiers pour comprendre les besoins, les accompagner dans la prise en main des solutions et documenter les solutions.\n\nContrat : CDI Temps plein\n\nService : Méthodes / Organisation / Projets\n\nExpérience : Au moins 2 ans d'expérience\n\nNiveau d'études : Master / MBA (Bac +5)\n\n\n\n\nVous êtes fait(e) pour cet emploi si...\n\n\nVous justifiez d'une première expérience réussie en Data Analyse ou Data Science.\nCurieux et proactif, vous êtes reconnu(e) pour votre pédagog",
+   "source": "France Travail",
+   "score": 26,
+   "matched": [
+    "gcp",
+    "bigquery",
+    "tableau",
+    "sql",
+    "data analyst"
+   ]
+  },
+  {
    "id": "js-T1FOekUwNFd5OHJIenQ2VkFBQUFBQT09OkVzd0JD",
    "title": "Data Scientist Ia Générative & Llm – Documents & Ocr - €40.000 - €60.000 Par An",
    "company": "Business At Work",
@@ -79,20 +182,20 @@
    ]
   },
   {
-   "id": "ft-0076912",
-   "title": "Développeur IA (H/F)",
-   "company": "Groupe Talents Handicap",
-   "location": "21 - Côte-d'Or",
-   "contract": "CDI",
-   "date": "2026-12-26T03:24:45.977Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0076912",
-   "description": "Description du poste :\n\nEn tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils Vous intervenez sur des projets de développement Java, en intégrant l'IA générative à chaque étape du cycle de développement logiciel Concevoir, développer et maintenir des applications Java performantes, robustes et évolutives.***Participer aux phases d'analyse, de conception et de chiffrage, en exploitant les possibilités offertes par l'IA générative.***Exploiter les outils d'IA (GitHub Copilot, Gemini pour améliorer la productivité et la qualité du code, notamment à travers la génération de code, le refactoring et la documentation.***S'appuyer sur l'IA pour optimiser les activités de test et de contrôle qualité, en réalisant les tests unitaires et d'intégration et en participant aux revues de code.***Contribuer à l'amélioration continue des pratiques de développement, en expérimentant et en partageant les nouveaux usages de l'IA.",
-   "source": "France Travail",
-   "score": 21,
+   "id": "js-NVMyYmlmS1NYVHU3aUE5a0FBQUFBQT09OkVzd0JD",
+   "title": "Expert / Experte en Intelligence Artificielle H/F",
+   "company": "Cgi France",
+   "location": "Tours, FR",
+   "contract": "À temps partiel",
+   "date": "2026-12-29T17:00:00.000Z",
+   "url": "https://www.jobintree.com/emplois/86876331.html",
+   "description": "Vous rejoignez CGI, leader mondial du conseil et des services numériques, au sein d'une entité opérationnelle engagée dans le développement de ses activités en Intelligence Artificielle.Dans un contexte d'accélération des usages de l'IA, vous intervenez auprès de nos clients sur la conception, la mise en oeuvre et l'industrialisation de solutions répondant à leurs enjeux métiers et technologiques.Vous contribuez à des projets variés, de la phase de cadrage jusqu'au déploiement opérationnel, en mobilisant vos compétences en architecture, data, cloud et technologies d'IA.Vous participez également à l'identification de nouveaux cas d'usage et d'opportunités chez les clients, que vous faites remonter au responsable de l'activité.Fonctions et responsabilités :Développer l'activité IA:- Contribuer à l'identification des besoins et des opportunités IA chez nos clients.- Participer aux démarches d'avant-vente : qualification des besoins, élaboration de propositions et réponses aux appels d'offres.- Préparer et présenter des offres, des solutions et des retours d'expérience aux clients.- Aider à définir des approches et des feuilles de route IA adaptées aux enjeux métiers et technologiques.Accompagner les projets:- Analyser les besoins métiers et identifier des cas d'usage pertinents.- Conseiller les clients sur la conception et la mise en oeuvre de solutions IA, notamment en IA générative, machine learning et data.- Contribuer au cadrage des projets et accompagner les équipes jusqu'a",
+   "source": "Jobintree",
+   "score": 20,
    "matched": [
     "rag",
     "ia générative",
-    "gemini"
+    "machine learning"
    ]
   },
   {
@@ -114,6 +217,23 @@
    ]
   },
   {
+   "id": "ft-0155310",
+   "title": "Expert en gouvernance de l'intelligence artificielle / FR (H/F)",
+   "company": "Non précisé",
+   "location": "Luxembourg",
+   "contract": "CDI",
+   "date": "2026-12-30T07:00:52.853Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0155310",
+   "description": "En tant que Responsable IA & automatisation, Responsable IA ou AI Manager, vous rendez l'intelligence artificielle utile au quotidien. Vous travaillez en hybride dans le nord du Luxembourg, à partir de  minutes d'Arlon. Vous façonnez un sujet qui concerne chaque service et voyez votre travail améliorer de vrais processus. Ce que vous obtenez : Votre salaire se situe, à titre indicatif et selon votre profil, entre . et . EUR brut par an.Un budget de formation pour cours IA, certifications et conférences.Un bonus de performance en plus de votre salaire de base.Une indemnité de mobilité pour vos trajets.Une assurance  complémentaire pour vous.Une vraie marge de manœuvre pour construire un nouveau domaine et fixer vos priorités.Votre rôle : Vous construisez et pilotez la stratégie IA à l'échelle du groupe avec la direction et la direction informatique.Vous fixez les règles de gouvernance pour un usage sûr de l'IA générative comme ChatGPT et Microsoft Copilot et gardez le RGPD et l'EU AI Act en ligne de mire.Vous identifiez et priorisez les cas d'usage IA le long de la chaîne de valeur et rédigez des business cases avec bénéfices et risques clairs.Vous menez les pilotes IA jusqu'au déploiement en production et rendez l'amélioration des processus mesurable.Vous êtes l'interface centrale entre les métiers, l'informatique, les équipes data et les partenaires externes.Vous évaluez le machine learning, le NLP, la vision par ordinateur et la RPA et contribuez aux choix d'architecture da",
+   "source": "France Travail",
+   "score": 16,
+   "matched": [
+    "ia générative",
+    "machine learning",
+    "nlp"
+   ]
+  },
+  {
    "id": "js-YkpOWjFRUXR1UUdydVJyc0FBQUFBQT09OkVzd0JD",
    "title": "Expert en gouvernance de l'intelligence artificielle | FR",
    "company": "luxsearch®",
@@ -131,68 +251,53 @@
    ]
   },
   {
-   "id": "ft-0076918",
-   "title": "Ingénieur Logiciel DevOps et Infrastructure (H/F)",
-   "company": "Groupe Talents Handicap",
-   "location": "06 - Alpes-Maritimes",
+   "id": "ft-0167944",
+   "title": "Data Analyst / Analytics Engineer H/F",
+   "company": "Non précisé",
+   "location": "22 - Dinan",
    "contract": "CDI",
-   "date": "2026-12-26T03:24:46.186Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0076918",
-   "description": "Description du poste :\n\nEn tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils Vos missions Caractériser le besoin en ressources matérielles/infrastructure***Mettre en place l'infrastructure (physique, cloud, systèmes, librairies, authentification)***Installer, configurer, mettre à disposition les outils (outils DevOps, CI/CD, MLOps, mais aussi d'ingénierie système, gestion des exigences, conception, ou IA)***Documenter les travaux réalisés***Faire la mise à jour et le maintien en conditions opérationnelles de l'usine logicielle DevOps***Gérer l'administration d'un cluster kubernetes***Gérer l'administration Système de serveurs linux et de ressources cloud***Faire la mise à jour des applicatifs métier***Faire le Support aux utilisateurs dans les projets de l'IRT mise en place de la CI/CD, déploiement d'applicatifs projet, support docker, kubernetes ou OpenStack\n\nVotre profil Nous recherchons un Ingénieur DevOPS qui a évolué au travers des environnements grands comptes sur des sujets transverses d'infrastructure.***Des certifications sont appréciées (techniques, projet, ou architecture)***Gestion et maintenance d'outillage d'usine logicielle : Gitlab, Jenkins, docker, Harbor, keycloak.***Vous maîtrisez l'administration Kubernete",
+   "date": "2026-12-30T12:52:14.607Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0167944",
+   "description": "Acteur du secteur de la Distribution / Logistique, l'entreprise dispose d'un patrimoine de données particulièrement riche et varié : Supply Chain, Finance, RH, RSE... \nNotre client recherche un(e) Data Analyst qui se sente autant concernée par un problème de données en production que par la demande d'un utilisateur métier, la fiabilité d'un KPI ou l'amélioration d'un modèle de données. \nIl/elle intervient sur l'ensemble de la chaîne de valorisation de la donnée :\nbesoin métier → compréhension des données → transformation → modélisation → analyse et restitution → qualité et suivi en production.Le profil recherché ? Un véritable couteau suisse de la Data. Dans ce contexte, vos principales missions seront de :\n\nRecueillir et comprendre les problématiques des métiers et les traduire en données, indicateurs, analyses ou solutions de pilotage.\nExplorer, extraire, croiser et transformer les données, principalement en SQL et, lorsque pertinent, en Python.\nConcevoir et faire évoluer les modèles de données analytiques nécessaires aux différents usages.\nProduire des analyses exploratoires et décisionnelles permettant d'identifier des leviers d'amélioration et d'accompagner la prise de décision.\nConcevoir, maintenir et optimiser les tableaux de bord et reportings sous Tableau Software.\nGarantir la fiabilité et la cohérence des données et des KPI utilisés par les métiers.\nAnalyser les anomalies et problématiques liées aux données en production, en rechercher les causes et contribuer à leu",
    "source": "France Travail",
    "score": 15,
    "matched": [
-    "gemini",
-    "docker",
-    "mlops"
+    "tableau",
+    "python",
+    "sql",
+    "data analyst"
    ]
   },
   {
-   "id": "js-Sjh2bzlQdkFFV3BFSHVfM0FBQUFBQT09OkVzd0JD",
-   "title": "Open Source / Red Hat IA Platform Engineer H/F",
-   "company": "Devoteam France",
-   "location": "Levallois-Perret, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-26T00:00:00.000Z",
-   "url": "https://www.hellowork.com/fr-fr/emplois/83762859.html",
-   "description": "Les missions du poste\n\nDevoteam est un leader du conseil en stratégie digitale, plateformes technologiques, cybersécurité et transformation IA. Avec 11 000 collaborateurs en Europe, Moyen-Orient et Afrique, Devoteam met depuis 30 ans la Technologie au service de l'Homme et accélère la transition des grands comptes vers l'IA d'entreprise.\n\nZoom sur STARTX Part of Devoteam, le Centre d'Excellence Cloud Native & IA Open Source de Devoteam.\n\nSTARTX Part of Devoteam est l'élite Open Source et Cloud Native de Devoteam. Premier et partenaire historique Red Hat en France (depuis plus de 20 ans), STARTX rassemble des architectes et consultants de référence intervenant sur les architectures les plus critiques du marché (Kubernetes, OpenShift, automatisation, souveraineté numérique et plateformes d'IA générative).\n\nRejoindre STARTX Part of Devoteam, c'est vivre l'agilité et l'exigence technique d'une boutique d'ingénierie d'élite, adossée à l'envergure, aux moyens GPU et aux projets d'innovation majeurs du groupe Devoteam.\n\nEn 2026, l'enjeu de l'Intelligence Artificielle en entreprise a basculé du prototypage vers l'ingénierie d'infrastructure, le serving haute performance et la maîtrise des coûts GPU.\n\nEn tant qu'AI Platform Engineer, vous serez au coeur de cette convergence entre Platform Engineering (Kubernetes / OpenShift) et LLMOps. Vous concevrez, déploierez et opérerez les plateformes industrielles permettant d'entraîner, fine-tuner, orchestrer et servir des modèles d'IA générati",
-   "source": "Hellowork",
-   "score": 15,
+   "id": "ft-0167857",
+   "title": "Forward Deployed Engineer - IA & Software Engineering (H/F)",
+   "company": "Non précisé",
+   "location": "75 - Paris",
+   "contract": "CDI",
+   "date": "2026-12-30T12:52:08.659Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0167857",
+   "description": "Vos missions\nTravailler directement avec les équipes métiers pour identifier et qualifier les cas d'usage IA.\nConcevoir et développer des prototypes, applications et intégrations IA répondant à des besoins opérationnels.\nIntégrer des LLM, API, agents IA et automatisations dans les systèmes existants.\nAccompagner le déploiement, l'adoption et l'amélioration continue des solutions.\nCollaborer avec les équipes Software Engineering, Data, Cloud et sécurité.\nVeiller à la fiabilité, la sécurité, l'observabilité et la maintenabilité des solutions mises en production.\nRecueillir les retours utilisateurs et faire évoluer les solutions en conséquence.",
+   "source": "France Travail",
+   "score": 12,
    "matched": [
     "llm",
-    "ia générative"
+    "agent"
    ]
   },
   {
-   "id": "js-aUtGWmF6OTNBakZNdk9vU0FBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist Ia & Production: Modèles Et Génération Ia - €2.730 Par Mois",
-   "company": "Portify Services",
-   "location": "Gentilly, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-27T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/921e1fc8afa07eda76d47e4901547230",
-   "description": "PORTIFY SERVICES recherche un Data Scientist IA pour concevoir, développer et déployer des solutions d'IA. Optimisation de modèles ML et utilisation de l'IA générative.",
-   "source": "Jobijoba",
-   "score": 13,
-   "matched": [
-    "ia générative",
-    "data scientist"
-   ]
-  },
-  {
-   "id": "ft-0084020",
-   "title": "Responsable logiciel H/F",
-   "company": "Non précisé",
-   "location": "29 - Quimper",
+   "id": "ft-218BQGX",
+   "title": "Architecte Expert Microsoft Fabric & Purview (H/F)",
+   "company": "DECIVISION",
+   "location": "75 - Paris",
    "contract": "CDI",
-   "date": "2026-12-26T12:02:32.613Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0084020",
-   "description": "Notre client est une entreprise assurant la conception de solutions logicielles métiers à forte valeur ajoutée. Son organisation, fondée sur la coopération, l'exigence et l'amélioration continue, favorise l'innovation et l'esprit d'équipe. Elle s'appuie sur des équipes pluridisciplinaires et autonomes, un fort ancrage territorial et une dynamique de modernisation constante. \nBasé-e au Nord de Quimper, cette entreprise rechercher son/sa Responsable logiciel pour coordonner les équipes de développement et de test.\nRattaché(e) au Directeur R&D, il/elle pilotera l'ensemble des équipes Développement et Test (trentaine de collaborateurs).Vos principales missions comme sont :\n\nDéfinir la stratégie technologique : élaborer la roadmap en cohérence avec les enjeux métier, proposer des évolutions d'architecture et garantir robustesse, sécurité et performance.\n\nPiloter et structurer les équipes : manager et accompagner une équipe pluridisciplinaire de développement et de tests, installer un cadre clair (priorités, méthodes, responsabilités) et encourager la montée en compétences.\n\nAssurer la fiabilité opérationnelle : sécuriser les applications existantes, garantir la qualité du code, la stabilité des environnements et le bon déroulement des mises en production.\n\nModerniser les solutions : accompagner la migration vers des architectures modernes et scalables, en s'appuyant sur des technologies comme .NET Core, Vue.js, PostgreSQL, DAPR, RabbitMQ, Azure DevOps, API REST, Redis, SonarQube.\n",
+   "date": "2026-12-29T15:39:06.878Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/218BQGX",
+   "description": "Votre rôle : Architecte Expert Microsoft Fabric & Purview\n\nDans le cadre de notre développement, nous recherchons un Architecte expérimenté, capable d'accompagner nos clients dans la conception, l'industrialisation et la gouvernance de leurs plateformes Data.\n\nVous interviendrez en véritable référent technique et architectural, depuis les phases de cadrage jusqu'à la mise en œuvre opérationnelle des solutions.\n\nArchitecture & expertise Microsoft Fabric\n\nConcevoir des architectures Data robustes, performantes, sécurisées et évolutives:\nDéfinir les choix d'architecture autour de OneLake, Lakehouse, Warehouse, Data Factory, Spark et Power BI.\nMettre en œuvre les architectures médaillon (Bronze, Silver, Gold) et les approches Data Mesh.\nDéfinir les standards de développement, les bonnes pratiques et les stratégies d'industrialisation (CI/CD, Git, Azure DevOps).\nAccompagner l'optimisation des performances, la supervision et la maîtrise des coûts.\nGouvernance des données avec Microsoft Purview\n\nConcevoir et déployer des stratégies de gouvernance adaptées aux enjeux des clients:\nStructurer le catalogage, la gestion des métadonnées, le lignage et la classification des données.\nAccompagner les démarches de qualité, de traçabilité, de conformité et de sécurisation des données.\nDéfinir les rôles et responsabilités de gouvernance (Data Owners, Data Stewards.).\nAssurer l'intégration de Microsoft Purview dans les architectures Microsoft Fabric.\n\nConseil, accompagnement & leadership techniq",
    "source": "France Travail",
-   "score": 11,
+   "score": 12,
    "matched": [
     "rag",
-    "sql"
+    "power bi"
    ]
   },
   {
@@ -210,6 +315,24 @@
     "power bi",
     "sql",
     "data analyst"
+   ]
+  },
+  {
+   "id": "js-TmVIZEQ0dXpDVWF6a3pHVEFBQUFBQT09OkVzd0JD",
+   "title": "Lead AI Engineer - CDI Paris - Theodo Data & IA",
+   "company": "Theodo",
+   "location": "FR",
+   "contract": "À plein temps",
+   "date": "2026-12-28T00:00:00.000Z",
+   "url": "https://fr.linkedin.com/jobs/view/lead-ai-engineer-cdi-paris-theodo-data-ia-at-theodo-4495299446",
+   "description": "L’histoire du groupe Theodo et son succès\nTheodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.\n\nTheodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue. En 2025, le groupe Theodo génère 100M€ de CA.\n\nCréée en 2016, Theodo Data & AI est l'entité Data et IA de Theodo. Notre ambition est d'accompagner nos clients dans la conception et le déploiement de leur stratégie data ainsi que la recherche et le développement de solutions d’intelligence artificielle à l’état de l’art.\n\nL'entreprise est en pleine croissance : chaque année, Theodo Data & AI enregistre une croissance de plus de 30 % de son chiffre d'affaires, ouvrant ainsi de nouvelles opportunités passionnantes pour les Theodoers !\n\nTes missions :\n• Ton objectif sera de créer les solutions d’IA qui apportent de la valeur à tes clients, de la conception technique au monitoring en production.\n• Tu travailleras sur des projets d’IA traditionnels (détection d’objet, prédiction de ventes, …) et/ou d’IA générative (RAG, Agents, …).\n• Tu seras garant de livrer le produit le plus qualitatif dans les temps impartis, de faire progresser ton é",
+   "source": "LinkedIn",
+   "score": 11,
+   "matched": [
+    "rag",
+    "ia générative",
+    "agent",
+    "ai engineer"
    ]
   },
   {
@@ -245,14 +368,14 @@
    ]
   },
   {
-   "id": "js-S3I2VUhNTzN1S0dTMUkzekFBQUFBQT09OkVzd0JD",
-   "title": "Stage - Data Scientist H/F - €1.250 - €2.100 Par Mois",
-   "company": "Bnp Paribas",
-   "location": "Gentilly, FR",
+   "id": "js-NTlLaThORE11U3Jqemk0REFBQUFBQT09OkVzd0JD",
+   "title": "Stage Data Scientist (M1 / M2) — 6 Mois | Paris - €1.000 - €1.500 Par Mois",
+   "company": "Equancy",
+   "location": "Argenteuil, FR",
    "contract": "À plein temps et Stage",
    "date": "2026-12-27T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/68a657cb383211fa0b12b1eea7b7eceb",
-   "description": "Stage en Data Science pour explorer des modèles de prédiction, tester et affiner des modèles IA/ML avec Python et Dataiku, et contribuer à l'acculturation Data Science. Basé à Paris, stage de 6 mois.",
+   "url": "https://www.jobijoba.com/fr/annonce/54/2afc7a397b68041a29281e9c71afde64",
+   "description": "Stage de 6 mois pour un Data Scientist (M1/M2) en cabinet de conseil à Paris. Travail sur des projets clients réels, de la compréhension du besoin au déploiement du modèle, avec utilisation de Python et des bibliothèques data.",
    "source": "Jobijoba",
    "score": 10,
    "matched": [
@@ -261,19 +384,66 @@
    ]
   },
   {
-   "id": "ft-0083519",
-   "title": "Data Platform AWS / Snowflake (H/F)",
-   "company": "AMILTONE",
-   "location": "69 - Lyon 1er Arrondissement",
-   "contract": "CDI",
-   "date": "2026-12-26T11:21:26.865Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0083519",
-   "description": "Qui sommes-nous ?\n\nNous sommes passionnés par les nouvelles technologies, et vous ? \n\nRejoindre Amiltone, c'est intégrer des équipes dynamiques et soudées dans le cadre de projets novateurs et ambitieux. Nous relevons les challenges techniques de nos clients et les accompagnons dans leur transformation digitale.\n\nPourquoi choisir Amiltone \n\n Amiltone, plus qu'une entreprise, un état d'esprit !\n\nNotre objectif ? Votre épanouissement professionnel !\n\nNous avons à cœur de :\n\nVous accompagner au mieux au travers d'un suivi personnalisé\nVous faire monter en compétences en vous proposant des formations tout au long de votre carrière\nComprendre vos besoins et respecter nos engagements\nVous proposer des missions de qualité avec des technologies innovantes\nCultiver votre potentiel grâce à notre programme de développement personnel Addvise\n\n\nVotre bien-être passe aussi par des activités extraprofessionnelles, c'est pourquoi nous vous proposons des séances sportives animées par nos coachs, soirées pour se retrouver et animations (à l'agence ou en visio), Gaming nights...\n\nLe poste : \n\nVos missions  ?\n\nIntégré à nos équipes sur notre Factory ou chez nos clients vous interviendrez sur un projet de développement data.\nEn tant que Développeur Python / Machine Learning (H/F), vous assurez les missions suivantes :\n - Concevoir et implémenter des algorithmes & nouvelles fonctionnalités du logiciel \n - Maintenir et améliorer l'architecture ainsi que les fonctionnalités existantes \n - Réaliser d",
-   "source": "France Travail",
-   "score": 9,
+   "id": "js-bnVoV2VVQ1BzUW45WlRzdUFBQUFBQT09OkVzd0JD",
+   "title": "Tech Lead Google Cloud - CDI Paris - Theodo Data & IA",
+   "company": "Theodo",
+   "location": "FR",
+   "contract": "À plein temps",
+   "date": "2026-12-28T00:00:00.000Z",
+   "url": "https://fr.linkedin.com/jobs/view/tech-lead-google-cloud-cdi-paris-theodo-data-ia-at-theodo-4444409602",
+   "description": "L’histoire du groupe Theodo et son succès\nTheodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.\n\nTheodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue. En 2025, le groupe Theodo génère 100M€ de CA.\n\nCréée en 2016, Theodo Data & AI est l'entité Data et IA de Theodo. Notre ambition est d'accompagner nos clients dans la conception et le déploiement de leur stratégie data ainsi que la recherche et le développement de solutions d’intelligence artificielle à l’état de l’art.\n\nL'entreprise est en pleine croissance : chaque année, Theodo Data & AI enregistre une croissance de plus de 30 % de son chiffre d'affaires, ouvrant ainsi de nouvelles opportunités passionnantes pour les Theodoers !\n\nNous cherchons en urgence un Tech Lead expert Google Cloud pour reprendre les sujets d'avant-vente et d'architecture (SA) et devenir le champion GCP du groupe Theodo.\n\nTheodo Data & AI accompagne ses clients sur des projets data et IA de bout en bout : plateformes data, migrations cloud, GenAI et architectures agentiques. Les deals Data/AI ont des spécificités fortes (stacks data, use cases orientés ML) ",
+   "source": "LinkedIn",
+   "score": 10,
    "matched": [
-    "machine learning",
-    "python"
+    "genai",
+    "gcp",
+    "google cloud",
+    "agent"
+   ]
+  },
+  {
+   "id": "ft-0147710",
+   "title": "Addactis - Actuaire (H/F)",
+   "company": "Addactis",
+   "location": "75 - Paris 8e Arrondissement",
+   "contract": "CDI",
+   "date": "2026-12-29T21:15:21.660Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0147710",
+   "description": "Chez Addactis, l'intelligence actuarielle naît de la combinaison de l'expertise de nos consultants, de nos logiciels éprouvés et d'une utilisation maîtrisée de l'IA.\nDans le cadre du développement de nos activités de conseil en assurance IARD, nous recherchons un(e) Consultant(e) Senior capable d'accompagner les assureurs dans leurs enjeux de tarification, de valorisation de la donnée et de transformation de leurs processus métiers avec les leviers technologiques Data&IA.\nÀ l'intersection de l'actuariat, de la Data et de l'Intelligence Artificielle, vous interviendrez sur des missions à forte valeur ajoutée, depuis la définition des stratégies tarifaires, le pilotage de la rentabilité jusqu'à leur mise en œuvre opérationnelle, en intégrant les nouvelles opportunités offertes par l'intelligence artificielle et les solutions logicielles de pricing.\nVous contribuerez également au développement de nos offres et à l'accompagnement de nos clients dans leurs transformations.\nVos principales missions\nExpertise en tarification IARD et pilotage technique\n- Accompagner les assureurs dans leurs projets de refonte et d'optimisation tarifaire sur les branches IARD (Auto, MRH, risques professionnels et entreprises, risques climatiques).\n- Réaliser des analyses techniques et actuarielles : modélisation de la prime pure, GLM, segmentation tarifaire, calibrage et optimisation des structures tarifaires.\n- Conduire des analyses de rentabilité, de positionnement concurrentiel et de performance de",
+   "source": "France Travail",
+   "score": 8,
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "id": "ft-0167714",
+   "title": "Chargé-e de Support Utilisateurs - Logiciel de Comptabilité (H/F)",
+   "company": "Non précisé",
+   "location": "38 - Grenoble",
+   "contract": "CDI",
+   "date": "2026-12-30T12:51:43.231Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0167714",
+   "description": "Notre client est une PME d'environ 100 collaborateurs, située à Grenoble et spécialisée dans l'intégration d'ERP. Il accompagne ses clients dans le déploiement et l'utilisation de solutions de gestion, en garantissant proximité, qualité et réactivité.\nLe poste de Chargé-e de Support Utilisateurs - Logiciel de Comptabilité s'inscrit dans le renforcement de l'équipe support afin de répondre aux demandes croissantes de ses utilisateurs. Le poste est à pourvoir sur le secteur de Grenoble ou de Valence.En tant que Chargé-e de Support Utilisateurs - Logiciel de Comptabilité, en CDI, vous rejoindrez le pôle support et contribuerez à accompagner les utilisateurs dans leurs problématiques liées à l'usage d'un logiciel de comptabilité et gestion (SAGE 100).Vos missions seront les suivantes :\n\nRépondre aux demandes des utilisateurs par téléphone (hotline)\nPrendre en charge les tickets, analyser les problématiques et proposer une solution adaptée\nAssurer la prise en main à distance lorsque nécessaire\nRésoudre les difficultés courantes de paramétrage et d'utilisation de l'ERP\nRédiger et transmettre des procédures d'utilisation\nCollaborer avec les consultantes/consultants fonctionnel-le-s pour les cas nécessitant un relais\nParticiper aux actions de suivi\nÉchanger avec des interlocuteurs variés au sein des entreprises (finance, achats, administratif, contrôle de gestion.)\n\nTravailler au sein d'un open space permettant les échanges quotidiens\nCDI 39H\nPrime annuelle\nTickets restaurant\nCE\n1jou",
+   "source": "France Travail",
+   "score": 8,
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "id": "ft-0157934",
+   "title": "Responsable maîtrise d'ouvrage logiciel démonstrateur anti-drones f/h (H/F)",
+   "company": "Non précisé",
+   "location": "92 - Plessis-Robinson",
+   "contract": "CDI",
+   "date": "2026-12-30T08:15:45.488Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0157934",
+   "description": "MBDA est le seul groupe européen capable de concevoir et de produire des missiles et systèmes de missiles complexes pour répondre à toute la gamme des besoins opérationnels présents et futurs des trois forces armées (Terre, Marine, Air et Espace).Leader européen et acteur mondial, MBDA se positionne au coeur de la souveraineté de nos nations européennes et de leurs alliés en leur fournissant les capacités militaires indispensables à la protection de leur sécurité nationale et permettant leur indépendance stratégique. Les produits du Groupe sont en service dans plus de 90 forces armées dans le monde. Avec plus de 20 000 personnes travaillant ensemble en France, au Royaume-Uni, en Italie et en Allemagne, MBDA est l'exemple le plus abouti d'intégration industrielle réussie dans le secteur de la défense en Europe. Les compétences des collaborateurs couvrent tous les aspects de la conception, du développement, de la production, du support à nos clients et des fonctions support.Chez MBDA, le sens de notre mission est ce qui nous unit : contribuer à la souveraineté des nations et préserver notre sécurité et notre liberté en Europe. Pour y parvenir, la collaboration et la confiance sont essentielles. MBDA doit relever des défis uniques pour répondre aux besoins des forces armées face à de nouvelles menaces. Motivés par les challenges technologiques, nous repoussons les limites de l'innovation, de la science et de la technologie pour développer des solutions au meilleur niveau.Nous en",
+   "source": "France Travail",
+   "score": 8,
+   "matched": [
+    "rag"
    ]
   },
   {
@@ -307,34 +477,18 @@
    ]
   },
   {
-   "id": "ft-0081889",
-   "title": "Dessinateur en charpente métallique (logiciel TEKLA) H/F",
-   "company": "Temporis Saint Affrique",
-   "location": "12 - Saint-Rome-de-Cernon",
+   "id": "ft-0167308",
+   "title": "Technicien de test & validation électronique hardware (F/H)",
+   "company": "Non précisé",
+   "location": "76 - Massy",
    "contract": "CDI",
-   "date": "2026-12-26T07:02:26.779Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0081889",
-   "description": "Chez Temporis Saint-Affrique, on recrute autrement : localement, humainement, efficacement. Notre plus grande richesse, c'est vous ! Et justement, on a une opportunité à vous proposer. Nous recherchons un Dessinateur Charpente Métallique H/F en  pour rejoindre une entreprise spécialisée dans la construction métallique et la charpente métal, basée à Saint-Rome-de-Cernon.\n\nVos missions\n- Réaliser les plans d'ensemble, de détails et de fabrication des ouvrages métalliques.\n- Modéliser les structures sous TEKLA Structures.\n- Élaborer les dossiers techniques destinés à l'atelier et aux équipes de montage.\n- Étudier les cahiers des charges et proposer des solutions techniques adaptées.\n- Assurer le suivi des projets.\n- Participer à l'optimisation des conceptions et des méthodes de fabrication.\n\n\nEn parlant de vous : \n- Formation en dessin industriel, bâtiment, génie civil ou construction métallique.\n- Bonne maîtrise du logiciel TEKLA Structures indispensable.\n- Lecture et interprétation de plans techniques.\n- Connaissances en construction et charpente métallique.\n- Une expérience sur un poste similaire est appréciée.\n\nLes détails du poste\n- Poste basé à Saint-Rome-de-Cernon\n- Contrat \n- Temps plein\n\nCe poste te correspond ? Transmets-nous ta candidature dès maintenant !\nTEMPORIS Saint-Affrique, une équipe à votre service pour vous conseiller et vous apporter les meilleures opportunités !",
+   "date": "2026-12-30T12:47:54.757Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0167308",
+   "description": "Notre client est une TPE, d'une quinzaine de salariée active dans le secteur informatique. Elle a 30 ans d'expérience dans les domaines liés aux technologies de l'information.En tant que Technicien de test & validation électronique hardware, vous serez en charge de réaliser des tests, mesures et validations fonctionnelles sur du matériel informatique varié (cartes électroniques, systèmes de stockage, périphériques) :\n\nParticiper aux procédures de validation et de qualification matériel\nDiagnostiquer des dysfonctionnements matériels\nRéaliser des tests fonctionnels et techniques sur cartes et équipements informatiques (Tests sur cartes mères, analyse des composants électroniques, diagnostics de pannes, manipulation de CPU)\nEffectuer des mesures et contrôles de conformité\nAnalyser les résultats et rédiger des rapports de tests\nIntervention sur du matériel : HP, IMB, CISCO, QUANTUM, I STORAGE, ORACLE.\nVous interviendrez sur du matériel informatique pour professionnel, en passant par des imprimantes, du matériel électroniques de bureaux & périphériques, des disques durs externes, des des baies de stockages.\nSalaire fixe sur 12 mois : K € Bruts/an",
    "source": "France Travail",
    "score": 8,
    "matched": [
     "rag"
-   ]
-  },
-  {
-   "id": "js-QS1LOU5GMDdObExlcjlad0FBQUFBQT09OkVzd0JD",
-   "title": "Data Analyst Moa: Data Quality & Dw — Paris (Remote 2 Days) - €43.000 - €55.000 Par An",
-   "company": "Prevoir",
-   "location": "Le Pré-Saint-Gervais, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-27T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/d04a520c153c2b927e97ff327f8993c1",
-   "description": "Analyste de données à Paris pour gérer les portefeuilles, superviser les données du Data Warehouse et améliorer l'intégration. Maîtrise de R/Python et des outils décisionnels requise.",
-   "source": "Jobijoba",
-   "score": 8,
-   "matched": [
-    "python",
-    "data analyst"
    ]
   },
   {
@@ -354,14 +508,14 @@
    ]
   },
   {
-   "id": "ft-0076994",
-   "title": "Architecte Logiciel Java / Angular (H/F)",
-   "company": "Groupe Talents Handicap",
+   "id": "ft-0171401",
+   "title": "Architecte Microsoft 365 - Rennes H/F",
+   "company": "Non précisé",
    "location": "35 - Ille-et-Vilaine",
    "contract": "CDI",
-   "date": "2026-12-26T03:24:58.006Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0076994",
-   "description": "Description du poste :\n\nEn tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils Vos missions :\n\nEn tant que Responsable technique Java , vous jouerez un rôle central dans notre équipe pluridisciplinaire. Vous interviendrez à la fois sur les volets back-end et front-end , avec une vision globale des projets. Vos principales responsabilités Accompagner, encadrer et faire monter en compétences une équipe de développeurs.\n* Concevoir, développer et optimiser des applications en environnement Java/Angular\n* Intervenir sur des interfaces modernes en Angular, tout en restant ouvert à d'autres frameworks front-end (React, Vue.js.) selon les besoins projets.\n* Prendre en charge les développements les plus complexes et garantir la qualité technique des livrables.\n* Réaliser les revues de code et assurer le respect des bonnes pratiques.",
+   "date": "2026-12-30T13:10:07.364Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0171401",
+   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils :\nRejoignez nos experts au sein de notre Service Line Digital Workplace, et accompagnez avec nous la transformation de nos clients :\nConcevoir les architectures de services collaboratifs et innovants basées sur Microsoft / Office 365 (Entra ID, Exchange, Teams, SharePoint, OneDrive, Purview et sécurisation, .)\nChallenger les choix techniques effectués par nos clients liés aux implémentations Microsoft 365\nProposer des trajectoires d'amélioration des services\nConseiller les clients dans leurs choix techniques, comprendre leurs besoins et leurs contraintes, entretenir avec eux une relation de confiance\nDéfinir des scénarios de migration des services On-premises vers M365 ou de tenant à tenant et préconiser les outillages (Microsoft, RefreshIT, ShareGate, Cloudiway.)\nPour cela vous savez : Organiser et animer des ateliers d'architecture techniques\nRédiger les spécifications techniques\nPiloter et coordonner des équipes pluridisciplinaires autour des solutions M365, incluant des administrateurs O365, des experts cybersécurité et des consultants Digital Workplace.\nDe plus votre posture de consultant vous permet de : Identifier des opportunités nouvelles au sein des comptes sur le",
    "source": "France Travail",
    "score": 6,
    "matched": [
@@ -369,14 +523,14 @@
    ]
   },
   {
-   "id": "ft-0076990",
-   "title": "Ingénieur en Développement Logiciel (H/F)",
-   "company": "Groupe Talents Handicap",
-   "location": "59 - Nord",
+   "id": "ft-0171201",
+   "title": "Ingénieur/Ingénieure QA/Automatisation de test H/F",
+   "company": "Non précisé",
+   "location": "06 - Alpes-Maritimes",
    "contract": "CDI",
-   "date": "2026-12-26T03:24:58.007Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0076990",
-   "description": "Description du poste :\n\nEn tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils Vos missions :\n\nEn tant qu' Ingénieure / Ingénieur Logiciel Fullstack , vous jouerez un rôle crucial dans notre équipe multidisciplinaire en assumant les responsabilités clés suivantes Réaliser les développements complexes et grandir en expertise technique en environnement Java.\n* Anticiper et proposer des solutions techniques pour faire avancer les projets.\n* Réaliser les revues de code et s'assurer de la bonne réalisation des développements.\n* Concevoir / transformer des projets en microservices.",
+   "date": "2026-12-30T13:07:31.174Z",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0171201",
+   "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils :\nNous recherchons un(e) Ingénieure/Ingénieur QA / Automatisation de test passionné(e) et expérimenté(e) pour rejoindre notre équipe dynamique pour un projet dans le secteur de l'énergie sur Grenoble. Dans ce rôle clé, vous serez responsable de la direction et de l'amélioration continue de nos processus de qualité et d'automatisation des tests, garantissant l'excellence de nos produits et services. Vos missions seront de :\nConcevoir, développer et maintenir des frameworks d'automatisation de tests robustes\nDéfinir et mettre en œuvre des stratégies de test efficaces pour divers projets\nCollaborer avec les équipes de développement, de produit et de gestion de projet pour assurer la qualité des livrables\nIdentifier et mettre en œuvre des améliorations continues dans les processus de test et les outils d'automatisation\nAnalyser les résultats des tests et fournir des rapports détaillés aux parties prenantes\nRester à jour sur les dernières tendances et technologies en matière de QA et d'automatisation de tests",
    "source": "France Travail",
    "score": 6,
    "matched": [
@@ -384,18 +538,18 @@
    ]
   },
   {
-   "id": "ft-0076928",
-   "title": "Ingénieur Contrôle Logiciel Embarqué - Ferroviaire (H/F)",
-   "company": "Groupe Talents Handicap",
-   "location": "65 - Hautes-Pyrénées",
-   "contract": "CDI",
-   "date": "2026-12-26T03:24:49.578Z",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/0076928",
-   "description": "Description du poste :\n\nEn tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise Capgemini recherche actuellement des profils :\n\nAfin d'accompagner le développement de nos activités ferroviaires à Tarbes, vous intervenez sur des projets de contrôle-commande embarqué pour des systèmes de transport ferroviaire innovants.\nVos missions seront les suivantes Analyser les exigences système et rédiger les spécifications fonctionnelles du logiciel dans le respect des contraintes de fiabilité, disponibilité, maintenabilité et sécurité (FDMS Développer et intégrer les fonctions de contrôle-commande au sein du système Train, en interaction avec les sous-systèmes de traction, de freinage électrique et de communication.\n* Réaliser les activités de mise au point, d'intégration et de tests des solutions développées sur PC, simulateur et plateformes de validation.\n* Assurer les activités de vérification et contribuer à l'analyse ainsi qu'à la résolution des anomalies identifiées tout au long du projet.",
-   "source": "France Travail",
+   "id": "js-N05ORFF6YUpEUjRFd2RwS0FBQUFBQT09OkVzd0JD",
+   "title": "Stage– Data Scientist - Bio - Ai – Septembre 2026 - H/F - €1.300 - €1.500 Par Mois",
+   "company": "Danone",
+   "location": "Montrouge, FR",
+   "contract": "À plein temps et Stage",
+   "date": "2026-12-29T19:00:00.000Z",
+   "url": "https://www.jobijoba.com/fr/annonce/54/45568644b1b76a39af812247636938cd",
+   "description": "Stage axé sur l'application de l'IA pour l'analyse du microbiote intestinal, incluant la comparaison d'approches IA, l'amélioration de modèles et l'exploration des liens avec la santé.",
+   "source": "Jobijoba",
    "score": 6,
    "matched": [
-    "gemini"
+    "data scientist"
    ]
   }
  ]
