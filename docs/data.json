@@ -1,103 +1,87 @@
 {
- "updated": "2027-01-01T13:25:28.508761+00:00",
- "count": 20,
+ "updated": "2027-01-02T11:57:43.116686+00:00",
+ "count": 9,
  "offers": [
   {
-   "id": "js-TzRST0xfOFRRazA2aFJyb0FBQUFBQT09OkVzd0JD",
-   "title": "Head of AI / Directeur de Programme IA & Plateforme F/H",
-   "company": "LEO INTERNATIONAL",
-   "location": "Paris, FR",
+   "id": "js-VHlCLUN6SlVCTXZIY2Y4VkFBQUFBQT09OkVzd0JD",
+   "title": "Ingénieur en Intelligence Artificielle (H/F)",
+   "company": "DATUM ACADEMY",
+   "location": "Bidart, FR",
    "contract": "À plein temps",
    "date": "2026-12-30T00:00:00.000Z",
-   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179905399W",
-   "description": "Head of AI / Directeur de Programme IA & Plateforme Paris / Île-de-France – CDI Nous recherchons un Head of AI / Directeur de Programme IA & Plateforme pour accompagner nos clients dans la définition, la construction et l’industrialisation de leurs initiatives Data & IA. Missions Définir et piloter les stratégies et roadmaps IA.Construire et industrialiser des plateformes Data & IA.Piloter des projets GenAI du POC à la production.Concevoir des architectures RAG, agents IA et orchestrations multi-LLM.Structurer les pratiques MLOps, CI/CD et monitoring des modèles.Accompagner l’intégration de solutions IA dans des SI complexes.Manager et faire grandir des équipes pluridisciplinaires Data, IA, Produit et Engineering.Piloter budgets, délais, risques et qualité des programmes.Conseiller DSI, directions métiers et COMEX sur les enjeux IA.Participer au cadrage, aux avant-ventes et aux soutenances clients. Profil recherché Vous disposez d’une expérience confirmée dans le pilotage de programmes Data & IA, avec une forte culture technique et une capacité à intervenir aussi bien sur la stratégie que sur le delivery. Compétences recherchées : GenAI, LLM, RAG, agents et orchestration multi-LLMPython, Machine Learning et Deep LearningMLOps, Docker, Kubernetes, CI/CDAWS, Azure et/ou GCPAPIs, microservices et architectures distribuéesData engineering et bases SQL / NoSQLManagement d’équipes pluridisciplinairesGouvernance Data & IAExpérience des environnements réglementés appréciée Vous combi",
-   "source": "Apec",
-   "score": 45,
+   "url": "https://rebond.pro/emploi/o/ingenieur-en-intelligence-artificielle-h-f-datum-academy-64-bidart-d47a332b",
+   "description": "Dans le cadre de notre développement, nous recherchons un Ingénieur en Intelligence Artificielle (H/F) pour concevoir et déployer des solutions innovantes basées sur l'intelligence artificielle.\nVos missions\nprincipales :\nConcevoir et développer des agents intelligents et chatbots (mono/multi-agents)\nIntégrer des modèles de langage (LLMs : OpenAI, Hugging Face)\nDévelopper des pipelines de données (ETL/ELT) et automatiser les workflows\nOrchestrer des processus automatisés (Make, n8n, Power Automate)\nConnecter des services via API REST et webhooks\nMettre en place des architectures RAG (Retrieval-Augmented Generation)\nDéployer des solutions sur le cloud (Azure, AWS ou GCP)\nAssurer le monitoring, la performance et l'amélioration continue\nCollaborer avec les équipes métiers pour comprendre les besoins et proposer des solutions adaptées\nMissions\n• complémentaires :\nAssurer la gestion et le suivi des Campus Associés Numériques\nParticiper à la conception et à la mise en place de MOOCs et contenus pédagogiques digitaux\nContribuer à la structuration de parcours de formation autour de l'IA et de la data\n\nCompétences techniques\nPython (pandas, scikit-learn)\nMachine Learning (Random Forest, Régression logistique)\nNLP / LLMs / Prompt engineering\nLang\n• Chain, Lang\n• Graph, agents IA\nData engineering (ETL, SQL)\nAPIs REST, webhooks\nOutils d'automatisation (Make, n8n, Power Automate)\nCloud (Azure, idéalement Copilot Studio / Azure AI)\nGit, Docker, CI/CD\nLe profil\nSouhaité :\n• Développer des m",
+   "source": "Rebond",
+   "score": 55,
    "matched": [
     "llm",
     "rag",
-    "genai",
     "gcp",
     "machine learning",
-    "deep learning",
+    "scikit",
     "python",
-    "sql"
+    "sql",
+    "docker"
    ]
   },
   {
-   "id": "js-dFlqb2V4c2xMaWN6emNnY0FBQUFBQT09OkVzd0JD",
-   "title": "Ingénieur IA Générative",
-   "company": "FIRST CONSEIL",
-   "location": "FR",
-   "contract": "À plein temps et Prestataire",
-   "date": "2026-12-29T00:00:00.000Z",
-   "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-apres-vente/ingenieur-ia-generative-3",
-   "description": "Dans le cadre du développement de ses usages d'intelligence artificielle, un client grand compte du secteur de l'assurance souhaite mettre en place des agents IA au service de ses équipes. Vous rejoignez un projet d'IA générative en approche agentique, au plus près des équipes métier, avec un fort enjeu de qualité et de fiabilité des solutions livrées.\nVos missions :\n• Mettre en place des agents IA et concevoir des solutions d'IA agentique de bout en bout\n• Développer les composants applicatifs associés (orchestration, intégration avec les systèmes existants, interfaces)\n• Échanger avec les équipes métier pour comprendre et cadrer leurs besoins, puis traduire ces besoins en solutions concrètes\n• Garantir la qualité et la fiabilité des livrables : tests, évaluation des réponses des modèles, suivi des performances\n• Contribuer à la documentation technique et au partage des bonnes pratiques au sein de l'équipe\n• Assurer une veille sur les évolutions des modèles et des frameworks d'IA générative\n\nEnvironnement technique :\n• Python, API de modèles de langage (LLM), frameworks d'orchestration d'agents, RAG et bases de données vectorielles\n• Git, CI/CD, conteneurisation, environnement cloud\n• Méthodes agiles\nUne connaissance de ces outils et pratiques est appréciée, sans être exigée dans son intégralité.",
-   "source": "Free-Work",
+   "id": "js-TGVpcXFpaHVFcUxHdGdkNUFBQUFBQT09OkVzd0JD",
+   "title": "Ingénieur ia générative (H/F) - Societe Pour L'informatique Industrielle - Valbonne",
+   "company": "SOCIETE POUR L'INFORMATIQUE INDUSTRIELLE",
+   "location": "Valbonne, FR",
+   "contract": "À plein temps",
+   "date": "2026-12-31T00:00:00.000Z",
+   "url": "https://offres-travail.com/emploi/ingenieur-ia-generative-h-f-societe-pour-linformatique-industrielle-valbonne/valbonne/871155",
+   "description": "Dans le cadre du développement de notre agence, nous recherchons un Ingénieur en IA Générative (H/F).\nIntégré(e) au sein des équipes clients, tes futures missions sont :\n\nExplorer les technologies d'IA Générative (LLM, réseaux neuronaux, etc.) et évaluer leur potentiel applicatif en environnement d'ingénierie ;\nConcevoir et déployer des projets pilotes autour de cas d'usage métiers en lien avec l'ingénierie (génération de code, modélisation, optimisation de processus) ;\nDévelopper des prototypes et des preuves de concept autour de modèles d'IA générative (GPT, diffusion, transformers) ;\nParticiper à la mise en production (RUN) et à la montée en charge (scalabilité) des solutions d'IA retenues ;\nApporter conseil, assistance et expertise auprès des utilisateurs métiers sur les usages et limites de l'IA Générative ;\nContribuer à la stratégie IA et participer à l'évolution des référentiels et trajectoires technologiques (BUILD).\n\nTes atouts pour le poste sont :\n\nUne maîtrise des technologies d'IA et des architectures GenAI : grands modèles de langage (LLM), réseaux de neurones, transformers ;\nUne solide expérience dans le développement logiciel (Python, APIs, frameworks IA/ML) et les environnements Cloud ;\nUne sensibilité aux bonnes pratiques MLOps (CI/CD, monitoring de modèles, mise à l'échelle de pipelines IA).\n\nCompétences techniques requises :\n\nLangages & outils : Python, TensorFlow, PyTorch, Hugging Face, LangChain ;\nCloud & orchestration : Azure, AWS, Kubernetes, Docker ;\nM",
+   "source": "Offres-Travail.com",
+   "score": 49,
+   "matched": [
+    "llm",
+    "genai",
+    "ia générative",
+    "pytorch",
+    "tensorflow",
+    "transformers",
+    "python",
+    "docker"
+   ]
+  },
+  {
+   "id": "js-bGlMU1BYa1dPbzlmWkZad0FBQUFBQT09OkVzd0JD",
+   "title": "Ingénieur IA Générative H/F (CDI)",
+   "company": "LEA Recrutement",
+   "location": "Vic-la-Gardiole, FR",
+   "contract": "À plein temps",
+   "date": "2027-01-01T23:00:00.000Z",
+   "url": "https://fr.talent.com/view?id=651273558715405329",
+   "description": "Le Pôle IT se tient à disposition pour échanger avec vous !\nLa confidentialité de votre candidature est assurée. LEA Recrutement présente une nouvelle offre d'emploi\n\nNotre client, entreprise engagée dans des projets à forte dimension technologique et environnementale, recherche un Ingénieur IA Générative H/F pour renforcer sa DSI. Vous intégrerez une équipe de développement à taille humaine et collaborerez en binôme avec le Product Owner pour concevoir, développer et déployer des solutions d’IA générative au service de la transformation numérique des métiers.\n\n• Concevoir des architectures basées sur des LLM et modèles d’IA générative.\n• Développer des solutions RAG, agents IA et workflows intelligents.\n• Définir les choix techniques : modèles, frameworks, infrastructures et outils.\n• Concevoir, tester et optimiser les prompts et chaînes de traitement.\n• Travailler avec des frameworks comme LangChain, LlamaIndex ou équivalents.\n• Participer à la stratégie IA générative de la DSI.\n• Intégrer les solutions IA aux applications existantes via API.\n• Mettre en œuvre des protocoles modernes comme MCP.\n• Déployer les solutions dans des environnements cloud (Azure, AWS, GCP).\n• Industrialiser les pipelines de données, entraînement et déploiement.\n• Participer aux démarches MLOps / LLMOps.\n• Définir et suivre les indicateurs de performance des solutions IA.\n• Travailler sur la pertinence, hallucinations, latence, coûts et empreinte environnementale.\n• Garantir sécurité, confidentiali",
+   "source": "Talent.com",
+   "score": 40,
+   "matched": [
+    "llm",
+    "rag",
+    "ia générative",
+    "gcp",
+    "mlops",
+    "agent"
+   ]
+  },
+  {
+   "id": "js-UG5tcmVDTk5RcE93N0NQbEFBQUFBQT09OkVzd0JD",
+   "title": "Data Engineer H/F",
+   "company": "evs professionnel",
+   "location": "Dardilly, FR",
+   "contract": "À plein temps",
+   "date": "2026-12-30T00:00:00.000Z",
+   "url": "https://www.welcometothejungle.com/fr/companies/evs-professionnel/jobs/data-engineer-h-f_dardilly",
+   "description": "Rattaché(e) au Responsable des systèmes d’information, le ou la Data Engineer assure la collecte, la mise à disposition et la fiabilité des données qui alimentent la BI et l’IA. Il ou elle intègre l’IA dans les tâches des métiers, et conçoit, industrialise et sécurise les solutions d’IA. Facilitateur entre les métiers et la donnée, il ou elle comprend les activités des équipes, recueille leurs besoins de manière proactive et propose de nouveaux outils ou méthodes pour faciliter les opérations.\nVos principales missions se décomposeront ainsi :\n1- Data engineering\n• Conçoit et maintient les connecteurs et pipelines de données (batch, temps réel).\n• Structure, fiabilise et industrialise les flux (BigQuery, dbt, Terraform).\n• Surveille les traitements et garantit la qualité et la disponibilité des données.\n• Traduit les besoins métiers en solutions et contribue à la gouvernance des données.\n2- Intelligence artificielle\n• Intègre l’IA dans les tâches des métiers (LLM, RAG, automatisations).\n• Développe des solutions d’IA générative et des briques réutilisables (API, connecteurs).\n• Met en production, sécurise et supervise les solutions (performance, qualité, coûts).\n• Assure la veille sur les modèles et outils, réalise des POC.\n3- Accompagnement et projets transverses\n• Forme et accompagne les utilisateurs, documente les flux et rédige les guides.\n• Réalise des analyses et construit des indicateurs d’aide à la décision.\n• Participe aux projets transverses et à l’amélioration conti",
+   "source": "Welcome To The Jungle",
    "score": 31,
    "matched": [
     "llm",
     "rag",
     "ia générative",
-    "python",
-    "agent"
-   ]
-  },
-  {
-   "id": "js-TFI1WHJBOHZ0a1NNcHhhb0FBQUFBQT09OkVzd0JD",
-   "title": "AI Engineer / Scientist confirmé F/H",
-   "company": "Deloitte",
-   "location": "Saint-Didier-au-Mont-d'Or, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-29T00:00:00.000Z",
-   "url": "https://fr.jooble.org/jdp/-638636154762315391",
-   "description": "L'univers de la Data et de l'Intelligence Artificielle (IA) est à l'aube d'une révolution sans précédent, marquée par des avancées technologiques fulgurantes et une intégration toujours plus poussée dans tous les secteurs d'activité. L'ère de l'IA générative, avec son potentiel de transformer radicalement la stratégie de données des entreprises, s'annonce comme un tournant majeur pour les organisations.Rejoindre Deloitte France en tant qu'AI Engineer / Scientist confirmé vous offre une opportunité unique de jouer un rôle essentiel dans la conduite et la croissance de nos activités en Intelligence Artificielle au sein d'un cabinet de conseil de renommée mondiale. Vous travaillerez au sein d'équipes pluridisciplinaires, en étroite collaboration avec des experts métiers et des cadres dirigeants, pour transformer les défis de nos clients dans divers secteurs tels que les services financiers, le secteur de l'énergie, la santé ou encore la technologie, les médias et les télécommunications. Vous contribuerez à établir les meilleures pratiques en matière d'ingénierie IA (MLOps), de choix d'architecture technique et de delivery de produits IA en travaillant main dans la main, lorsque le contexte le permet, avec nos partenaires stratégiques (AWS, GCP, Microsoft, Databricks, Snowflake, Nvidia). Vous aurez également l'opportunité de travailler et apprendre auprès d'une équipe d’experts de l'IA. Contribuer au delivery des projets et produits IA (Machine Learning, GenAI, NLP, Classificatio",
-   "source": "Jooble",
-   "score": 28,
-   "matched": [
-    "genai",
-    "ia générative",
-    "gcp",
-    "machine learning",
-    "mlops",
-    "nlp",
-    "ai engineer"
-   ]
-  },
-  {
-   "id": "js-bERsS3BPZnZTcllCenNVd0FBQUFBQT09OkVzd0JD",
-   "title": "Consultant(e) Data Engineer & Intelligence Artificielle H/F",
-   "company": "France Travail",
-   "location": "Asnières-sur-Seine, FR",
-   "contract": "À temps partiel",
-   "date": "2026-12-31T00:00:00.000Z",
-   "url": "https://www.jobintree.com/emplois/86922491.html",
-   "description": "Description du posteQAHRAMCONSULTING une entreprise qui exerce dans le Conseil en systèmes et logiciels informatiques, accompagne ses clients dans leurs projets data et intelligence artificielle. Pour développer cette activité, nous recrutons un(e) consultant(e) chargé(e) de concevoir et de réaliser des prestations pour différents clients.Conseil et gestion de projet- Analyser les besoins des clients et identifier les cas d'usage de l'IA- Cadrer les prestations : objectifs, planning, livrables- Suivre l'avancement et présenter les résultats aux clients- Former les utilisateurs aux outils livrésRéalisation data et IA- Collecter, nettoyer et structurer des données multi-sources (SQL, NoSQL)- Automatiser les flux de données et les contrôles qualité (Python, SQL, ETL)- Concevoir des tableaux de bord Power BI (modélisation, DAX, Power Query)- Développer des modèles de prévision et de segmentation en PythonAppui au développement commercial- Participer aux rendez-vous d'avant-vente et aux démonstrations- Contribuer aux propositions techniques et au chiffrageProfil recherchéFormation : Bac +5 en intelligence artificielle, data ou management de l'IA. Une double compétence en commerce ou management est appréciée.Expérience : 2 ans minimum en analyse de données ou business intelligence, idéalement dans plusieurs secteurs (industrie, supply chain, distribution).Compétences exigées : SQL, Python (Pandas, NumPy), Power BI (DAX, Power Query), Excel avancé.Compétences souhaitées : ETL (Talen",
-   "source": "Jobintree",
-   "score": 23,
-   "matched": [
-    "rag",
-    "power bi",
-    "tableau",
-    "python",
-    "sql"
-   ]
-  },
-  {
-   "id": "js-QURVV0NHYnpQR0NPUW1ETkFBQUFBQT09OkVzd0JD",
-   "title": "Architecte IA - Domaine Bancaire H/F",
-   "company": "Silkhom",
-   "location": "Montrouge, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-30T00:00:00.000Z",
-   "url": "https://www.jobintree.com/emplois/86883902.html",
-   "description": "Notre client est l'un des leaders du secteur bancaire français, qui accélère sa transformation technologique avec la création d'une nouvelle entité dédiée à l'Intelligence Artificielle.Réunissant déjà 72 collaborateurs répartis en plusieurs squads, cette entité ambitionne de construire des plateformes Data et IA souveraines et d'industrialiser des solutions innovantes à l'échelle du groupe.Dans ce contexte de construction, notre client recherche un Architecte Data pour poser les fondations d'un nouvel écosystème de données fédéré et accompagner les futurs usages de l'Intelligence Artificielle.\nAfin d'accélérer les usages Data et IA au sein de ses différentes entités, notre client engage la construction d'un Espace de Données Fédéré intégrant une Data Marketplace.L'objectif est de faciliter l'identification, le partage et l'exploitation des données entre les différentes entités du groupe, tout en garantissant leur sécurité, leur traçabilité et leur souveraineté.Vous rejoindrez le pôle transverse Architecture et DevOps, qui accompagne l'ensemble des équipes techniques du cadrage des projets jusqu'à leur mise en production.Concevoir les architectures IA : définir les socles techniques permettant l'hébergement, l'orchestration et l'exploitation de LLM, d'agents IA et de solutions RAG, dans une logique de mutualisation et de passage à l'échelle.Étudier et sélectionner les solutions technologiques : analyser les besoins métiers, réaliser des benchmarks technico-économiques, expérim",
-   "source": "Jobintree",
-   "score": 20,
-   "matched": [
-    "llm",
-    "rag",
-    "agent"
+    "bigquery"
    ]
   },
   {
@@ -118,53 +102,19 @@
    ]
   },
   {
-   "id": "js-SkZlaG9VcjUxR1NrVHI2RUFBQUFBQT09OkVzd0JD",
-   "title": "Ingénieur ML - Computer Vision H/F (CDI)",
-   "company": "IKIWAY",
-   "location": "Paris, FR",
+   "id": "js-dzhINlNIbGJwLWdDS2V5aUFBQUFBQT09OkVzd0JD",
+   "title": "Data Analyste F/H - Appliquer",
+   "company": "Sites",
+   "location": "Rueil-Malmaison, FR",
    "contract": "À plein temps",
-   "date": "2026-12-29T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/cf58dd0147eed92eaeb4411c41ea69dd",
-   "description": "Le cabinet de recrutement IKIWAY recrute pour l'un de ses partenaires, une start-up technologique spécialisée dans les systèmes de navigation autonome, un Ingénieur Computer Vision & Machine Learning (H/F). Le poste est à pourvoir à Paris, en CDI, dès que possible. Notre partenaire développe des solutions innovantes permettant aux drones et aéronefs de naviguer dans des environnements où le GPS est indisponible ou perturbé. Sa technologie, déjà éprouvée en conditions réelles, répond aux enjeux des secteurs civil et de la défense. Dans un contexte de développement et de préparation d'une levée de fonds, vous rejoindrez une équipe fondatrice aux expertises complémentaires en aéronautique, intelligence artificielle et défense. Vous aurez l'opportunité d'intégrer l'entreprise à ses débuts et de contribuer directement à son développement technologique. En étroite collaboration avec le CTO et le responsable de la recherche en Machine Learning, vous participez aux travaux de recherche et développement portant sur la perception visuelle et les systèmes embarqués. Vos missions s'articulent autour de trois axes principaux : Computer Vision : - Participer aux travaux de recherche en vision par ordinateur, géométrie multi-vues et vision 3D. - Travailler sur les problématiques de traitement et d'analyse d'images. - Explorer les applications du Deep Learning à la perception visuelle. Machine Learning : - Participer aux travaux d'apprentissage statistique, d'inférence probabiliste et d'opti",
-   "source": "Jobijoba",
-   "score": 15,
+   "date": "2026-12-31T00:00:00.000Z",
+   "url": "https://fr.jobsora.com/offre-56457231747",
+   "description": "Description de l'entreprise:\nActeur indépendant de la durabilité des infrastructures et équipements essentiels, le Groupe Everenn mobilise plus de 650 docteurs, ingénieurs et techniciens répartis dans sept agences en France et quatre filiales à l’international. Il contribue chaque jour à la durabilité des infrastructures et équipements : garantir performance et sécurité, réduire les nuisances et prolonger leur durée de vie, tout en restant proche des réalités terrain.\nFondée en 1984, SITES, filiale du Groupe Everenn, est experte de la santé structurelle des ouvrages – routier, ferroviaire, hydraulique, nucléaire, patrimoine historique – et du diagnostic d’équipements industriels. Forte de plus de 40 ans d’expérience et du suivi de 10 000 ouvrages et équipements au sein du groupe, ses équipes assurent inspection, tests, monitoring et ingénierie de pérennité pour prévenir le vieillissement et maîtriser l’impact environnemental.\nIndépendance, culture terrain et expertise technique guident chaque mission. En rejoignant SITES, vous bénéficierez d’un accompagnement personnalisé pour votre montée en compétences, travaillerez au cœur d’équipes passionnées et engagées, et serez acteur de solutions innovantes pour relever les défis majeurs de demain.\n\nDescription du poste:\nAu sein de notre équipe Grand Projet, le Data Analyste est responsable de la structuration, de la gestion et de l’analyse des données issues des systèmes de monitoring Il garantit leur qualité et leur fiabilité afin ",
+   "source": "Jobsora",
+   "score": 12,
    "matched": [
-    "machine learning",
-    "deep learning",
-    "computer vision"
-   ]
-  },
-  {
-   "id": "js-cktKaUR6ZERXZWRGZlJ4VUFBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist (F/H) (Basé À Magny-Les-Hameaux)",
-   "company": "Expectra",
-   "location": "",
-   "contract": "À plein temps",
-   "date": "2026-12-30T00:00:00.000Z",
-   "url": "https://fr.jooble.org/jdp/5852622071501054594",
-   "description": "Randstad professional, filiale du groupe Randstad France, est l'expert en recrutement de profils cadres et agents de maîtrise. Nos équipes sont à votre écoute pour vous proposer des opportunités attractives en intérim, CDD ou CDI. Organisés par domaine d'expertise, nous vous accompagnons dans votre projet de carrière pour vous aider à décrocher le poste qui vous correspond vraiment ! Notre équipe d'experts dans le secteur de l'aéronautique vous accompagne dans votre recherche d'opportunités. Notre client, situé à MAGNY LES HAMEAUX, offre des services complets de réparation et d'installation de machines et d'équipements. Souhaitez-vous transformer les données en leviers stratégiques en tant que Data scientist (F/H) ? Vous contribuerez à la fiabilisation, à l'analyse et à la valorisation des données de planification afin d'éclairer les décisions des équipes métiers - Vous analyserez les données SAP IBP, identifierez les tendances et anomalies, et proposerez des améliorations des processus de planification - Vous concevrez et suivrez des indicateurs ainsi que des tableaux de bord évaluant la complétude, la cohérence, la fiabilité et la fraîcheur des données - Vous accompagnerez les utilisateurs, soutiendrez la migration des données et contribuerez à la gouvernance ainsi qu'à l'amélioration continue des reportings Vos missions : Rattaché(e) au pilotage de la donnée et de la planification, vous jouez un rôle clé dans la fiabilisation, l'exploitation et la gouvernance des données S",
-   "source": "Jooble",
-   "score": 14,
-   "matched": [
-    "tableau",
-    "agent",
-    "data scientist"
-   ]
-  },
-  {
-   "id": "js-aXI2LWxXT1FqbzBoc0VaSUFBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist Ia Expérimenté | Cdi | 2j Télétravail - €46.000 - €53.000 Par An",
-   "company": "Valeuriad",
-   "location": "Le Pré-Saint-Gervais, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-29T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/42b8b2400027d43f1301a18516f6b23b",
-   "description": "Data Scientist recherché pour industrialiser l'IA, évoluer un chatbot et développer des fonctionnalités de vision par ordinateur.",
-   "source": "Jobijoba",
-   "score": 11,
-   "matched": [
-    "chatbot",
-    "data scientist"
+    "rag",
+    "data analyst"
    ]
   },
   {
@@ -173,7 +123,7 @@
    "company": "Excelya",
    "location": "Gometz-la-Ville, FR",
    "contract": "À plein temps",
-   "date": "2026-12-30T00:00:00.000Z",
+   "date": "2026-12-31T00:00:00.000Z",
    "url": "https://www.ziprecruiter.fr/jobs/663390870-data-scientist-graph-machine-learning-h-f-a-excelya",
    "description": "Rejoignez Excelya, où Audace, Bienveillance et Énergie sont au cœur de notre façon de travailler. Nous croyons en des solutions innovantes et en un environnement inclusif où collaboration et développement professionnel vont de pair.\n\nDans le cadre d'un programme stratégique de recherche et d'innovation au sein d'un acteur majeur de l'industrie pharmaceutique basé à Paris-Saclay, nous recherchons un(e) Data Scientist - Graph Machine Learning pour contribuer au développement de solutions d'intelligence artificielle appliquées à la découverte de nouvelles molécules thérapeutiques.\n\nIntégré(e) à une équipe pluridisciplinaire réunissant Data Scientists, Data Engineers, Bioinformaticiens et experts scientifiques, vous interviendrez sur un projet innovant de criblage moléculaire assisté par intelligence artificielle.\n\nVotre mission consistera à développer, comparer et entraîner des modèles de Machine Learning sur graphes de connaissances biomédicales, afin d'identifier et de sélectionner des molécules prometteuses à partir de plusieurs millions de composés.\n\nVous contribuerez notamment à la conception de modèles capables de fournir des résultats explicables, en identifiant les relations biologiques et chimiques justifiant la sélection des molécules proposées.\n\nMissions Principales :\n\n• Étudier, comparer et sélectionner les approches de Graph Machine Learning les plus pertinentes pour les applications de Drug Discovery ;\n\n• Développer et entraîner des modèles d'inférence sur des grap",
    "source": "ZipRecruiter France",
@@ -181,39 +131,6 @@
    "matched": [
     "machine learning",
     "data scientist"
-   ]
-  },
-  {
-   "id": "js-R2liZngxekNtQ3ozQ3JfR0FBQUFBQT09OkVzd0JD",
-   "title": "Consultant Data H/F",
-   "company": "Koray-It",
-   "location": "Neuilly-sur-Seine, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-29T00:00:00.000Z",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86874520.html",
-   "description": "Les missions du poste\nKORAY-IT est une ESN spécialisée en infrastructure, cybersécurité, data et IA, qui accompagne de grands comptes de la banque, de l'assurance et de l'industrie.\n\nDans le cadre de notre développement, nous recrutons un(e) Consultant(e) Data en CDI, qui interviendra en mission chez nos clients à Paris et en Île-de-France.\n\nVos missions :\n- Recueillir et formaliser les besoins métier\n- Rédiger les spécifications fonctionnelles, les user stories et les critères d'acceptation\n- Analyser les données et contrôler leur qualité (SQL, environnements AWS)\n- Préparer et exécuter la recette fonctionnelle, automatiser les tests (Gherkin, Xray)\n- Produire le reporting et les tableaux de bord (QlikSense, Power BI)\n- Travailler en méthode agile (Scrum, SAFe) avec des équipes francophones et anglophones\n\nProfil recherché :\n- Bac +5 en informatique (école d'ingénieur, MIAGE ou équivalent)\n- Au moins 1 an d'expérience en business analyse data ou en test fonctionnel\n- Maîtrise de SQL et de Jira ; une connaissance d'AWS (S3, Athena) est un plus\n- Rigueur, sens de l'analyse, aisance relationnelle\n- Anglais professionnel\n\nPoste basé au siège à Neuilly-sur-Seine, avec missions chez nos clients en Île-de-France. CDI à temps plein (35 h), statut cadre. Salaire de 42 000 à 44 000 € brut annuel. Titres-restaurant, mutuelle et prévoyance, 50 % du titre de transport.\nLe profil recherché\nExperience: 12 MoisCompétences: Analyser, exploiter, structurer des donnéesQualification: CadreSecte",
-   "source": "Hellowork",
-   "score": 11,
-   "matched": [
-    "power bi",
-    "tableau",
-    "sql"
-   ]
-  },
-  {
-   "id": "js-MkY0XzNjRjNKQmNWUndlaEFBQUFBQT09OkVzd0JD",
-   "title": "Ingénieur(E) Machine Learning / Ml Engineer H/F - €38.000 - €46.000 Par An",
-   "company": "Catie",
-   "location": "Gentilly, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-29T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/d924281b6db8cf5cb56125955503335e",
-   "description": "Ingénieur spécialisé en Machine Learning pour l'industrialisation de technologies. Développement de modèles IA, conception d'architectures cloud, pipelines MLOps et interfaces clients.",
-   "source": "Jobijoba",
-   "score": 11,
-   "matched": [
-    "machine learning",
-    "mlops"
    ]
   },
   {
@@ -235,110 +152,18 @@
    ]
   },
   {
-   "id": "js-dlYtMGhQbmtUN3EzTVVWT0FBQUFBQT09OkVzd0JD",
-   "title": "Consultant.E Data Analyst Power Bi F/H - Valoway - €45.000 - €55.000 Par An",
-   "company": "Valoway",
-   "location": "Gentilly, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-29T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/a964c781439d347612549cdde2173ecc",
-   "description": "Nous recherchons un Consultant Data Analyst expérimenté en Power BI pour rejoindre notre équipe Data Platform. Vous développerez et optimiserez des rapports, analyserez les besoins métiers, et contribuerez à la gouvernance des données sur Microsoft Fabric.",
-   "source": "Jobijoba",
-   "score": 8,
-   "matched": [
-    "power bi",
-    "data analyst"
-   ]
-  },
-  {
-   "id": "js-d0JRWVJacUNYZXprOGljYUFBQUFBQT09OkVzd0JD",
-   "title": "Consultant interne en Stratégie Data & IA (H/F)",
-   "company": "CREDIT MUTUEL ARKEA",
-   "location": "Plouzané, FR",
-   "contract": "À plein temps",
-   "date": "2027-01-01T00:00:00.000Z",
-   "url": "https://fr.talent.com/view?id=652975470113723409",
-   "description": "Le poste de Consultant interne en Stratégie Data & IA (H/F)\nNous recherchons notre futur Consultant interne en Stratégie Data & IA pour rejoindre le service Data & IA responsable du Crédit Mutuel Arkéa.\n\nCe service a trois missions principales :\nstructurer et animer les gouvernances data & IA (IA, digitalisation et gouvernance de la donnée),\nassurer le PMO de la feuille de route IA (projet du plan stratégique de l'entreprise)\ncatalyser les besoins en solution d'IA du Groupe et pré-cadrer les projets confiés au service IA Factory.\n\nLe service est en interaction avec toutes les structures de l'entreprise concernées par des sujets d'exploitation de la donnée et/ou de systèmes d'IA.\n\nEn tant que consultant interne en Stratégie Data & IA, vos missions seront les suivantes :\naccompagner les initiatives de conduite du changement sous tendant le déploiement de l'IA dans le groupe notamment sur l'axe \"adoption\",\nanimer la relation avec les relais IA de certaines entités groupe pour assurer la circularisation des informations, la remontée des besoins et le pré-cadrage des cas d'usages,\ncontribuer au déploiement opérationnel des axes IA de confiance dans les analyses ex ante de projets.\nLe profil recherché\nVous justifiez d'une formation Bac +5 en stratégie, management de la transformation digitale ou dans un domaine connexe.\nUne expérience passée sur des missions stratégiques ou transversales ou en cabinet de conseil seront des atouts pour prendre en charge rapidement les missions qui v",
-   "source": "Talent.com",
-   "score": 8,
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "id": "js-bTlZZGliX0dWNDFQY2dYUUFBQUFBQT09OkVzd0JD",
-   "title": "Data Analyst & Interfaces Si H/F - €400 - €450 Par Jour",
-   "company": "Bassin de Pompey",
-   "location": "Montrouge, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-29T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/1966f59d320029c20b0c637029539643",
-   "description": "Analyste spécialisé dans la gestion des interfaces et des flux de données, utilisant SQL, Snowflake et Talend pour optimiser les échanges et garantir la qualité des données. Travail collaboratif avec les équipes métiers et partenaires.",
-   "source": "Jobijoba",
-   "score": 7,
-   "matched": [
-    "sql",
-    "data analyst"
-   ]
-  },
-  {
    "id": "js-VmZDS1FtWmN3amZqTWNlWEFBQUFBQT09OkVzd0JD",
    "title": "Cdd 12 mois - data scientist f/h (CDD)",
    "company": "AXA France IARD",
    "location": "FR",
    "contract": null,
-   "date": "2026-12-30T00:00:00.000Z",
+   "date": "2026-12-31T00:00:00.000Z",
    "url": "https://www.the-intelligence-academy.com/job-board/offre/cdd-12-mois-data-scientist-cdd-axa-france-iard-388602",
    "description": "Présente sur l'ensemble du territoire, AXA France se distingue comme la filiale la plus importante du Groupe en termes de chiffre d'affaires et d'effectifs. Leader sur les marchés de l'assurance, de la santé et de la prévoyance, l'entreprise offre à ses équipes un cadre de travail moderne et agréable en smartworking. Vous hésitez encore ? Sachez que nous avons conçu un dispositif d'intégration baptisé Welcome@AXA pour accompagner vos premiers pas parmi nous avec attention. En lien avec nos enga…",
    "source": "Intelligence Academy",
    "score": 6,
    "matched": [
     "data scientist"
-   ]
-  },
-  {
-   "id": "js-b3R2dkk2a3lVMmNMVFc1ckFBQUFBQT09OkVzd0JD",
-   "title": "Data Scientist - €30.000 - €44.000 Par An",
-   "company": "UpMan Consulting",
-   "location": "Montrouge, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-29T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/029542dbbdfed9857441465d30e199fd",
-   "description": "En tant que Data Scientist, vous transformerez les données en modèles prédictifs et insights actionnables pour aider à la prise de décision.",
-   "source": "Jobijoba",
-   "score": 6,
-   "matched": [
-    "data scientist"
-   ]
-  },
-  {
-   "id": "js-ODdDcHV5aklMb3pJejJjMEFBQUFBQT09OkVzd0JD",
-   "title": "Health Data Scientist For Medical Devices & Insights - €30.000 - €40.000 Par An",
-   "company": "France Travail",
-   "location": "Le Pré-Saint-Gervais, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-29T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/addf1f82868eb017c9335a322309dccc",
-   "description": "Recherche d'un Data Scientist spécialisé en santé, pour collaborer avec des équipes cliniques au développement d'algorithmes et de modèles prédictifs innovants.",
-   "source": "Jobijoba",
-   "score": 6,
-   "matched": [
-    "data scientist"
-   ]
-  },
-  {
-   "id": "js-NnY5MDR1a1Q0aGNoTTRlQkFBQUFBQT09OkVzd0JD",
-   "title": "Software Engineer - Ia & Machine Learning (H/F) - Cdi - €45.000 - €60.000 Par An",
-   "company": "Collective.work",
-   "location": "Paris, FR",
-   "contract": "À plein temps",
-   "date": "2026-12-29T00:00:00.000Z",
-   "url": "https://www.jobijoba.com/fr/annonce/54/a825feae8f29e75d8a38eea35e46d312",
-   "description": "Rejoignez une startup spécialisée dans la prédiction des marchés financiers grâce à l'IA. Vous développerez des algorithmes complexes et des composants logiciels en Node.Js et TypeScript pour transformer la recherche en applications performantes.",
-   "source": "Jobijoba",
-   "score": 5,
-   "matched": [
-    "machine learning"
    ]
   }
  ]
